@@ -1,0 +1,16 @@
+[
+ {
+  "title": "The model isn't cooperating",
+  "link": "https://portswigger.net/research/the-model-isnt-cooperating",
+  "source": "PortSwigger Research",
+  "section": "Security research",
+  "published": "2026-10-07T01:14:53+08:00"
+ },
+ {
+  "title": "You Won’t Hear About These, Even In Myths (Atlassian Jira, Confluence (and more) Pre-Auth Arbitrary File Read CVE-2026-21589)",
+  "link": "https://labs.watchtowr.com/you-wont-hear-about-these-even-in-myths-atlassian-jira-confluence-and-more-pre-auth-arbitrary-file-read-cve-2026-21589/",
+  "source": "watchTowr Labs",
+  "section": "Security research",
+  "published": "2026-10-07T01:01:36+08:00"
+ }
+]

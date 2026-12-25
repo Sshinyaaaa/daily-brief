@@ -1,0 +1,23 @@
+[
+ {
+  "title": "Ani",
+  "link": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
+  "source": "Aeon",
+  "section": "Weekend read",
+  "published": "2026-12-10T19:01:00+08:00"
+ },
+ {
+  "title": "Our vital systems",
+  "link": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+  "source": "Aeon",
+  "section": "Weekend read",
+  "published": "2026-12-10T19:00:00+08:00"
+ },
+ {
+  "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+  "link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+  "source": "Project Zero",
+  "section": "Security research",
+  "published": "2026-12-10T16:00:00+08:00"
+ }
+]
