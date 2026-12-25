@@ -22,7 +22,7 @@ from urllib.parse import urlsplit
 from defusedxml.ElementTree import fromstring
 
 from news import LIMITS, feed_report, mycert_date, select
-from theme import STYLE, barcode, hud, pixel_text, reticle, spine
+from theme import STYLE, emblem, pixel_text, strip
 
 ROOT = Path(__file__).parent
 MYT = timezone(timedelta(hours=8), "MYT")  # Malaysia has no daylight saving
@@ -293,8 +293,6 @@ def render(now, kev, scores, epss_ok, news, watchlist, removed=None):
 <style>{STYLE}</style>
 </head>
 <body>
-{spine()}
-{hud()}
 <div class="page">
 <nav class="box"><span>DAILY-BRIEF</span>{nav}</nav>
 <header class="box">
@@ -302,11 +300,12 @@ def render(now, kev, scores, epss_ok, news, watchlist, removed=None):
 <span class="tag">// THREAT FEED</span>
 <h1>{pixel_text("DAILY-BRIEF")}</h1>
 <p>Last updated {now.astimezone(MYT):%d %b %Y, %H:%M} (Asia/Kuala_Lumpur)</p>
-{barcode()}
+{strip()}
 </div>
-{reticle()}
+{emblem()}
 </header>
-{body}</div>
+{body}{strip("strip foot")}
+</div>
 </body>
 </html>
 """
