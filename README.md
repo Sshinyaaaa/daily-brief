@@ -17,4 +17,6 @@ with code 1 and leaves the previous page as it was.
 - **Watchlist:** edit `watchlist.json`. Names and aliases match whole words, ignoring
   case, in the KEV vendor, product and vulnerability name.
 - **Feeds:** edit `FEEDS` in `scrape.py`.
-- **Periods:** "Watchlist" covers 30 days, new CVEs 7 days, headlines 7 days.
+- **Periods:** "Watchlist" covers 30 days, new CVEs 7 days. Headline sections have
+  their own limits in `LIMITS` in `news.py`.
+- **Headline filters:** topic filters, per-source caps and duplicate removal are in `news.py`.

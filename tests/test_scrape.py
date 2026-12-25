@@ -5,12 +5,13 @@ import io
 import sys
 import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import news
 import scrape
 
 FIXTURES = Path(__file__).parent / "fixtures"
@@ -147,7 +148,7 @@ class FailureTests(unittest.TestCase):
         self.assertIn("Atom headline", section(page, "Tech"))
 
     def test_none_in_period_differs_from_unavailable(self):
-        with mock.patch.object(scrape, "NEWS_DAYS", 0):
+        with mock.patch.dict(news.LIMITS, {"Security": (5, 0)}):
             text = section(build(), "Security")
         self.assertIn("None in this period", text)
         self.assertNotIn("unavailable", text)
@@ -196,8 +197,159 @@ class RenderTests(unittest.TestCase):
         page = build()
         self.assertIn("25 Dec 2026, 14:00 (Asia/Kuala_Lumpur)", page)
         self.assertNotIn("ARTICLE BODY TEXT", page)
-        self.assertNotIn("Old headline", page)
+        self.assertNotIn("Old headline", section(page, "Security"))
         self.assertIn("Headline one \u2019s", page)
+
+
+def item(title, hours=1, url=None):
+    return (title, url or "https://example.com/" + title, NOW - timedelta(hours=hours))
+
+
+def pick(section, *feeds, removed=None):
+    picked = news.select({section: list(feeds)}, NOW, removed)[section]
+    return [title for _, title, _, _ in picked]
+
+
+# Titles too unlike each other to count as duplicates.
+WORDS = ["harbour reopens", "rice prices climb", "new museum wing", "rail timetable", "forest survey",
+         "school holidays", "satellite launch", "bridge repairs"]
+
+
+class FootballTests(unittest.TestCase):
+    def test_keeps_only_club_national_team_and_league(self):
+        keep = ["Harimau Malaya name squad", "Selangor FC win again", "Selangor F.C. sign striker",
+                "Super League Malaysia fixtures", "Liga Super: JDT top", "Malaysia Super League restarts"]
+        drop = ["Selangor sukan squad announced", "Selangor badminton open", "Super League plans in Europe",
+                "Harimau Muda lose"]
+        for title in keep:
+            self.assertIsNone(news.rejection("Football", title), title)
+        for title in drop:
+            self.assertIsNotNone(news.rejection("Football", title), title)
+
+    def test_accepts_every_selangor_fc_item_and_has_no_source_cap(self):
+        club = [item(w, i) for i, w in enumerate(WORDS[:5])]
+        titles = pick("Football", ("Selangor FC", club), ("Malay Mail Sports", [item("Selangor golf")]))
+        self.assertEqual(titles, WORDS[:5])
+
+
+class FootballClueTests(unittest.TestCase):
+    def test_selangor_needs_a_football_clue(self):
+        for title in ("Selangor edge JDT in thriller", "Selangor coach wants focus", "Selangor sign new striker",
+                      "Selangor win 3-1", "Selangor eye FA Cup final", "Terengganu hold Selangor"):
+            self.assertIsNone(news.rejection("Football", title), title)
+        for title in ("Selangor", "Selangor announce state budget", "Selangor badminton coach quits",
+                      "Selangor beat Terengganu to Sukma hockey gold", "JDT win again"):
+            self.assertIsNotNone(news.rejection("Football", title), title)
+
+    def test_national_team_only_when_clearly_football(self):
+        for title in ("Malaysia striker ruled out of Asian Cup", "FAM names interim chief",
+                      "National football team fly to Hanoi"):
+            self.assertIsNone(news.rejection("Football", title), title)
+        for title in ("Malaysia reach world squash final", "National coach praises shuttlers",
+                      "Malaysia hockey goalkeeper retires", "Malaysia win 3-0"):
+            self.assertIsNotNone(news.rejection("Football", title), title)
+
+
+class ExploitationTests(unittest.TestCase):
+    def test_exploited_stories_beat_newer_ones_from_the_same_source(self):
+        source = [item(w, i) for i, w in enumerate(WORDS[:3])]
+        source.append(item("PaperCut warns of active exploitation", 50))
+        other = [item(w, 10 + i) for i, w in enumerate(WORDS[3:6])]
+        titles = pick("Security", ("A", source), ("B", other), ("C", [item(WORDS[6], 60)]))
+        self.assertIn("PaperCut warns of active exploitation", titles)
+        self.assertEqual(sum(t in titles for t in WORDS[:3]), 1)  # still two from A
+
+    def test_priority_applies_to_security_only(self):
+        source = [item(w, i) for i, w in enumerate(WORDS[:5])] + [item("A zero-day story", 50)]
+        self.assertNotIn("A zero-day story", pick("Hardware", ("A", source)))
+
+
+class WhitespaceAndPdpTests(unittest.TestCase):
+    def test_leading_whitespace_before_the_xml_declaration(self):
+        self.assertTrue(scrape.parse_feed(b"\n \r\n" + fixture("rss.xml")))
+        with self.assertRaises(ValueError):
+            scrape.parse_feed(b'\n<!DOCTYPE rss [<!ENTITY a "a">]><rss/>')
+
+    def test_mycert_filter_does_not_apply_to_pdp(self):
+        self.assertEqual(pick("Malaysian cyber", ("PDP", [item("Kenyataan media")])), ["Kenyataan media"])
+
+
+class MyCertTests(unittest.TestCase):
+    def test_date_comes_from_description_and_description_is_dropped(self):
+        items = scrape.parse_feed(fixture("mycert.xml"), date_from_description=news.mycert_date)
+        self.assertEqual(items[0][2], datetime(2026, 12, 24, 17, 35, tzinfo=news.MYT))
+        self.assertIsNone(items[3][2])
+        self.assertNotIn("SECRET", repr(items))
+
+    def test_keeps_scams_and_local_alerts_only(self):
+        removed = []
+        page_items = scrape.parse_feed(fixture("mycert.xml"), date_from_description=news.mycert_date)
+        titles = pick("Malaysian cyber", ("MyCERT", page_items), removed=removed)
+        self.assertEqual([t.split(":")[0] for t in titles], ["MA-1.122026", "MA-3.122026"])
+        self.assertEqual(sorted(r[3] for r in removed),
+                         ["no readable date", "not a scam, phishing or Malaysia-specific alert"])
+
+
+class SelectionTests(unittest.TestCase):
+    def test_two_per_source_when_others_can_fill(self):
+        a = [item(w, i) for i, w in enumerate(WORDS[:4])]
+        b = [item(w, 10 + i) for i, w in enumerate(WORDS[4:6])]
+        c = [item(WORDS[6], 20)]
+        self.assertEqual(pick("Security", ("A", a), ("B", b), ("C", c)), WORDS[:2] + WORDS[4:7])
+
+    def test_cap_relaxes_when_the_section_cannot_fill(self):
+        a = [item(w, i) for i, w in enumerate(WORDS[:7])]
+        self.assertEqual(pick("Security", ("A", a)), WORDS[:5])
+
+    def test_free_malaysia_today_stays_at_one(self):
+        removed = []
+        fmt = [item(w, i) for i, w in enumerate(WORDS[:4])]
+        titles = pick("Malaysia", ("Free Malaysia Today", fmt), removed=removed)
+        self.assertEqual(titles, WORDS[:1])
+        self.assertEqual({r[3] for r in removed}, {"source limit"})
+
+    def test_full_section_from_one_source_reports_no_cap_removals(self):
+        removed = []
+        pick("Hardware", ("A", [item(w, i) for i, w in enumerate(WORDS)]), removed=removed)
+        self.assertEqual(removed, [])
+
+    def test_near_duplicates_across_sections(self):
+        removed = []
+        picked = news.select({
+            "Security": [("A", [item("PaperCut warns of active exploitation of flaws", url="https://a.example/1")])],
+            "Tech": [("B", [item("PaperCut warns of active exploitation of flaw", url="https://b.example/1"),
+                            item("PaperCut releases a new printer dashboard", url="https://b.example/2")])],
+        }, NOW, removed)
+        self.assertEqual(len(picked["Tech"]), 1)
+        self.assertTrue(removed[0][3].startswith("duplicate of A"))
+        self.assertFalse(news.near_duplicate("Windows 10 update breaks printing",
+                                             "Windows 11 update breaks printing"))
+
+    def test_shopping_titles(self):
+        for title in ("Best Black Friday deals on laptops", "Thermostat is 25 percent off", "SSD now 40% off",
+                      "Grab this promo voucher", "Deal: a GPU for less", "This $99 router deal is back",
+                      "Grab the laptop at $300 off", "Save $750 on this PC"):
+            self.assertEqual(news.rejection("Tech", title), "shopping title", title)
+            self.assertEqual(news.rejection("Hardware", title), "shopping title", title)
+        for title in ("OpenAI signs chip deal with AMD", "Firm closes $2 billion deal",
+                      "Discount store breach exposes cards",\
+                      "SMS offering 50% discount on your saman? It's a scam", "Patch this router flaw, deals team warned"):
+            self.assertIsNone(news.rejection("Tech", title), title)
+        self.assertIsNone(news.rejection("Security", "SSD now 40% off"))
+
+    def test_age_limit_per_section(self):
+        for name, (_, days) in news.LIMITS.items():
+            old = [("Selangor FC", [item("Fake phishing alert", hours=days * 24 + 1)])]
+            self.assertEqual(pick(name, *old), [], name)
+            new = [("Selangor FC", [item("Fake phishing alert", hours=days * 24 - 1)])]
+            self.assertEqual(len(pick(name, *new)), 1, name)
+
+    def test_log_counts_undated_and_warns_when_stale(self):
+        stale = datetime(2020, 1, 1, tzinfo=timezone.utc)
+        line = news.feed_report({"Tech": [("A", [("x", "u", stale), ("y", "v", None)])]})[0]
+        self.assertIn("WARNING", line)
+        self.assertIn("newest 2020-01-01", line)
+        self.assertIn("1 skipped without a date", line)
 
 
 if __name__ == "__main__":

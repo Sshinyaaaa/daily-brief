@@ -15,11 +15,13 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from functools import partial
 from pathlib import Path
 from urllib.parse import urlsplit
 
 from defusedxml.ElementTree import fromstring
 
+from news import LIMITS, feed_report, mycert_date, select
 from theme import STYLE, barcode, hud, pixel_text, reticle, spine
 
 ROOT = Path(__file__).parent
@@ -33,15 +35,32 @@ FEEDS = {
         ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
         ("SecurityWeek", "https://www.securityweek.com/feed/"),
     ],
+    "Malaysian cyber": [
+        ("MyCERT", "https://www.mycert.org.my/portal/rss"),
+        ("PDP", "https://www.pdp.gov.my/feed/"),
+    ],
+    "Security research": [
+        ("Project Zero", "https://projectzero.google/feed.xml"),
+        ("PortSwigger Research", "https://portswigger.net/research/rss"),
+        ("watchTowr Labs", "https://labs.watchtowr.com/rss/"),
+    ],
     "Tech": [
         ("Ars Technica", "https://feeds.arstechnica.com/arstechnica/index"),
         ("The Verge", "https://www.theverge.com/rss/index.xml"),
+        ("SoyaCincau", "https://soyacincau.com/feed/"),
     ],
     "Hardware": [("Tom's Hardware", "https://www.tomshardware.com/feeds.xml")],
     "Malaysia": [
         ("Malay Mail", "https://www.malaymail.com/feed/rss/malaysia"),
         ("Free Malaysia Today", "https://www.freemalaysiatoday.com/feed"),
+        ("Malaysiakini", "https://www.malaysiakini.com/en/rss/news.rss"),
+        ("MalaysiaNow", "https://www.malaysianow.com/feed"),
     ],
+    "Football": [
+        ("Selangor FC", "https://selangorfc.com/feed/"),
+        ("Malay Mail Sports", "https://www.malaymail.com/feed/rss/sports"),
+    ],
+    "Weekend read": [("Aeon", "https://aeon.co/feed.rss")],
 }
 
 TIMEOUT = 20  # seconds per socket operation
@@ -52,8 +71,6 @@ MAX_EPSS = 1_000_000
 EPSS_BATCH = 100
 WATCHLIST_DAYS = 30
 NEW_DAYS = 7
-NEWS_DAYS = 7
-MAX_HEADLINES = 5
 CVE_RE = re.compile(r"CVE-\d{4}-\d{4,}")
 
 
@@ -103,27 +120,36 @@ def parse_date(text):
     return None
 
 
-def parse_feed(body):
-    """Parse RSS or Atom into [(title, link, date or None)]."""
-    root = fromstring(body, forbid_dtd=True)
+def parse_feed(body, date_from_description=None):
+    """Parse RSS or Atom into [(title, link, date or None)].
+
+    date_from_description reads a date from the description of a feed that has
+    no date element. The description itself is never kept.
+    """
+    # Some feeds (PDP) send a blank line before the XML declaration.
+    root = fromstring(body.lstrip(), forbid_dtd=True)
     if local_name(root) not in ("rss", "feed", "RDF"):
         raise ValueError("not an RSS or Atom feed")
     items = []
     for element in root.iter():
         if local_name(element) not in ("item", "entry"):
             continue
-        title, link, dates = "", None, {}
+        title, link, dates, description = "", None, {}, ""
         for child in element:
             name = local_name(child)
             if name == "title":
                 title = "".join(child.itertext())
             elif name == "link" and child.get("rel", "alternate") == "alternate":
                 link = link or safe_link(child.get("href") or child.text)
+            elif name == "description":
+                description = "".join(child.itertext())
             elif name in ("pubDate", "published", "updated", "date"):
                 dates[name] = parse_date(child.text)
         # Titles are often entity-encoded twice; render() escapes them again.
         title = " ".join(html.unescape(title).split())[:300]
         when = dates.get("pubDate") or dates.get("published") or dates.get("date") or dates.get("updated")
+        if not when and date_from_description:
+            when = date_from_description(html.unescape(re.sub(r"<[^>]*>", " ", description)))
         if title and link:
             items.append((title, link, when))
     return items
@@ -225,7 +251,7 @@ def cve_row(entry, scores, tags=()):
             + f"<small>{html.escape(' · '.join(details))}</small>")
 
 
-def render(now, kev, scores, epss_ok, news, watchlist):
+def render(now, kev, scores, epss_ok, news, watchlist, removed=None):
     """kev is a list of entries or None; news maps section -> [(source, items or None)]."""
     today = now.astimezone(MYT).date()
     sections = []
@@ -240,26 +266,20 @@ def render(now, kev, scores, epss_ok, news, watchlist):
     sections.append((f"Watchlist (last {WATCHLIST_DAYS} days)", CAVEAT + watched))
     sections.append((f"Newly exploited CVEs (last {NEW_DAYS} days)", newest))
 
-    cutoff = now - timedelta(days=NEWS_DAYS)
-    oldest = datetime.min.replace(tzinfo=timezone.utc)
-    for section, feeds in news.items():
+    picked = select(news, now, removed)
+    for section in LIMITS:
+        feeds = news.get(section, [])
         down = "".join(unavailable(source) for source, items in feeds if items is None)
-        rows, seen = [], set()
-        found = [(source, *item) for source, items in feeds if items is not None for item in items]
-        found.sort(key=lambda f: f[3] or oldest, reverse=True)
-        for source, title, url, when in found:
-            if url in seen or (when and when < cutoff):
-                continue
-            seen.add(url)
-            rows.append(link(url, title) + f"<small>{html.escape(source)}</small>")
-            if len(rows) == MAX_HEADLINES:
-                break
+        rows = [link(url, title) + f"<small>{html.escape(source)}</small>"
+                for source, title, url, _ in picked[section]]
         # With every feed down there is nothing to say "none" about.
         all_down = all(items is None for _, items in feeds)
         sections.append((section, down + ("" if all_down else as_list(rows))))
 
-    ids = [title.split()[0].lower() for title, _ in sections]
-    nav = "".join(f'<a href="#{i}">{"New CVEs" if i == "newly" else i.title()}</a>' for i in ids)
+    names = [title.split(" (")[0] for title, _ in sections]
+    ids = [name.lower().replace(" ", "-") for name in names]
+    nav = "".join(f'<a href="#{i}">{"New CVEs" if n == "Newly exploited CVEs" else n}</a>'
+                  for i, n in zip(ids, names))
     body = "".join(f'<section class="box" id="{i}">\n<h2>{html.escape(t)}</h2>\n{c}\n</section>\n'
                    for i, (t, c) in zip(ids, sections))
     return f"""<!doctype html>
@@ -303,12 +323,14 @@ def attempt(label, url, max_bytes, parse, get):
         return None
 
 
-def build(watchlist, get=fetch, now=None):
+def build(watchlist, get=fetch, now=None, removed=None):
     """Return the page HTML, or None if every source failed."""
     now = now or datetime.now(timezone.utc)
     with ThreadPoolExecutor(8) as pool:
         kev_job = pool.submit(attempt, "CISA KEV", KEV_URL, MAX_KEV, parse_kev, get)
-        jobs = {section: [(source, pool.submit(attempt, source, url, MAX_FEED, parse_feed, get))
+        parsers = {"MyCERT": partial(parse_feed, date_from_description=mycert_date)}
+        jobs = {section: [(source, pool.submit(attempt, source, url, MAX_FEED,
+                                                parsers.get(source, parse_feed), get))
                           for source, url in feeds]
                 for section, feeds in FEEDS.items()}
         kev = kev_job.result()
@@ -319,11 +341,14 @@ def build(watchlist, get=fetch, now=None):
     if kev is None and all(items is None for feeds in news.values() for _, items in feeds):
         return None
 
+    for line in feed_report(news):
+        print(line, file=sys.stderr)
+
     scores, epss_ok = {}, True
     if kev is not None:
         wanted = recent(kev, now.astimezone(MYT).date(), max(WATCHLIST_DAYS, NEW_DAYS))
         scores, epss_ok = fetch_epss([e["cve"] for e in wanted], get)
-    return render(now, kev, scores, epss_ok, news, watchlist)
+    return render(now, kev, scores, epss_ok, news, watchlist, removed)
 
 
 def main(out=ROOT / "site" / "index.html", get=fetch):
