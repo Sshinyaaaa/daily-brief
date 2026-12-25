@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<item><title><![CDATA[<script>alert(1)</script>"><img src=x onerror=alert(2)>]]></title><link>https://example.com/a?x="onmouseover="alert(3)</link><pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Script link</title><link>javascript:alert(1)</link><pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Data link</title><link>data:text/html,hello</link><pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate></item>
+</channel></rss>

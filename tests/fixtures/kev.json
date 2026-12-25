@@ -1,0 +1,8 @@
+{"vulnerabilities": [
+  {"cveID": "CVE-2026-0001", "vendorProject": "Google", "product": "Chromium V8", "vulnerabilityName": "Google Chromium V8 Type Confusion Vulnerability", "dateAdded": "2026-12-24"},
+  {"cveID": "CVE-2026-0002", "vendorProject": "ExampleDev", "product": "Gallery", "vulnerabilityName": "WordPress Gallery Plugin File Upload Vulnerability", "dateAdded": "2026-12-23"},
+  {"cveID": "CVE-2026-0003", "vendorProject": "Acme", "product": "Router", "vulnerabilityName": "Acme Router <b>Injection</b> Vulnerability", "dateAdded": "2026-12-22"},
+  {"cveID": "CVE-2026-0004", "vendorProject": "Microsoft", "product": "Win32k", "vulnerabilityName": "Microsoft Win32k Privilege Escalation Vulnerability", "dateAdded": "2026-12-01"},
+  {"cveID": "CVE-2026-0005", "vendorProject": "D-Link", "product": "DIR-000", "vulnerabilityName": "D-Link DIR-000 Command Injection Vulnerability", "dateAdded": "2026-10-01"},
+  {"cveID": "CVE-2026-0006", "vendorProject": "Docker", "product": "Desktop", "vulnerabilityName": "Docker Desktop Unscored Vulnerability", "dateAdded": "2026-12-24"}
+]}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Fixture</title>
+<entry><title>Atom headline</title><link rel="alternate" href="https://example.com/atom"/><published>2026-12-24T11:00:00-05:00</published></entry>
+</feed>

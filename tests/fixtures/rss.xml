@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Fixture</title>
+<item><title>Headline one &amp;#8217;s</title><link>https://example.com/1</link><pubDate>Thu, 24 Dec 2026 10:00:00 +0800</pubDate><description>ARTICLE BODY TEXT</description></item>
+<item><title>Old headline</title><link>https://example.com/old</link><pubDate>Tue, 01 Dec 2026 10:00:00 +0000</pubDate></item>
+</channel></rss>

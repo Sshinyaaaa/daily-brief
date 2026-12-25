@@ -1,0 +1,12 @@
+[
+  {"name": "Windows", "aliases": ["Win32k"]},
+  {"name": "VMware", "aliases": ["vCenter", "ESXi"]},
+  {"name": "Docker", "aliases": ["Moby", "runc", "containerd"]},
+  {"name": "WordPress", "aliases": []},
+  {"name": "PostgreSQL", "aliases": ["Postgres"]},
+  {"name": "Chrome", "aliases": ["Chromium"]},
+  {"name": "Android", "aliases": ["Pixel"]},
+  {"name": "D-Link", "aliases": ["DLink"]},
+  {"name": "TP-Link", "aliases": ["TPLink"]},
+  {"name": "ZTE", "aliases": []}
+]
