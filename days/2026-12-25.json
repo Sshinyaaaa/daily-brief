@@ -1,5 +1,635 @@
 [
  {
+  "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+  "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+  "source": "The Hacker News",
+  "section": "Security",
+  "published": "2026-12-25T23:53:47+08:00"
+ },
+ {
+  "title": "China vows to retaliate against US chip export controls",
+  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/china-vows-to-retaliate-against-us-chip-export-controls",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T23:46:45+08:00"
+ },
+ {
+  "title": "Operasi padam api Kayu Madang masuk hari ke-10",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/operasi-padam-api-kayu-madang-masuk-hari-ke-10",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T23:45:35+08:00"
+ },
+ {
+  "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/pope-prays-for-gaza-sudan-ukraine-in-christmas-blessing",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T23:33:00+08:00"
+ },
+ {
+  "title": "Christmas rice distribution rumour sparks deadly crush in Nigeria, killing 19",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/christmas-rice-distribution-rumour-sparks-deadly-crush-in-nigeria-killing-19",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T23:28:24+08:00"
+ },
+ {
+  "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters",
+  "link": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-25T23:28:06+08:00"
+ },
+ {
+  "title": "SoyaCincau Awards 2026: Best Telcos of the Year",
+  "link": "https://soyacincau.com/2026/12/25/soyacincau-awards-2026-best-telcos-malaysia/",
+  "source": "SoyaCincau",
+  "section": "Tech",
+  "published": "2026-12-25T23:22:55+08:00"
+ },
+ {
+  "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+  "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+  "source": "BleepingComputer",
+  "section": "Security",
+  "published": "2026-12-25T23:21:32+08:00"
+ },
+ {
+  "title": "Asyraf minta ahli Umno tidak serang Johari",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/asyraf-minta-ahli-umno-tidak-serang-johari",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T23:11:00+08:00"
+ },
+ {
+  "title": "Don’t attack Johari for his decision, remain united, Umno members told",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/don-t-attack-johari-for-his-decision-remain-united-umno-members-told",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T23:10:00+08:00"
+ },
+ {
+  "title": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
+  "link": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-25T23:00:00+08:00"
+ },
+ {
+  "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
+  "link": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-25T23:00:00+08:00"
+ },
+ {
+  "title": "Iraqis return to deserted Saddam hometown after years away",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/iraqis-return-to-deserted-saddam-hometown-after-years-away",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T22:59:14+08:00"
+ },
+ {
+  "title": "Firefighting efforts at Kayu Madang landfill in Kota Kinabalu enter 10th day",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/firefighting-efforts-at-kayu-madang-landfill-in-kota-kinabalu-enter-10th-day",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T22:55:00+08:00"
+ },
+ {
+  "title": "Firemen rescue injured hiker at Cherok Tok Kun",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/firemen-rescue-injured-hiker-at-cherok-tok-kun",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T22:43:00+08:00"
+ },
+ {
+  "title": "Thai Airways appoints first female CEO",
+  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/thai-airways-appoints-first-female-ceo",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T22:37:00+08:00"
+ },
+ {
+  "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
+  "link": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-25T22:30:00+08:00"
+ },
+ {
+  "title": "Kedaulatan Sabah dalam Malaysia muktamad",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/kedaulatan-sabah-dalam-malaysia-muktamad",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T22:21:00+08:00"
+ },
+ {
+  "title": "Sabah fisherman who went missing found dead in mangrove swamp",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/sabah-fisherman-who-went-missing-found-dead-in-mangrove-swamp",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T22:10:00+08:00"
+ },
+ {
+  "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+  "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-25T22:00:00+08:00"
+ },
+ {
+  "title": "King Charles leads royal family at Christmas service",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/king-charles-leads-royal-family-at-christmas-service-without-camilla",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T21:44:00+08:00"
+ },
+ {
+  "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-25T21:29:07+08:00"
+ },
+ {
+  "title": "Ukraine, Russia report violations as Christmas truce nears end",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/ukraine-russia-report-violations-as-christmas-truce-nears-end",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T21:25:00+08:00"
+ },
+ {
+  "title": "Finland says object shot down was likely a Russian cruise missile",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/finland-says-object-it-shot-down-was-likely-a-russian-cruise-missile",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T21:17:00+08:00"
+ },
+ {
+  "title": "Bangladeshi residents fear new violence as Hasina vows return",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/bangladeshi-residents-fear-new-violence-as-hasina-vows-return",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T21:03:00+08:00"
+ },
+ {
+  "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-25T21:00:00+08:00"
+ },
+ {
+  "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+  "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+  "source": "The Verge",
+  "section": "Tech",
+  "published": "2026-12-25T21:00:00+08:00"
+ },
+ {
+  "title": "Johari utamakan kepentingan negara berbanding politik kepartian, kata Salleh",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/johari-utamakan-kepentingan-negara-berbanding-politik-kepartian-kata-salleh",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T20:51:00+08:00"
+ },
+ {
+  "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
+  "link": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-25T20:37:27+08:00"
+ },
+ {
+  "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+  "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+  "source": "SecurityWeek",
+  "section": "Security",
+  "published": "2026-12-25T20:33:46+08:00"
+ },
+ {
+  "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-25T20:30:00+08:00"
+ },
+ {
+  "title": "Johari has chosen to put national interests above party politics, says Salleh",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/johari-has-chosen-to-put-national-interests-above-party-politics-says-salleh",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T20:29:00+08:00"
+ },
+ {
+  "title": "Ketua hakim syarie pertama meninggal dunia pada usia 87",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/ketua-hakim-syarie-pertama-meninggal-dunia-pada-usia-87",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T20:19:00+08:00"
+ },
+ {
+  "title": "Johor police classify soldier’s fall into Sungai Sedili as missing person case",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/25/johor-police-classify-soldiers-fall-into-sungai-sedili-as-missing-person-case/248489",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-25T20:13:00+08:00"
+ },
+ {
+  "title": "Sudan’s army says RSF attacked from Ethiopia as drones strike eastern city",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/sudan-s-army-says-rsf-attacked-from-ethiopia-as-drones-strike-eastern-city",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T20:10:00+08:00"
+ },
+ {
+  "title": "All PLUS lanes near Menora Tunnel reopen after six-hour operation to clear two trailers",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/25/all-plus-lanes-near-menora-tunnel-reopen-after-six-hour-operation-to-clear-two-trailers/248488",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-25T20:01:00+08:00"
+ },
+ {
+  "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads",
+  "link": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-25T20:00:00+08:00"
+ },
+ {
+  "title": "Volkswagen is the canary in China’s automotive coal mine",
+  "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+  "source": "The Verge",
+  "section": "Tech",
+  "published": "2026-12-25T20:00:00+08:00"
+ },
+ {
+  "title": "Jensen Huang and the dark side of the founder myth",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+  "source": "The Verge",
+  "section": "Tech",
+  "published": "2026-12-25T20:00:00+08:00"
+ },
+ {
+  "title": "Labis-Bekok REE: DOE urged to hold public dialogue, justify deadline decision",
+  "link": "https://www.malaysiakini.com/news/917200-labis-bekok-ree-doe-urged-to-hold-public-dialogue-justify-deadline-decision",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2026-12-25T20:00:00+08:00"
+ },
+ {
+  "title": "Umno division leader hits back at Puad for mocking Umno-PAS unity efforts",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/umno-division-leader-hits-back-at-puad-for-mocking-umno-pas-unity-efforts",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T20:00:00+08:00"
+ },
+ {
+  "title": "Pemimpin bahagian bidas Puad sindir usaha penyatuan ummah Umno-PAS",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/pemimpin-bahagian-bidas-puad-sindir-usaha-penyatuan-ummah-umno-pas",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T20:00:00+08:00"
+ },
+ {
+  "title": "First chief syarie judge Ghazali dies at 87",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/first-chief-syarie-judge-ghazali-dies-at-87",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T19:52:00+08:00"
+ },
+ {
+  "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted",
+  "link": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-25T19:44:57+08:00"
+ },
+ {
+  "title": "Big muscles, bigger bills: Malaysia’s bodybuilders seek funding boost ahead of 2027 SEA Games",
+  "link": "https://www.malaymail.com/news/sports/2026/12/25/big-muscles-bigger-bills-malaysias-bodybuilders-seek-funding-boost-ahead-of-2027-sea-games/248486",
+  "source": "Malay Mail Sports",
+  "section": "Football",
+  "published": "2026-12-25T19:40:00+08:00"
+ },
+ {
+  "title": "At least 115 killed in 4 days of flooding in Kinshasa",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/at-least-115-killed-in-4-days-of-flooding-in-kinshasa",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T19:39:35+08:00"
+ },
+ {
+  "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator",
+  "link": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-25T19:30:00+08:00"
+ },
+ {
+  "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/asian-markets-mixed-as-us-china-trade-truce-offsets-chip-tensions",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T19:26:04+08:00"
+ },
+ {
+  "title": "Police widen search for missing 84-year-old man to Pengkalan Hulu in Perak",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/25/police-widen-search-for-missing-84-year-old-man-to-pengkalan-hulu-in-perak/248484",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-25T19:19:00+08:00"
+ },
+ {
+  "title": "UK’s Queen Camilla to miss Christmas service due to flu",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/uk-s-queen-camilla-to-miss-christmas-service-due-to-flu",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T19:09:22+08:00"
+ },
+ {
+  "title": "Fisherman missing after boat capsizes in Wallace Bay found dead in Sungai Gagasan mangroves in Tawau",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/25/fisherman-missing-after-boat-capsizes-in-wallace-bay-found-dead-in-sungai-gagasan-mangroves-in-tawau/248482",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-25T19:06:00+08:00"
+ },
+ {
+  "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+  "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+  "source": "Ars Technica",
+  "section": "Tech",
+  "published": "2026-12-25T19:00:28+08:00"
+ },
+ {
+  "title": "Saya persembah nasihat terima peletakan jawatan Zahid, kata Anwar",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/saya-persembah-nasihat-terima-peletakan-jawatan-zahid-kata-anwar",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T18:41:00+08:00"
+ },
+ {
+  "title": "Pope Leo warns of AI risks in Christmas sermon",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/pope-leo-warns-of-ai-risks-in-christmas-sermon",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T18:33:00+08:00"
+ },
+ {
+  "title": "PM: I advised Agong to accept Zahid's resignation, no other choice",
+  "link": "https://www.malaysiakini.com/news/917202-pm-i-advised-agong-to-accept-zahids-resignation-says-he-had-no-choice",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2026-12-25T18:18:25+08:00"
+ },
+ {
+  "title": "Taiping council says Malaysian elephants Dara, Amoi and Kelat get varied diet at Japan zoo",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/25/taiping-council-says-malaysian-elephants-dara-amoi-and-kelat-get-varied-diet-at-japan-zoo/248479",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-25T18:16:00+08:00"
+ },
+ {
+  "title": "France secures faster access to new pancreatic cancer treatment, says Macron",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/france-secures-faster-access-to-new-pancreatic-cancer-treatment-says-macron",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T18:15:36+08:00"
+ },
+ {
+  "title": "I advised king to accept Zahid’s resignation, says Anwar",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/i-advised-king-to-accept-zahid-s-resignation-says-anwar",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T18:13:00+08:00"
+ },
+ {
+  "title": "MetMalaysia warns of thunderstorms across 10 states, KL and Putrajaya this evening",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/25/metmalaysia-warns-of-thunderstorms-across-10-states-kl-and-putrajaya-this-evening/248478",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-25T18:12:00+08:00"
+ },
+ {
+  "title": "A Fixed-Term Parliament Act will curb excessive politicking, says group",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/a-fixed-term-parliament-act-will-curb-excessive-politicking-says-group",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T18:03:00+08:00"
+ },
+ {
+  "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+  "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+  "source": "The Hacker News",
+  "section": "Security",
+  "published": "2026-12-25T18:01:01+08:00"
+ },
+ {
+  "title": "‘He lost confidence in me’: Anwar explains why he advised King to accept Zahid’s resignation",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/25/he-lost-confidence-in-me-anwar-explains-why-he-advised-king-to-accept-zahids-resignation/248477",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-25T17:53:00+08:00"
+ },
+ {
+  "title": "Soldier reported missing after falling into river in Johor",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/soldier-reported-missing-after-falling-into-river-in-johor",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T17:50:00+08:00"
+ },
+ {
+  "title": "Anwar vows tougher crackdown on abuse of power, warns against favouritism in contracts and scholarships",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/25/anwar-vows-tougher-crackdown-on-abuse-of-power-warns-against-favouritism-in-contracts-and-scholarships/248476",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-25T17:46:00+08:00"
+ },
+ {
+  "title": "Japan says data of 300,000 people exposed after cyberattack",
+  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/japan-says-data-of-300-000-people-exposed-after-cyberattack",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T17:38:00+08:00"
+ },
+ {
+  "title": "Sistem ‘Parlimen Penggal Tetap’ boleh kurangkan ‘politicking’, kata NGO",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/sistem-parlimen-penggal-tetap-boleh-kurangkan-politicking-kata-ngo",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T17:38:00+08:00"
+ },
+ {
+  "title": "Kerajaan perpaduan buah hasil, tidak perlu tukar, kata MP",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/kerajaan-perpaduan-buah-hasil-tidak-perlu-tukar-kata-mp",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T17:29:00+08:00"
+ },
+ {
+  "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+  "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+  "source": "The Hacker News",
+  "section": "Security",
+  "published": "2026-12-25T17:15:38+08:00"
+ },
+ {
+  "title": "Take leave as Umno president to resolve political impasse, Mahfuz tells Zahid",
+  "link": "https://www.malaysiakini.com/news/917197-take-leave-as-umno-president-to-resolve-political-impasse-mahfuz-tells-zahid",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2026-12-25T17:09:34+08:00"
+ },
+ {
+  "title": "Crimean Bridge reopens after Ukrainian strikes caused damage, says Russia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/crimean-bridge-reopens-after-ukraine-strikes-cause-damage-say-russian-authorities",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T17:09:00+08:00"
+ },
+ {
+  "title": "Cable theft disrupts ECRL services less than 2 weeks after launch",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/cable-theft-disrupts-ecrl-services-less-than-2-weeks-after-launch",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T17:02:00+08:00"
+ },
+ {
+  "title": "China says US should ‘cease threats of force’ against Cuba",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/china-says-us-should-cease-threats-of-force-against-cuba",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T16:52:00+08:00"
+ },
+ {
+  "title": "Unity govt has produced results, no need to change it, says MP",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/unity-govt-has-produced-results-no-need-to-change-it-says-mp",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T16:51:00+08:00"
+ },
+ {
+  "title": "Man linked to string of Dungun break-ins nabbed in Rantau Panjang",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/25/man-linked-to-string-of-dungun-break-ins-nabbed-in-rantau-panjang/248470",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-25T16:45:00+08:00"
+ },
+ {
+  "title": "Cockfighting birds seized in RM170,000 smuggling bust off Sabah coast",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/25/cockfighting-birds-seized-in-rm170000-smuggling-bust-off-sabah-coast/248471",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-25T16:45:00+08:00"
+ },
+ {
+  "title": "PM says no need to dissolve Parliament, govt still has majority support",
+  "link": "https://www.malaysiakini.com/news/917196-pm-says-no-need-to-dissolve-parliament-govt-still-has-majority-mp-support",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2026-12-25T16:43:45+08:00"
+ },
+ {
+  "title": "Anwar reaffirms Malaysia’s support for Myanmar peace process in call with Min Aung Hlaing",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/25/anwar-reaffirms-malaysias-support-for-myanmar-peace-process-in-call-with-min-aung-hlaing/248469",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-25T16:42:00+08:00"
+ },
+ {
+  "title": "China plans unmanned lunar lander test in 2027 ahead of crewed mission",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/china-plans-unmanned-lunar-lander-test-in-2027-ahead-of-crewed-mission",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T16:32:00+08:00"
+ },
+ {
+  "title": "‘Nak bubar sebab apa?’ PM tegaskan kerajaan masih stabil",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/nak-bubar-sebab-apa-pm-tegaskan-kerajaan-masih-stabil",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T16:30:00+08:00"
+ },
+ {
+  "title": "Desire for power behind calls to dissolve Parliament, says Anwar",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/only-desire-to-seize-power-drives-calls-for-parliament-s-dissolution-says-anwar",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T16:22:00+08:00"
+ },
+ {
+  "title": "Anwar discusses peace process with Myanmar president by phone",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/anwar-discusses-peace-process-with-myanmar-president-by-phone",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T16:21:00+08:00"
+ },
+ {
+  "title": "Soldier missing after falling into Sungai Sedili in Kota Tinggi during army exercise",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/25/soldier-missing-after-falling-into-sungai-sedili-in-kota-tinggi-during-army-exercise/248465",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-25T16:16:00+08:00"
+ },
+ {
+  "title": "Crash involving 2 trailer lorries causes 20km jam on North-South Expressway",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/25/crash-involving-2-trailer-lorries-causes-20km-jam-on-north-south-expressway",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T16:07:00+08:00"
+ },
+ {
+  "title": "Boost eWallet is back after over a week but DuitNow QR and fund transfers are still unavailable",
+  "link": "https://soyacincau.com/2026/12/25/boost-ewallet-restored-but-limited-services-no-duitnow-qr/",
+  "source": "SoyaCincau",
+  "section": "Tech",
+  "published": "2026-12-25T16:03:28+08:00"
+ },
+ {
+  "title": "Japan agrees to record US$10bil payment for hosting US troops",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/25/japan-agrees-record-us-10bil-payment-for-hosting-us-troops",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T16:03:00+08:00"
+ },
+ {
+  "title": "Sabah claim: Putrajaya urged to summon Philippine envoy, issue protest note",
+  "link": "https://www.malaysiakini.com/news/917192-sabah-claim-putrajaya-urged-to-summon-philippine-envoy-issue-protest-note",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2026-12-25T16:01:58+08:00"
+ },
+ {
+  "title": "No reason to dissolve Parliament when government remains stable, says Anwar",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/25/no-reason-to-dissolve-parliament-when-government-remains-stable-says-anwar/248463",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-25T16:00:00+08:00"
+ },
+ {
+  "title": "Sesak 20km susulan kemalangan berhampiran Terowong Menora",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/25/sesak-20km-susulan-kemalangan-berhampiran-terowong-menora",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T15:51:00+08:00"
+ },
+ {
+  "title": "China’s stocks log worst week in 2 months on tighter US chip curbs",
+  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/25/china-s-stocks-log-worst-week-in-2-months-on-tighter-us-chip-curbs",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-25T15:46:45+08:00"
+ },
+ {
+  "title": "U Mobile restricts MyUMobile app access overseas, requires data roaming until 4 January",
+  "link": "https://soyacincau.com/2026/12/25/u-mobile-block-myumobile-app-access-overseas-requires-data-roaming-until-4-january/",
+  "source": "SoyaCincau",
+  "section": "Tech",
+  "published": "2026-12-25T15:39:08+08:00"
+ },
+ {
   "title": "'Even president hasn't said anything', Johari hits back at claims his Umno membership revoked",
   "source": "Malaysiakini",
   "section": "Malaysia",
