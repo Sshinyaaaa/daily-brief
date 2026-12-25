@@ -3,6 +3,7 @@
 import re
 from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
+from urllib.parse import urlsplit
 
 MYT = timezone(timedelta(hours=8), "MYT")
 
@@ -13,12 +14,12 @@ LIMITS = {
     "Security research": (3, 60),
     "Tech": (5, 7),
     "Hardware": (5, 7),
-    "Malaysia": (5, 7),
+    "Malaysia": (10, 7),
     "Football": (5, 7),
     "Weekend read": (2, 14),
 }
 PER_SOURCE = 2  # relaxed when other sources cannot fill a section
-STRICT_CAPS = {"Free Malaysia Today": 1}  # never relaxed: it posts in Malay and English
+SECTION_CAPS = {"Malaysia": 3}
 NO_CAPS = {"Football"}
 SIMILARITY = 0.9  # high on purpose: keep both when unsure
 
@@ -62,6 +63,18 @@ SHOPPING = re.compile(
 SECURITY_NEWS = re.compile(
     r"vulnerab|\bCVE-|patch|breach|exploit|hack|scam|phish|fraud|\bflaws?\b|zero[- ]day|malware|ransomware|security (fix|update)",
     re.IGNORECASE)
+
+
+def safe_link(url):
+    """Return url if it is a plain http(s) link, else None."""
+    url = (url or "").strip()
+    if any(ord(c) <= 32 for c in url):
+        return None
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return None
+    return url if parts.scheme in ("http", "https") and parts.netloc else None
 
 
 def mycert_date(description):
@@ -128,6 +141,8 @@ def select(news, now, removed=None):
                     reason = "no readable date"
                 elif when < cutoff:
                     reason = f"older than {days} days"
+                elif source == "Free Malaysia Today" and "/category/bahasa/" in url:
+                    reason = "Free Malaysia Today Bahasa story"
                 elif source == "Selangor FC":
                     reason = None
                 else:
@@ -158,13 +173,13 @@ def select(news, now, removed=None):
             if len(chosen) == most:
                 break
             source = item[0]
-            cap = STRICT_CAPS.get(source, None if section in NO_CAPS else PER_SOURCE)
+            cap = None if section in NO_CAPS else SECTION_CAPS.get(section, PER_SOURCE)
             if cap is not None and counts.get(source, 0) >= cap:
                 over_cap.append(item)
             else:
                 take(item)
         for item in over_cap:
-            if len(chosen) < most and item[0] not in STRICT_CAPS:
+            if len(chosen) < most:
                 take(item)
             # Report it only if the cap, not the section being full, kept it out.
             elif len(chosen) < most or rank(item) > min(map(rank, chosen)):

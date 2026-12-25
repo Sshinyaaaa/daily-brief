@@ -4,6 +4,7 @@ Everything fetched is untrusted: it is size- and time-limited when read,
 validated when parsed, and escaped when rendered.
 """
 
+import argparse
 import base64
 import hashlib
 import html
@@ -13,7 +14,7 @@ import sys
 import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from functools import partial
 from pathlib import Path
@@ -21,10 +22,14 @@ from urllib.parse import urlsplit
 
 from defusedxml.ElementTree import fromstring
 
-from news import LIMITS, feed_report, mycert_date, select
+import archive
+from news import LIMITS, feed_report, mycert_date, safe_link, select
 from theme import STYLE, emblem, pixel_text, strip
 
 ROOT = Path(__file__).parent
+# "Refresh" opens this page, where the owner can press "Run workflow".
+ARCHIVE_STARTED = date(2026, 12, 25)  # earlier days hold only what feeds still listed then
+WORKFLOW_URL = "https://github.com/Sshinyaaaa/daily-brief/actions/workflows/pages.yml"
 MYT = timezone(timedelta(hours=8), "MYT")  # Malaysia has no daylight saving
 
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
@@ -89,18 +94,6 @@ def fetch(url, max_bytes):
             if time.monotonic() - start > DEADLINE:
                 raise TimeoutError("response too slow")
     return bytes(body)
-
-
-def safe_link(url):
-    """Return url if it is a plain http(s) link, else None."""
-    url = (url or "").strip()
-    if any(ord(c) <= 32 for c in url):
-        return None
-    try:
-        parts = urlsplit(url)
-    except ValueError:
-        return None
-    return url if parts.scheme in ("http", "https") and parts.netloc else None
 
 
 # --- Parsing ---------------------------------------------------------------
@@ -251,7 +244,67 @@ def cve_row(entry, scores, tags=()):
             + f"<small>{html.escape(' · '.join(details))}</small>")
 
 
-def render(now, kev, scores, epss_ok, news, watchlist, removed=None):
+def page(title, body):
+    """The HTML around every page; all of them share the same strict policy."""
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="{CSP}">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(title)}</title>
+<style>{STYLE}</style>
+</head>
+<body>
+<div class="page">
+{body}</div>
+</body>
+</html>
+"""
+
+
+def boxes(sections):
+    ids = [title.split(" (")[0].lower().replace(" ", "-") for title, _ in sections]
+    return ids, "".join(f'<section class="box" id="{i}">\n<h2>{html.escape(t)}</h2>\n{c}\n</section>\n'
+                        for i, (t, c) in zip(ids, sections))
+
+
+def day_link(day, prefix="day/"):
+    return f'<a href="{prefix}{day.isoformat()}.html">{day:%a %d %b %Y}</a>'
+
+
+def actions(today, days):
+    """The buttons at the top of the main page. No script: <details> opens the list."""
+    earlier = [day for day in sorted(days, reverse=True) if day < today]
+    listed = ("<ul>" + "".join(f"<li>{day_link(day)}</li>" for day in earlier) + "</ul>"
+              if earlier else "<p>No earlier days saved yet.</p>")
+    return (f'<div class="box actions">\n<a class="button" href="day/{today.isoformat()}.html">All of today\'s news</a>\n'
+            f'<details><summary class="button">Previous days</summary>{listed}</details>\n'
+            f'<a class="button" href="{html.escape(WORKFLOW_URL)}" rel="noopener noreferrer">Refresh</a>\n</div>\n')
+
+
+def render_day(day, records):
+    """One saved day, grouped by section, newest first."""
+    order = list(LIMITS) + sorted({r["section"] for r in records} - set(LIMITS))
+    sections = []
+    for section in order:
+        rows = [link(r["link"], r["title"])
+                + f"<small>{html.escape(r['source'])} · {r['published'].astimezone(MYT):%H:%M}</small>"
+                for r in records if r["section"] == section and safe_link(r["link"])]
+        if rows:
+            sections.append((section, as_list(rows)))
+    _, body = boxes(sections)
+    partial_note = (f"<p>Partial: archive started {ARCHIVE_STARTED:%d %b %Y}</p>"
+                    if day < ARCHIVE_STARTED else "")
+    return page(f"daily-brief {day.isoformat()}",
+                f'<div class="box actions"><a class="button" href="../index.html">Back to the brief</a></div>\n'
+                f'<header class="box"><div class="title"><h1 class="day">{day:%a %d %b %Y}</h1>'
+                f"<p>{len(records)} headlines, Malaysia time</p>{partial_note}</div></header>\n"
+                + (body or f'<section class="box">{NONE}</section>\n'))
+
+
+def render(now, kev, scores, epss_ok, news, watchlist, removed=None, days=()):
     """kev is a list of entries or None; news maps section -> [(source, items or None)]."""
     today = now.astimezone(MYT).date()
     sections = []
@@ -276,25 +329,11 @@ def render(now, kev, scores, epss_ok, news, watchlist, removed=None):
         all_down = all(items is None for _, items in feeds)
         sections.append((section, down + ("" if all_down else as_list(rows))))
 
+    ids, body = boxes(sections)
     names = [title.split(" (")[0] for title, _ in sections]
-    ids = [name.lower().replace(" ", "-") for name in names]
     nav = "".join(f'<a href="#{i}">{"New CVEs" if n == "Newly exploited CVEs" else n}</a>'
                   for i, n in zip(ids, names))
-    body = "".join(f'<section class="box" id="{i}">\n<h2>{html.escape(t)}</h2>\n{c}\n</section>\n'
-                   for i, (t, c) in zip(ids, sections))
-    return f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="{CSP}">
-<meta name="referrer" content="no-referrer">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>daily-brief</title>
-<style>{STYLE}</style>
-</head>
-<body>
-<div class="page">
-<nav class="box"><span>DAILY-BRIEF</span>{nav}</nav>
+    return page("daily-brief", f"""{actions(today, days)}<nav class="box"><span>DAILY-BRIEF</span>{nav}</nav>
 <header class="box">
 <div class="title">
 <span class="tag">// THREAT FEED</span>
@@ -305,10 +344,7 @@ def render(now, kev, scores, epss_ok, news, watchlist, removed=None):
 {emblem()}
 </header>
 {body}{strip("strip foot")}
-</div>
-</body>
-</html>
-"""
+""")
 
 
 # --- Build -----------------------------------------------------------------
@@ -322,8 +358,11 @@ def attempt(label, url, max_bytes, parse, get):
         return None
 
 
-def build(watchlist, get=fetch, now=None, removed=None):
-    """Return the page HTML, or None if every source failed."""
+def build(watchlist, get=fetch, now=None, removed=None, history=None):
+    """Return the page HTML, or None if every source failed.
+
+    Every dated headline fetched is merged into history, the loaded archive.
+    """
     now = now or datetime.now(timezone.utc)
     with ThreadPoolExecutor(8) as pool:
         kev_job = pool.submit(attempt, "CISA KEV", KEV_URL, MAX_KEV, parse_kev, get)
@@ -347,19 +386,47 @@ def build(watchlist, get=fetch, now=None, removed=None):
     if kev is not None:
         wanted = recent(kev, now.astimezone(MYT).date(), max(WATCHLIST_DAYS, NEW_DAYS))
         scores, epss_ok = fetch_epss([e["cve"] for e in wanted], get)
-    return render(now, kev, scores, epss_ok, news, watchlist, removed)
+    history = {} if history is None else history
+    archive.add(history, news, now)
+    return render(now, kev, scores, epss_ok, news, watchlist, removed, archive.by_day(history))
 
 
-def main(out=ROOT / "site" / "index.html", get=fetch):
-    page = build(load_watchlist(), get)
-    if page is None:
+def main(out=ROOT / "site" / "index.html", get=fetch, folder=None, require_archive=False, now=None):
+    """Build the site. folder holds the archive; None builds without saving one."""
+    now = now or datetime.now(timezone.utc)
+    try:
+        history = archive.load(folder, require_archive) if folder else {}
+    except archive.UnreadableArchive as error:
+        print(f"Cannot read the archive, so nothing was written: {error}", file=sys.stderr)
+        return 1
+    front = build(load_watchlist(), get, now, history=history)
+    if front is None:
         print("Every source failed; leaving the last page in place.", file=sys.stderr)
         return 1
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(page, encoding="utf-8", newline="\n")
-    print(f"Wrote {out}")
+    out.write_text(front, encoding="utf-8", newline="\n")
+
+    days = archive.by_day(history)
+    days.setdefault(now.astimezone(MYT).date(), [])  # today's button must always work
+    day_folder = out.parent / "day"
+    day_folder.mkdir(exist_ok=True)
+    for old in day_folder.glob("*.html"):
+        old.unlink()
+    for day, records in days.items():
+        (day_folder / f"{day.isoformat()}.html").write_text(render_day(day, records), encoding="utf-8", newline="\n")
+    if folder:
+        archive.save(history, folder)
+    print(f"Wrote {out} and {len(days)} day pages; {len(history)} headlines archived")
     return 0
 
 
+def command_line():
+    parser = argparse.ArgumentParser(description="Build daily-brief.")
+    parser.add_argument("--archive", type=Path, default=ROOT / "archive-data", help="folder of saved days")
+    parser.add_argument("--require-archive", action="store_true", help="stop if that folder holds no archive")
+    options = parser.parse_args()
+    return main(folder=options.archive, require_archive=options.require_archive)
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(command_line())

@@ -2,7 +2,7 @@ name: Build and deploy daily-brief
 
 on:
   schedule:
-    - cron: "43 22 * * *" # 06:43 in Malaysia
+    - cron: "43 4,10,15,22 * * *" # 12:43, 18:43, 23:43 and 06:43 in Malaysia
   workflow_dispatch:
   push:
     branches: [main]
@@ -10,6 +10,7 @@ on:
 permissions:
   contents: read
 
+# One run at a time, so two runs never read and then save the same archive.
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -18,22 +19,114 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      archive_base: ${{ steps.archive.outputs.base }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          persist-credentials: false
+      - name: Find the archive branch
+        id: archive
+        run: |
+          set +e
+          line=$(git ls-remote --exit-code origin refs/heads/archive)
+          code=$?
+          set -e
+          if [ "$code" -eq 0 ]; then
+            echo "base=${line%%[[:space:]]*}" >> "$GITHUB_OUTPUT"
+          elif [ "$code" -ne 2 ]; then # 2 means there is no such branch yet
+            echo "Cannot tell whether the archive exists; stopping." >&2
+            exit 1
+          fi
+      - name: Read the archive
+        if: steps.archive.outputs.base != ''
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ steps.archive.outputs.base }}
+          path: archive-branch
           persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.13"
       - run: python -m pip install -r requirements.txt
       - run: python -m unittest discover -s tests
-      - run: python scrape.py
+      - run: python scrape.py --archive archive-branch/days $REQUIRE
+        env:
+          REQUIRE: ${{ steps.archive.outputs.base != '' && '--require-archive' || '' }}
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: site
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: archive
+          path: archive-branch/days
+          if-no-files-found: error
+          retention-days: 1
+
+  # The only job that can write to the repository. It fetches no feeds and runs
+  # no code from this repository: it copies the day files onto the archive branch.
+  save-archive:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: archive
+          path: ${{ runner.temp }}/days
+      # The artifact is checked before it goes near git: day files only.
+      - name: Check the day files
+        run: |
+          python3 -I - "$RUNNER_TEMP/days" <<'PY'
+          import json, os, re, sys
+          folder = sys.argv[1]
+          names = os.listdir(folder)
+          if not 0 < len(names) <= 92:
+              sys.exit(f"unexpected number of files: {len(names)}")
+          for name in names:
+              path = os.path.join(folder, name)
+              if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}\.json", name):
+                  sys.exit(f"not a day file: {name!r}")
+              if os.path.islink(path) or not os.path.isfile(path):
+                  sys.exit(f"not a plain file: {name}")
+              if not 0 < os.path.getsize(path) <= 2_000_000:
+                  sys.exit(f"unexpected size: {name}")
+              with open(path, encoding="utf-8") as handle:
+                  rows = json.load(handle)
+              if not isinstance(rows, list) or not all(isinstance(row, dict) for row in rows):
+                  sys.exit(f"not a list of headlines: {name}")
+          PY
+      - name: Commit to the archive branch
+        env:
+          BASE: ${{ needs.build.outputs.archive_base }}
+        run: |
+          if [ -n "$BASE" ]; then
+            git fetch --depth 1 origin "$BASE"
+            git switch -c archive FETCH_HEAD
+          else
+            git switch --orphan archive
+          fi
+          rm -rf days
+          mkdir days
+          cp "$RUNNER_TEMP"/days/????-??-??.json days/
+          git add -A days
+          if git diff --cached --quiet; then exit 0; fi
+          if git diff --cached --name-only | grep -Evx 'days/[0-9]{4}-[0-9]{2}-[0-9]{2}\.json'; then
+            echo "Refusing to commit anything but day files." >&2
+            exit 1
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Update the headline archive"
+          # Never forced: if the branch moved since the build read it, this fails.
+          git push origin HEAD:refs/heads/archive
 
   deploy:
-    needs: build
+    needs: [build, save-archive]
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10

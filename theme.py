@@ -16,6 +16,16 @@ body{margin:0;color:var(--text);font:15px/1.5 ui-monospace,"Cascadia Mono",Conso
 .line.thick{stroke-width:6}
 .box{position:relative;margin-bottom:1.1rem;padding:1rem 1.1rem 1.3rem;background:#13122b;border:2px solid var(--violet);clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,22px 100%,0 calc(100% - 22px))}
 .box::before{content:"";position:absolute;top:0;left:0;width:38%;height:6px;background:var(--cyan)}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-start}
+.button{display:inline-block;background:var(--violet);color:var(--black);font-weight:700;padding:.55rem .9rem;text-decoration:none;cursor:pointer;list-style:none}
+.button::-webkit-details-marker{display:none}
+summary.button::after{content:' +'}details[open] summary.button::after{content:' -'}
+details ul,details p{margin:.6rem 0 0}
+details[open]{flex-basis:100%;order:1}
+details ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(10rem,1fr));gap:.4rem;max-height:60vh;overflow:auto}
+details li{margin:0}
+h1.day{font-size:1.6rem;color:var(--cyan);margin:0}
+@media(max-width:34rem){.actions>.button,.actions>details{flex:1 1 100%;text-align:center}.actions summary{display:block}details li{text-align:left}}
 nav.box{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;background:var(--cyan);border-color:var(--cyan);color:var(--black);padding:.6rem 1.1rem}
 nav.box::before{display:none}
 nav span{font-weight:700;letter-spacing:.3em;margin-right:auto}

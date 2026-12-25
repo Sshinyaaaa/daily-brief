@@ -2,15 +2,18 @@
 
 import contextlib
 import io
+import json
+import re
 import sys
 import tempfile
 import unittest
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import archive
 import news
 import scrape
 
@@ -124,7 +127,8 @@ class EscapingTests(unittest.TestCase):
         self.assertTrue(hrefs)
         # The page's own jump links are the only other kind allowed.
         ids = {"#" + a["id"] for t, a in Tags(self.page).tags if t == "section"}
-        self.assertTrue(all(h in ids or h.startswith(("http://", "https://")) for h in hrefs), hrefs)
+        own = re.compile(r"day/\d{4}-\d{2}-\d{2}\.html")
+        self.assertTrue(all(h in ids or own.fullmatch(h) or h.startswith(("http://", "https://")) for h in hrefs), hrefs)
         self.assertNotIn("Script link", self.page)
         for url in ("javascript:x", "JAVASCRIPT:x", "data:text/html,x", "//host/x", "java\nscript:x", "/x"):
             self.assertIsNone(scrape.safe_link(url), url)
@@ -301,17 +305,23 @@ class SelectionTests(unittest.TestCase):
         a = [item(w, i) for i, w in enumerate(WORDS[:7])]
         self.assertEqual(pick("Security", ("A", a)), WORDS[:5])
 
-    def test_free_malaysia_today_stays_at_one(self):
-        removed = []
-        fmt = [item(w, i) for i, w in enumerate(WORDS[:4])]
-        titles = pick("Malaysia", ("Free Malaysia Today", fmt), removed=removed)
-        self.assertEqual(titles, WORDS[:1])
-        self.assertEqual({r[3] for r in removed}, {"source limit"})
+    def test_malaysia_takes_ten_with_three_per_source(self):
+        feeds = [(name, [item(f"{word} {name}", n * 10 + i) for i, word in enumerate(WORDS[:5])])
+                 for n, name in enumerate(("Alpha", "Bravo", "Charlie", "Delta"))]
+        picked = news.select({"Malaysia": feeds}, NOW)["Malaysia"]
+        self.assertEqual(len(picked), 10)
+        self.assertEqual(sorted(sum(p[0] == n for p in picked) for n, _ in feeds), [1, 3, 3, 3])
 
-    def test_full_section_from_one_source_reports_no_cap_removals(self):
+    def test_malaysia_goes_over_three_to_reach_ten(self):
+        source = [item(w, i) for i, w in enumerate(WORDS)]
+        self.assertEqual(len(pick("Malaysia", ("A", source))), len(WORDS))
+
+    def test_free_malaysia_today_bahasa_links_are_dropped(self):
         removed = []
-        pick("Hardware", ("A", [item(w, i) for i, w in enumerate(WORDS)]), removed=removed)
-        self.assertEqual(removed, [])
+        fmt = [item(WORDS[0], url="https://www.freemalaysiatoday.com/category/bahasa/tempatan/x"),
+               item(WORDS[1], url="https://www.freemalaysiatoday.com/category/nation/y")]
+        self.assertEqual(pick("Malaysia", ("Free Malaysia Today", fmt), removed=removed), [WORDS[1]])
+        self.assertEqual(removed[0][3], "Free Malaysia Today Bahasa story")
 
     def test_near_duplicates_across_sections(self):
         removed = []
@@ -350,6 +360,106 @@ class SelectionTests(unittest.TestCase):
         self.assertIn("WARNING", line)
         self.assertIn("newest 2020-01-01", line)
         self.assertIn("1 skipped without a date", line)
+
+
+def feed(*items, section="Malaysia", source="A"):
+    return {section: [(source, list(items))]}
+
+
+def at(url, when, title="Title"):
+    return (title, "https://example.com/" + url, when)
+
+
+class ArchiveTests(unittest.TestCase):
+    def setUp(self):
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.root = Path(temporary.name)
+        self.folder = self.root / "days"
+
+    def saved(self, items, now=NOW):
+        history = archive.load(self.folder)
+        archive.add(history, items, now)
+        archive.save(history, self.folder)
+        return archive.load(self.folder)
+
+    def names(self):
+        return sorted(p.name for p in self.folder.iterdir())
+
+    def test_merges_and_removes_duplicate_links(self):
+        self.saved(feed(at("1", NOW, "First title")))
+        history = self.saved(feed(at("1", NOW - timedelta(days=1), "Edited title"), at("2", NOW)))
+        self.assertEqual(len(history), 2)
+        self.assertEqual(history["https://example.com/1"]["title"], "First title")
+        self.assertEqual(self.names(), ["2026-12-25.json"])
+
+    def test_days_break_at_midnight_in_malaysia(self):
+        self.saved(feed(at("late", datetime(2026, 12, 24, 15, 59, tzinfo=timezone.utc)),
+                        at("early", datetime(2026, 12, 24, 16, 0, tzinfo=timezone.utc))))
+        self.assertEqual(self.names(), ["2026-12-24.json", "2026-12-25.json"])
+        self.assertIn("/early", (self.folder / "2026-12-25.json").read_text(encoding="utf-8"))
+
+    def test_keeps_ninety_days(self):
+        self.saved(feed(at("edge", NOW - timedelta(days=89)), at("old", NOW - timedelta(days=90))))
+        self.assertEqual(self.names(), ["2026-09-27.json"])
+        self.saved(feed(at("new", NOW + timedelta(days=1))), NOW + timedelta(days=1))
+        self.assertEqual(self.names(), ["2026-12-26.json"])
+
+    def test_undated_and_far_future_items_are_not_saved(self):
+        history = self.saved(feed(("T", "https://example.com/u", None), at("f", NOW + timedelta(days=30)),
+                                  at("ok", NOW)))
+        self.assertEqual(list(history), ["https://example.com/ok"])
+
+    def test_stores_only_the_five_fields(self):
+        self.saved(feed(at("1", NOW)))
+        rows = json.loads((self.folder / "2026-12-25.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(rows[0]), {"title", "link", "source", "section", "published"})
+
+    def test_unreadable_archive_stops_the_build_and_is_left_alone(self):
+        self.folder.mkdir()
+        out = self.root / "site" / "index.html"
+        for broken in (b"{not json", b'{"a": 1}', b"[1]", b"\xff\xfe\x00"):
+            (self.folder / "2026-12-24.json").write_bytes(broken)
+            with contextlib.redirect_stderr(io.StringIO()):
+                self.assertEqual(scrape.main(out, fake_get(), self.folder, True, NOW), 1, broken)
+            self.assertEqual((self.folder / "2026-12-24.json").read_bytes(), broken)
+            self.assertEqual(self.names(), ["2026-12-24.json"])
+            self.assertFalse(out.exists())
+
+    def test_missing_archive_is_allowed_only_on_the_first_run(self):
+        with self.assertRaises(archive.UnreadableArchive):
+            archive.load(self.folder, required=True)
+        self.assertEqual(archive.load(self.folder), {})
+
+    def test_saved_data_is_escaped_and_links_rechecked(self):
+        self.folder.mkdir()
+        row = {"title": "<script>alert(1)</script>", "source": "<img src=x>", "section": "<b>Odd</b>",
+               "published": "2026-12-24T10:00:00+08:00", "link": "https://example.com/ok"}
+        rows = [row, {**row, "link": "javascript:alert(1)", "title": "Bad link"},
+                {**row, "link": "https://example.com/n", "published": "2026-12-24T10:00:00", "title": "No zone"}]
+        (self.folder / "2026-12-24.json").write_text(json.dumps(rows), encoding="utf-8")
+        history = archive.load(self.folder)
+        self.assertEqual(list(history), ["https://example.com/ok"])
+        page = scrape.render_day(*next(iter(archive.by_day(history).items())))
+        self.assertFalse({"script", "img", "b"} & {t for t, _ in Tags(page).tags})
+        self.assertIn("&lt;script&gt;", page)
+        self.assertIn("default-src 'none'", page)
+
+    def test_days_before_the_archive_started_are_marked_partial(self):
+        note = "Partial: archive started 25 Dec 2026"
+        self.assertIn(note, scrape.render_day(date(2026, 12, 24), []))
+        self.assertNotIn(note, scrape.render_day(date(2026, 12, 25), []))
+
+    def test_build_writes_buttons_day_pages_and_archive(self):
+        out = self.root / "site" / "index.html"
+        with contextlib.redirect_stderr(io.StringIO()), contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(scrape.main(out, fake_get(), self.folder, False, NOW), 0)
+        front = out.read_text(encoding="utf-8")
+        for text in ("day/2026-12-25.html", "Previous days", "day/2026-12-24.html", scrape.WORKFLOW_URL):
+            self.assertIn(text, front)
+        self.assertTrue((out.parent / "day" / "2026-12-25.html").exists())
+        # Headlines too old for the main page are still archived.
+        self.assertIn("Old headline", (out.parent / "day" / "2026-12-01.html").read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":
