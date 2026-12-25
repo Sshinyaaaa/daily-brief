@@ -195,12 +195,29 @@ def by_epss(entries, scores):
 # --- Rendering -------------------------------------------------------------
 
 STYLE = """
-:root{color-scheme:light dark}
-body{font:16px/1.5 system-ui,sans-serif;max-width:46rem;margin:0 auto;padding:1rem}
-h2{border-bottom:1px solid #8886;margin-top:2rem;font-size:1.2rem}
-li{margin-bottom:.6rem;overflow-wrap:anywhere}
-small{display:block;opacity:.7}
-.down{border-left:4px solid #c60;padding-left:.6rem}
+:root{color-scheme:light;--ink:#222;--blue:#1b12d6;--edge:#9a9aa2}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:15px/1.5 ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace;background:#63b9ad}
+.scene{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(#3f8fd0,#8fd8c8 55%,#63b9ad)}
+.scene::after{content:"";position:absolute;left:-100%;right:-100%;bottom:0;height:110%;transform:perspective(500px) rotateX(62deg);transform-origin:bottom;background:repeating-conic-gradient(#e9559b 0 25%,#5fd6d0 0 50%) 50% 100%/160px 160px}
+.page{max-width:52rem;margin:0 auto;padding:.8rem}
+.box{background:#fff;border:2px solid var(--edge);box-shadow:4px 4px 0 #0005;margin-bottom:1rem;padding:.8rem 1rem}
+nav{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;}
+nav.box{background:#ececee}
+nav span{letter-spacing:.3em;margin-right:auto}
+nav a{border:1px solid var(--edge);background:#fff;padding:0 .6rem;font-size:.8rem;text-decoration:none;text-transform:uppercase;box-shadow:2px 2px 0 #0003}
+header.box{background:radial-gradient(#8a8a92 28%,transparent 32%) 0 0/6px 6px,#e6e6ea;padding:2rem 1rem}
+h1{margin:0 0 1rem}
+h1 svg{display:block;width:100%;max-width:34rem;height:auto;fill:var(--blue);filter:drop-shadow(3px 3px 0 #fff)}
+header p{display:inline-block;margin:0;padding:.1rem .6rem;background:#fff;border:1px solid var(--edge)}
+h2{margin:0 0 .8rem;font-size:1.15rem;letter-spacing:.22em;text-transform:uppercase;border-bottom:3px dotted var(--edge)}
+ul{list-style:none;margin:0;padding:0}
+li{border:1px solid var(--edge);background:#f7f7fb;margin-bottom:.5rem;padding:.45rem .7rem;overflow-wrap:anywhere}
+li:hover{background:#eef0ff;box-shadow:3px 3px 0 var(--blue)}
+a{color:var(--blue)}
+a:focus-visible{outline:3px solid #e9559b}
+small{display:block;color:#555}
+.down{border:2px dashed #b45300;background:#fff3df;padding:.4rem .7rem}
 """
 STYLE_HASH = base64.b64encode(hashlib.sha256(STYLE.encode()).digest()).decode()
 CSP = f"default-src 'none'; style-src 'sha256-{STYLE_HASH}'; base-uri 'none'; form-action 'none'"
@@ -229,6 +246,26 @@ def cve_row(entry, scores, tags=()):
     return (link("https://nvd.nist.gov/vuln/detail/" + entry["cve"], entry["cve"])
             + " " + html.escape(entry["name"])
             + f"<small>{html.escape(' · '.join(details))}</small>")
+
+
+# 5x7 pixel letters for the masthead: each row is five bits, left to right.
+GLYPHS = {
+    "D": (30, 17, 17, 17, 17, 17, 30), "A": (14, 17, 17, 31, 17, 17, 17),
+    "I": (31, 4, 4, 4, 4, 4, 31), "L": (16, 16, 16, 16, 16, 16, 31),
+    "Y": (17, 17, 10, 4, 4, 4, 4), "-": (0, 0, 0, 31, 0, 0, 0),
+    "B": (30, 17, 17, 30, 17, 17, 30), "R": (30, 17, 17, 30, 20, 18, 17),
+    "E": (31, 16, 16, 30, 16, 16, 31), "F": (31, 16, 16, 30, 16, 16, 16),
+}
+
+
+def pixel_text(word):
+    """Draw word as inline SVG, so the page needs no font or image files."""
+    path = "".join(f"M{i * 6 + x} {y}h1v1h-1z"
+                   for i, letter in enumerate(word)
+                   for y, row in enumerate(GLYPHS[letter])
+                   for x in range(5) if row & (16 >> x))
+    return (f'<svg viewBox="0 0 {len(word) * 6 - 1} 7" role="img" aria-label="{word.lower()}" '
+            f'shape-rendering="crispEdges"><path d="{path}"/></svg>')
 
 
 def render(now, kev, scores, epss_ok, news, watchlist):
@@ -264,7 +301,10 @@ def render(now, kev, scores, epss_ok, news, watchlist):
         all_down = all(items is None for _, items in feeds)
         sections.append((section, down + ("" if all_down else as_list(rows))))
 
-    body = "".join(f"<section>\n<h2>{html.escape(t)}</h2>\n{c}\n</section>\n" for t, c in sections)
+    ids = [title.split()[0].lower() for title, _ in sections]
+    nav = "".join(f'<a href="#{i}">{"New CVEs" if i == "newly" else i.title()}</a>' for i in ids)
+    body = "".join(f'<section class="box" id="{i}">\n<h2>{html.escape(t)}</h2>\n{c}\n</section>\n'
+                   for i, (t, c) in zip(ids, sections))
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -276,9 +316,15 @@ def render(now, kev, scores, epss_ok, news, watchlist):
 <style>{STYLE}</style>
 </head>
 <body>
-<h1>daily-brief</h1>
+<div class="scene" aria-hidden="true"></div>
+<div class="page">
+<nav class="box"><span>DAILY-BRIEF</span>{nav}</nav>
+<header class="box">
+<h1>{pixel_text("DAILY-BRIEF")}</h1>
 <p>Last updated {now.astimezone(MYT):%d %b %Y, %H:%M} (Asia/Kuala_Lumpur)</p>
-{body}</body>
+</header>
+{body}</div>
+</body>
 </html>
 """
 

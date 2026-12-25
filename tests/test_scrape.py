@@ -121,7 +121,9 @@ class EscapingTests(unittest.TestCase):
     def test_only_http_links(self):
         hrefs = [a["href"] for t, a in Tags(self.page).tags if t == "a"]
         self.assertTrue(hrefs)
-        self.assertTrue(all(h.startswith(("http://", "https://")) for h in hrefs), hrefs)
+        # The page's own jump links are the only other kind allowed.
+        ids = {"#" + a["id"] for t, a in Tags(self.page).tags if t == "section"}
+        self.assertTrue(all(h in ids or h.startswith(("http://", "https://")) for h in hrefs), hrefs)
         self.assertNotIn("Script link", self.page)
         for url in ("javascript:x", "JAVASCRIPT:x", "data:text/html,x", "//host/x", "java\nscript:x", "/x"):
             self.assertIsNone(scrape.safe_link(url), url)
