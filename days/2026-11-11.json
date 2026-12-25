@@ -1,9 +1,9 @@
 [
  {
   "title": "Blind trust: stealing credentials through CSP",
-  "link": "https://portswigger.net/research/blind-trust-stealing-credentials-through-csp",
   "source": "PortSwigger Research",
   "section": "Security research",
+  "link": "https://portswigger.net/research/blind-trust-stealing-credentials-through-csp",
   "published": "2026-11-11T22:26:01+08:00"
  }
 ]

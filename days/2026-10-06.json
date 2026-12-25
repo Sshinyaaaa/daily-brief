@@ -1,9 +1,9 @@
 [
  {
   "title": "How to fix a bug in a fix",
-  "link": "https://projectzero.google/2026/10/emergency-patching.html",
   "source": "Project Zero",
   "section": "Security research",
+  "link": "https://projectzero.google/2026/10/emergency-patching.html",
   "published": "2026-10-06T15:00:00+08:00"
  }
 ]

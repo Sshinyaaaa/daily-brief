@@ -1,23 +1,23 @@
 [
  {
   "title": "What damage can you do with response header injection?",
-  "link": "https://portswigger.net/research/response-header-injection",
   "source": "PortSwigger Research",
   "section": "Security research",
+  "link": "https://portswigger.net/research/response-header-injection",
   "published": "2026-12-17T21:56:31+08:00"
  },
  {
   "title": "The search for dark matter",
-  "link": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
   "source": "Aeon",
   "section": "Weekend read",
+  "link": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
   "published": "2026-12-17T19:01:00+08:00"
  },
  {
   "title": "The afterlife of certainty",
-  "link": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
   "source": "Aeon",
   "section": "Weekend read",
+  "link": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
   "published": "2026-12-17T19:00:00+08:00"
  }
 ]

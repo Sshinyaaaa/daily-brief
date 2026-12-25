@@ -1,9 +1,9 @@
 [
  {
   "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
-  "link": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
   "source": "Project Zero",
   "section": "Security research",
+  "link": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
   "published": "2026-11-23T16:00:00+08:00"
  }
 ]
