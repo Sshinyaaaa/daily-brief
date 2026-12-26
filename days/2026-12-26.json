@@ -1,653 +1,814 @@
 [
  {
-  "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy — Snapmaker’s Arm Mali-G52 GPU powers built-in 480 x 320 display, Quake III and Diablo also playable via USB controller",
-  "link": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
+  "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs — MIIT standardizes penalties nationwide to curb off-channel supply",
+  "link": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "published": "2026-12-26T21:30:00+08:00"
+ },
+ {
+  "title": "Score a Bambu Lab 3D printer before the year is out with these holiday sale discounts, starting from $199",
+  "link": "https://www.tomshardware.com/3d-printing/score-a-bambu-lab-3d-printer-before-the-year-is-out-with-these-holiday-sale-discounts-starting-from-usd199-popular-models-like-the-p1s-and-a1-mini-on-sale-with-up-to-35-percent-off-consumables-while-stock-lasts",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-26T21:00:00+08:00"
+ },
+ {
+  "title": "One company says Congress just gave it a green light for deep-sea mining",
+  "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+  "source": "The Verge",
+  "section": "Tech",
+  "published": "2026-12-26T21:00:00+08:00"
+ },
+ {
+  "title": "2 killed in crash involving driving school car in Kuala Selangor",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/2-killed-in-crash-involving-driving-school-car-in-kuala-selangor",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T20:49:00+08:00"
+ },
+ {
+  "title": "Netanyahu calls for fresh anti-govt protest a week after violent clashes",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/netanyahu-calls-for-fresh-anti-govt-protest-one-week-after-violent-clashes",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T20:43:00+08:00"
+ },
+ {
+  "title": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter — $99 'anyway' packs a 3.5-mm jack, microSD slot, album art display, and beat-matching mini-game",
+  "link": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-26T20:40:00+08:00"
+ },
+ {
+  "title": "PKR’s Hassan Karim appeals to Zahid as an old friend: Abide by King’s decree, retract BN resignations",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/pkrs-hassan-karim-appeals-to-zahid-as-an-old-friend-abide-by-kings-decree-retract-bn-resignations/248583",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-26T20:37:00+08:00"
+ },
+ {
+  "title": "Putin appoints Ukraine occupation official to lead Arctic region",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/putin-appoints-ukraine-occupational-govt-official-to-lead-arctic-region",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T20:33:00+08:00"
+ },
+ {
+  "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
+  "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-26T20:15:00+08:00"
+ },
+ {
+  "title": "Kedai nombor ramalan 4D kembali beroperasi di Kedah",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/kedai-4d-buka-semula-di-kedah",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T20:13:00+08:00"
+ },
+ {
+  "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+  "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+  "source": "The Verge",
+  "section": "Tech",
+  "published": "2026-12-26T20:00:00+08:00"
+ },
+ {
+  "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagnostics than stock Windows",
+  "link": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-26T19:50:00+08:00"
+ },
+ {
+  "title": "Iraqi delegation in Iran for talks on tanker attacks, armed groups",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-armed-groups",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T19:33:00+08:00"
+ },
+ {
+  "title": "Police seek public’s help to locate man reported missing in Sungai Bakap",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/police-seek-publics-help-to-locate-man-reported-missing-in-sungai-bakap/248577",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-26T19:28:00+08:00"
+ },
+ {
+  "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds — update works on Vodka and larp-more-better launchers, allows you to jump into game in under 13 seconds",
+  "link": "https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-26T19:25:00+08:00"
+ },
+ {
+  "title": "4D shops reopen in PAS-led Kedah after nearly 4 years",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/4d-shops-reopen-in-pas-led-kedah-after-nearly-4-years",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T19:25:00+08:00"
+ },
+ {
+  "title": "Pengerusi BN Sabah utus surat kepada PM, sedia teruskan khidmat menteri",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/pengerusi-bn-sabah-utus-surat-kepada-pm-sedia-teruskan-khidmat-menteri",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T19:19:00+08:00"
+ },
+ {
+  "title": "Russia attacks Kyiv after Christmas ceasefire, 1 person killed",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/russia-attacks-kyiv-after-christmas-ceasefire-1-person-killed",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T19:06:00+08:00"
+ },
+ {
+  "title": "In letter to PM, BN’s Kurup says he will continue as minister",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/in-letter-to-pm-bn-s-kurup-says-he-will-continue-as-minister",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T19:03:00+08:00"
+ },
+ {
+  "title": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy — Snapmaker’s Arm Mali-G52 GPU powers built-in 480 x 320 display, Quake III and Diablo also playable via USB controller",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "link": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
   "published": "2026-12-26T19:00:00+08:00"
  },
  {
+  "title": "Kekal dalam kerajaan, jaga hubungan dengan Istana, Hassan seru Zahid",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/kekal-dalam-kerajaan-jaga-hubungan-dengan-istana-hassan-seru-zahid",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T18:57:00+08:00"
+ },
+ {
   "title": "Heeding Agong’s decree, Arthur Kurup says ready to continue serving in Cabinet",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/heeding-agongs-decree-arthur-kurup-says-ready-to-continue-serving-in-cabinet/248575",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/heeding-agongs-decree-arthur-kurup-says-ready-to-continue-serving-in-cabinet/248575",
   "published": "2026-12-26T18:51:00+08:00"
  },
  {
+  "title": "South Korea to begin work on nuclear-powered submarine",
+  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/26/south-korea-to-begin-work-on-nuclear-powered-submarine-seeks-us-fuel",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T18:45:00+08:00"
+ },
+ {
+  "title": "Stay in govt, keep good ties with palace, Zahid told",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/stay-in-govt-keep-good-ties-with-palace-zahid-told",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T18:41:00+08:00"
+ },
+ {
+  "title": "El Nino-linked flooding, landslides kill 17 in Ecuador",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/el-nino-linked-flooding-landslides-kill-17-in-ecuador",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T18:34:00+08:00"
+ },
+ {
   "title": "Battery-free holiday card lights up 21 Charlieplexed LEDs using only your phone's NFC — complete with a hidden Android easter egg and custom web message",
-  "link": "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message",
   "published": "2026-12-26T18:30:00+08:00"
  },
  {
   "title": "Kuantan flood evacuee numbers more than triple to 142",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/kuantan-flood-evacuee-numbers-more-than-triple-to-142/248572",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/kuantan-flood-evacuee-numbers-more-than-triple-to-142/248572",
   "published": "2026-12-26T18:26:00+08:00"
  },
  {
   "title": "Kuala Krai villages begin flooding, residents warned to stay alert",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/kuala-krai-villages-begin-flooding-residents-warned-to-stay-alert/248573",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/kuala-krai-villages-begin-flooding-residents-warned-to-stay-alert/248573",
   "published": "2026-12-26T18:26:00+08:00"
  },
  {
   "title": "Thousands protest in Bangladesh as ousted PM Hasina plans return from exile",
-  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-return-from-exile",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-return-from-exile",
   "published": "2026-12-26T18:12:00+08:00"
  },
  {
   "title": "S'gor ruler to decide on new MB after returning from holiday, secretary says",
-  "link": "https://www.malaysiakini.com/news/917236-sgor-ruler-to-decide-on-new-mb-after-returning-from-holiday-secretary-says",
   "source": "Malaysiakini",
   "section": "Malaysia",
+  "link": "https://www.malaysiakini.com/news/917236-sgor-ruler-to-decide-on-new-mb-after-returning-from-holiday-secretary-says",
   "published": "2026-12-26T17:57:33+08:00"
  },
  {
   "title": "Kota Kinabalu air quality very unhealthy, landfill fire enters 11th day",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/kota-kinabalu-air-quality-very-unhealthy-landfill-fire-enters-11th-day",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/kota-kinabalu-air-quality-very-unhealthy-landfill-fire-enters-11th-day",
   "published": "2026-12-26T17:49:00+08:00"
  },
  {
   "title": "Sultan Selangor tentukan MB baharu selepas pulang bercuti",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/sultan-selangor-tentukan-mb-baharu-selepas-pulang-bercuti",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/sultan-selangor-tentukan-mb-baharu-selepas-pulang-bercuti",
   "published": "2026-12-26T17:48:00+08:00"
  },
  {
   "title": "Heavy snow leads Japanese airlines to cancel over 100 flights",
-  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/snow-leads-japanese-airlines-to-scrap-over-100-flights",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/snow-leads-japanese-airlines-to-scrap-over-100-flights",
   "published": "2026-12-26T17:42:00+08:00"
  },
  {
   "title": "Selangor sultan to appoint new MB after returning from holiday",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/selangor-sultan-to-appoint-new-mb-after-returning-from-holiday",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/selangor-sultan-to-appoint-new-mb-after-returning-from-holiday",
   "published": "2026-12-26T17:41:00+08:00"
  },
  {
   "title": "Heavy snowfall, avalanche kill 7 in Indian Kashmir",
-  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/heavy-snowfall-avalanche-kill-7-in-indian-kashmir",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/heavy-snowfall-avalanche-kill-7-in-indian-kashmir",
   "published": "2026-12-26T17:35:33+08:00"
  },
  {
   "title": "Nationwide immigration system crash hits thousands, raises tourism concerns",
-  "link": "https://www.malaysiakini.com/news/917233-nationwide-immigration-system-crash-hits-thousands-raises-tourism-concerns",
   "source": "Malaysiakini",
   "section": "Malaysia",
+  "link": "https://www.malaysiakini.com/news/917233-nationwide-immigration-system-crash-hits-thousands-raises-tourism-concerns",
   "published": "2026-12-26T17:29:40+08:00"
  },
  {
   "title": "Kota Kinabalu air ‘very unhealthy’ as landfill fire burns into 11th day",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/kota-kinabalu-air-very-unhealthy-as-landfill-fire-burns-into-11th-day/248569",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/kota-kinabalu-air-very-unhealthy-as-landfill-fire-burns-into-11th-day/248569",
   "published": "2026-12-26T17:24:00+08:00"
  },
  {
   "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
-  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump",
   "published": "2026-12-26T17:12:00+08:00"
  },
  {
   "title": "Body of man reported missing found floating in Klang lake",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/body-of-man-reported-missing-found-floating-in-klang-lake",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/body-of-man-reported-missing-found-floating-in-klang-lake",
   "published": "2026-12-26T17:10:00+08:00"
  },
  {
   "title": "Sabah’s place in Malaysia not up for question, Hajiji says after Manila revives claim",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/sabahs-place-in-malaysia-not-up-for-question-hajiji-says-after-manila-revives-claim/248567",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/sabahs-place-in-malaysia-not-up-for-question-hajiji-says-after-manila-revives-claim/248567",
   "published": "2026-12-26T17:08:00+08:00"
  },
  {
   "title": "Tuntutan berulang Filipina ke atas Sabah tiada tujuan bermakna, kata Hajiji",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/tuntutan-berulang-filipina-ke-atas-sabah-tiada-tujuan-bermakna-kata-hajiji",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/tuntutan-berulang-filipina-ke-atas-sabah-tiada-tujuan-bermakna-kata-hajiji",
   "published": "2026-12-26T17:04:00+08:00"
  },
  {
   "title": "Selangor Sultan to decide on new menteri besar after returning from leave, public urged not to speculate",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/selangor-sultan-to-decide-on-new-menteri-besar-after-returning-from-leave-public-urged-not-to-speculate/248566",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/selangor-sultan-to-decide-on-new-menteri-besar-after-returning-from-leave-public-urged-not-to-speculate/248566",
   "published": "2026-12-26T17:03:00+08:00"
  },
  {
   "title": "UK to ban unlicensed gambling firms from sponsoring Premier League clubs",
-  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/26/uk-bans-unlicensed-gambling-firms-from-sponsoring-premier-league-clubs",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/26/uk-bans-unlicensed-gambling-firms-from-sponsoring-premier-league-clubs",
   "published": "2026-12-26T16:51:00+08:00"
  },
  {
   "title": "Missing man in his 60s found dead in Klang lake two days after he was last seen",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/missing-man-in-his-60s-found-dead-in-klang-lake-two-days-after-he-was-last-seen/248564",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/missing-man-in-his-60s-found-dead-in-klang-lake-two-days-after-he-was-last-seen/248564",
   "published": "2026-12-26T16:48:00+08:00"
  },
  {
   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-  "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
   "published": "2026-12-26T16:47:44+08:00"
  },
  {
   "title": "Repeated Sabah claim serves no meaningful purpose, Hajiji tells Manila",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/repeated-sabah-claim-serves-no-meaningful-purpose-hajiji-tells-manila",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/repeated-sabah-claim-serves-no-meaningful-purpose-hajiji-tells-manila",
   "published": "2026-12-26T16:45:00+08:00"
  },
  {
   "title": "Technical glitch affecting thousands at JB CIQ complex resolved after 2 hours",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/technical-glitch-affecting-thousands-at-jb-ciq-complex-resolved-after-2-hours",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/technical-glitch-affecting-thousands-at-jb-ciq-complex-resolved-after-2-hours",
   "published": "2026-12-26T16:39:00+08:00"
  },
  {
   "title": "Shipwreck or smugglers? Terengganu police probe mystery ‘cannabis’ packages on beaches",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/shipwreck-or-smugglers-terengganu-police-probe-mystery-cannabis-packages-on-beaches/248563",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/shipwreck-or-smugglers-terengganu-police-probe-mystery-cannabis-packages-on-beaches/248563",
   "published": "2026-12-26T16:33:00+08:00"
  },
  {
   "title": "USMNT’s Balogun on Man United’s radar for Pochettino reunion",
-  "link": "https://www.freemalaysiatoday.com/category/sports/2026/12/26/usmnt-s-folarin-balogun-on-man-united-s-radar-for-pochettino-reunion",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2026/12/26/usmnt-s-folarin-balogun-on-man-united-s-radar-for-pochettino-reunion",
   "published": "2026-12-26T16:33:00+08:00"
  },
  {
   "title": "3 lagi bungkusan dipercayai isi bunga ganja ditemukan di pantai Terengganu",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/3-lagi-bungkusan-dipercayai-isi-bunga-ganja-ditemukan-di-pantai-terengganu",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/3-lagi-bungkusan-dipercayai-isi-bunga-ganja-ditemukan-di-pantai-terengganu",
   "published": "2026-12-26T16:16:00+08:00"
  },
  {
   "title": "Indonesia denies plans to acquire Russian S-400 air defence system from Turkey",
-  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/26/indonesia-denies-plans-to-acquire-russian-s-400-air-defence-systems-from-turkey",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/26/indonesia-denies-plans-to-acquire-russian-s-400-air-defence-systems-from-turkey",
   "published": "2026-12-26T16:15:00+08:00"
  },
  {
   "title": "Illegal coal mine blast kills 8 in India",
-  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/illegal-coal-mine-blast-kills-8-in-india",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/illegal-coal-mine-blast-kills-8-in-india",
   "published": "2026-12-26T15:50:00+08:00"
  },
  {
   "title": "Immigration system back up after nationwide glitch causes massive queues at checkpoints",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/immigration-system-back-up-after-nationwide-glitch-causes-massive-queues-at-checkpoints/248561",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/immigration-system-back-up-after-nationwide-glitch-causes-massive-queues-at-checkpoints/248561",
   "published": "2026-12-26T15:49:00+08:00"
  },
  {
   "title": "Amaran hujan berterusan tahap waspada di 4 negeri",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/amaran-hujan-berterusan-tahap-waspada-di-4-negeri-2",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/amaran-hujan-berterusan-tahap-waspada-di-4-negeri-2",
   "published": "2026-12-26T15:47:29+08:00"
  },
  {
   "title": "‘If you don’t stab me, I’ll stab you’: Perlis man remanded for allegedly threatening sister",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/if-you-dont-stab-me-ill-stab-you-perlis-man-remanded-for-allegedly-threatening-sister/248560",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/if-you-dont-stab-me-ill-stab-you-perlis-man-remanded-for-allegedly-threatening-sister/248560",
   "published": "2026-12-26T15:36:00+08:00"
  },
  {
   "title": "MACC gets three more days to hold Malaysian diplomatic officer in Nepal worker fees graft probe",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/macc-gets-three-more-days-to-hold-malaysian-diplomatic-officer-in-nepal-worker-fees-graft-probe/248558",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/macc-gets-three-more-days-to-hold-malaysian-diplomatic-officer-in-nepal-worker-fees-graft-probe/248558",
   "published": "2026-12-26T15:31:00+08:00"
  },
  {
   "title": "Alert-level rain warning for Terengganu, Pahang and Johor until tomorrow, Sarawak next from Monday",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/alert-level-rain-warning-for-terengganu-pahang-and-johor-until-tomorrow-sarawak-next-from-monday/248557",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/alert-level-rain-warning-for-terengganu-pahang-and-johor-until-tomorrow-sarawak-next-from-monday/248557",
   "published": "2026-12-26T15:26:00+08:00"
  },
  {
   "title": "Boko Haram attack on Chadian military patrol kills 56 soldiers, says army",
-  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/boko-haram-attack-on-chadian-military-patrol-kills-56-soldiers-says-army",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/boko-haram-attack-on-chadian-military-patrol-kills-56-soldiers-says-army",
   "published": "2026-12-26T15:25:40+08:00"
  },
  {
   "title": "Continuous rain forecast for 4 states",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/continuous-rain-forecast-for-4-states",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/continuous-rain-forecast-for-4-states",
   "published": "2026-12-26T15:20:00+08:00"
  },
  {
   "title": "Maszlee urges PM to intervene in dismissal of 5 Utem academics",
-  "link": "https://www.malaysiakini.com/news/917225-maszlee-urges-pm-to-intervene-in-dismissal-of-5-utem-academics",
   "source": "Malaysiakini",
   "section": "Malaysia",
+  "link": "https://www.malaysiakini.com/news/917225-maszlee-urges-pm-to-intervene-in-dismissal-of-5-utem-academics",
   "published": "2026-12-26T15:17:49+08:00"
  },
  {
   "title": "Respect King’s decree, put national interest first, Amanah’s Khalid tells Umno and BN",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/respect-kings-decree-put-national-interest-first-amanahs-khalid-tells-umno-and-bn/248556",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/respect-kings-decree-put-national-interest-first-amanahs-khalid-tells-umno-and-bn/248556",
   "published": "2026-12-26T15:16:00+08:00"
  },
  {
   "title": "Pegawai diplomatik disambung reman 3 hari kes rasuah caj BMS",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/pegawai-diplomatik-disambung-reman-3-hari-kes-rasuah-caj-bms",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/pegawai-diplomatik-disambung-reman-3-hari-kes-rasuah-caj-bms",
   "published": "2026-12-26T15:11:42+08:00"
  },
  {
   "title": "Army to convene Board of Inquiry into soldier’s death in Kota Tinggi",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/army-to-convene-board-of-inquiry-into-soldiers-death-in-kota-tinggi/248554",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/army-to-convene-board-of-inquiry-into-soldiers-death-in-kota-tinggi/248554",
   "published": "2026-12-26T15:11:00+08:00"
  },
  {
   "title": "PBRS nafi Kurup didesak letak jawatan ketua BN Sabah",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/pbrs-nafi-kurup-didesak-letak-jawatan-ketua-bn-sabah",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/pbrs-nafi-kurup-didesak-letak-jawatan-ketua-bn-sabah",
   "published": "2026-12-26T14:52:27+08:00"
  },
  {
   "title": "PBRS denies Kurup under pressure to quit as Sabah BN chief",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/pbrs-denies-kurup-under-pressure-to-quit-as-sabah-bn-chief",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/pbrs-denies-kurup-under-pressure-to-quit-as-sabah-bn-chief",
   "published": "2026-12-26T14:50:00+08:00"
  },
  {
   "title": "Remand extended for diplomat in Nepal medical fee scandal",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/remand-extended-for-diplomat-in-nepal-medical-fee-scandal",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/remand-extended-for-diplomat-in-nepal-medical-fee-scandal",
   "published": "2026-12-26T14:47:00+08:00"
  },
  {
   "title": "Abang Jo denies meeting Zahid, reaffirms GPS backing for Anwar",
-  "link": "https://www.malaysiakini.com/news/917223-abang-jo-denies-meeting-zahid-reaffirms-gps-backing-for-anwar",
   "source": "Malaysiakini",
   "section": "Malaysia",
+  "link": "https://www.malaysiakini.com/news/917223-abang-jo-denies-meeting-zahid-reaffirms-gps-backing-for-anwar",
   "published": "2026-12-26T14:46:49+08:00"
  },
  {
   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-  "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
   "published": "2026-12-26T14:46:11+08:00"
  },
  {
   "title": "Abang Jo: No meeting between GPS and BN, priority is govt’s stability (VIDEO)",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/abang-jo-no-meeting-between-gps-and-bn-priority-is-govts-stability-video/248551",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/abang-jo-no-meeting-between-gps-and-bn-priority-is-govts-stability-video/248551",
   "published": "2026-12-26T14:33:00+08:00"
  },
  {
   "title": "Sangka baik, beri peluang kepada menteri Umno, kata pemimpin Amanah",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/sangka-baik-beri-peluang-kepada-menteri-umno-kata-pemimpin-amanah",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/sangka-baik-beri-peluang-kepada-menteri-umno-kata-pemimpin-amanah",
   "published": "2026-12-26T14:30:00+08:00"
  },
  {
   "title": "Abang Jo denies meeting Zahid, reiterates backing for unity govt",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/abang-jo-denies-meeting-zahid-reiterates-backing-for-unity-govt",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/abang-jo-denies-meeting-zahid-reiterates-backing-for-unity-govt",
   "published": "2026-12-26T14:27:00+08:00"
  },
  {
   "title": "Immigration system breakdown sparks holiday travel chaos at Johor Bahru checkpoints",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/immigration-system-breakdown-sparks-holiday-travel-chaos-at-johor-bahru-checkpoints/248547",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/immigration-system-breakdown-sparks-holiday-travel-chaos-at-johor-bahru-checkpoints/248547",
   "published": "2026-12-26T14:13:00+08:00"
  },
  {
   "title": "Give Umno ministers benefit of the doubt, says Amanah leader",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/give-umno-ministers-benefit-of-the-doubt-says-amanah-leader",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/give-umno-ministers-benefit-of-the-doubt-says-amanah-leader",
   "published": "2026-12-26T14:11:00+08:00"
  },
  {
   "title": "Abang Jo nafi pertemuan dengan Zahid",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/abang-jo-nafi-pertemuan-dengan-zahid",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/abang-jo-nafi-pertemuan-dengan-zahid",
   "published": "2026-12-26T14:09:00+08:00"
  },
  {
   "title": "PAS to review ties with Umno following Jan 9 special assembly",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/pas-to-review-ties-with-umno-following-jan-9-special-assembly/248546",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/pas-to-review-ties-with-umno-following-jan-9-special-assembly/248546",
   "published": "2026-12-26T14:08:00+08:00"
  },
  {
   "title": "New Sarawak Cabinet expected tomorrow as Abang Johari calls special press conference",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/new-sarawak-cabinet-expected-tomorrow-as-abang-johari-calls-special-press-conference/248545",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/new-sarawak-cabinet-expected-tomorrow-as-abang-johari-calls-special-press-conference/248545",
   "published": "2026-12-26T13:42:00+08:00"
  },
  {
   "title": "Trump vows tougher action against illegal immigration in Christmas message",
-  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/trump-vows-tougher-action-against-illegal-immigration-in-christmas-message",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/trump-vows-tougher-action-against-illegal-immigration-in-christmas-message",
   "published": "2026-12-26T13:40:41+08:00"
  },
  {
   "title": "Tentera hilang ditemukan lemas",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/tentera-hilang-ditemukan-lemas",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/tentera-hilang-ditemukan-lemas",
   "published": "2026-12-26T13:38:46+08:00"
  },
  {
   "title": "Body of soldier who fell into Johor river recovered",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/body-of-soldier-who-fell-into-johor-river-recovered",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/body-of-soldier-who-fell-into-johor-river-recovered",
   "published": "2026-12-26T13:38:00+08:00"
  },
  {
   "title": "Rapid KL lanjut operasi rel, bas terpilih sempena ambang 2027",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/rapid-kl-lanjut-operasi-rel-bas-terpilih-sempena-ambang-2027",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/rapid-kl-lanjut-operasi-rel-bas-terpilih-sempena-ambang-2027",
   "published": "2026-12-26T13:33:00+08:00"
  },
  {
   "title": "Higher cyber threat alert doesn’t mean Malaysia’s financial system is paralysed, says cyber security group",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/higher-cyber-threat-alert-doesnt-mean-malaysias-financial-system-is-paralysed-says-cyber-security-group/248542",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/higher-cyber-threat-alert-doesnt-mean-malaysias-financial-system-is-paralysed-says-cyber-security-group/248542",
   "published": "2026-12-26T13:21:00+08:00"
  },
  {
   "title": "New Year’s Eve: Rapid KL extends selected rail services until 2am, buses and BRT until 2.30am",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/new-years-eve-rapid-kl-extends-selected-rail-services-until-2am-buses-and-brt-until-230am/248541",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/new-years-eve-rapid-kl-extends-selected-rail-services-until-2am-buses-and-brt-until-230am/248541",
   "published": "2026-12-26T13:18:00+08:00"
  },
  {
   "title": "Johari: Abiding by royal decree is an obligation",
-  "link": "https://www.malaysiakini.com/news/917219-johari-abiding-by-royal-decree-is-an-obligation",
   "source": "Malaysiakini",
   "section": "Malaysia",
+  "link": "https://www.malaysiakini.com/news/917219-johari-abiding-by-royal-decree-is-an-obligation",
   "published": "2026-12-26T13:16:53+08:00"
  },
  {
   "title": "Indonesia’s Mount Merapi unleashes 1.7km pyroclastic flow",
-  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/indonesia-s-mount-merapi-unleashes-1-7km-pyroclastic-flow",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/indonesia-s-mount-merapi-unleashes-1-7km-pyroclastic-flow",
   "published": "2026-12-26T13:14:00+08:00"
  },
  {
   "title": "Armed Forces ready to assist Kelantan residents if floods hit, says Defence Force chief",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/armed-forces-ready-to-assist-kelantan-residents-if-floods-hit-says-defence-force-chief/248539",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/armed-forces-ready-to-assist-kelantan-residents-if-floods-hit-says-defence-force-chief/248539",
   "published": "2026-12-26T13:13:00+08:00"
  },
  {
   "title": "Adakah Zahid sudah terlambat berpatah balik, soal bekas ahli Umno",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/adakah-zahid-sudah-terlambat-berpatah-balik-soal-bekas-ahli-umno",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/adakah-zahid-sudah-terlambat-berpatah-balik-soal-bekas-ahli-umno",
   "published": "2026-12-26T13:03:00+08:00"
  },
  {
   "title": "Has Zahid reached point of no return, asks ex-Umno man",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/has-zahid-reached-point-of-no-return-asks-ex-umno-man",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/has-zahid-reached-point-of-no-return-asks-ex-umno-man",
   "published": "2026-12-26T12:46:00+08:00"
  },
  {
   "title": "Johari Ghani: Upholding Agong’s order ‘a must’, after staying on as minister despite Umno decision",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/johari-ghani-upholding-agongs-order-a-must-after-staying-on-as-minister-despite-umno-decision/248532",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/johari-ghani-upholding-agongs-order-a-must-after-staying-on-as-minister-despite-umno-decision/248532",
   "published": "2026-12-26T12:44:00+08:00"
  },
  {
   "title": "NGO gesa pemeriksaan kesihatan bebas terhadap gajah di zoo Jepun",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/ngo-gesa-pemeriksaan-kesihatan-bebas-terhadap-gajah-di-zoo-jepun",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/ngo-gesa-pemeriksaan-kesihatan-bebas-terhadap-gajah-di-zoo-jepun",
   "published": "2026-12-26T12:43:00+08:00"
  },
  {
   "title": "Wembanyama fires Spurs past Knicks in Christmas thriller, LeBron makes NBA history with son Bronny",
-  "link": "https://www.malaymail.com/news/sports/2026/12/26/wembanyama-fires-spurs-past-knicks-in-christmas-thriller-lebron-makes-nba-history-with-son-bronny/248531",
   "source": "Malay Mail Sports",
   "section": "Football",
+  "link": "https://www.malaymail.com/news/sports/2026/12/26/wembanyama-fires-spurs-past-knicks-in-christmas-thriller-lebron-makes-nba-history-with-son-bronny/248531",
   "published": "2026-12-26T12:38:00+08:00"
  },
  {
   "title": "Banking system remains strong, depositors' savings safe: BNM",
-  "link": "https://www.malaysiakini.com/news/917217-banking-system-remains-strong-depositors-savings-safe-bnm",
   "source": "Malaysiakini",
   "section": "Malaysia",
+  "link": "https://www.malaysiakini.com/news/917217-banking-system-remains-strong-depositors-savings-safe-bnm",
   "published": "2026-12-26T12:36:32+08:00"
  },
  {
   "title": "Body of missing soldier, 19, found in Sungai Sedili on second day of search in Kota Tinggi",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/body-of-missing-soldier-19-found-in-sungai-sedili-on-second-day-of-search-in-kota-tinggi/248529",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/body-of-missing-soldier-19-found-in-sungai-sedili-on-second-day-of-search-in-kota-tinggi/248529",
   "published": "2026-12-26T12:35:00+08:00"
  },
  {
   "title": "Bekas Adun Rim Ghazale Muhamad meninggal lepas solat Subuh",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/bekas-adun-rim-ghazale-muhamad-meninggal-lepas-solat-subuh",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/bekas-adun-rim-ghazale-muhamad-meninggal-lepas-solat-subuh",
   "published": "2026-12-26T12:28:00+08:00"
  },
  {
   "title": "'Foreigners are people too': Latest local film explores migrant workers' plight through the big screen",
-  "link": "https://www.malaysiakini.com/news/917213-foreigners-are-people-too-latest-local-film-explores-migrant-workers-plight-through-the-big-screen",
   "source": "Malaysiakini",
   "section": "Malaysia",
+  "link": "https://www.malaysiakini.com/news/917213-foreigners-are-people-too-latest-local-film-explores-migrant-workers-plight-through-the-big-screen",
   "published": "2026-12-26T12:20:01+08:00"
  },
  {
   "title": "Uncertainty over minister’s position not affecting operations, says Adam Adli",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/uncertainty-over-minister-s-position-not-affecting-operations-says-adam-adli",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/uncertainty-over-minister-s-position-not-affecting-operations-says-adam-adli",
   "published": "2026-12-26T12:19:00+08:00"
  },
  {
   "title": "Kes sivil profil tinggi corak landskap mahkamah pada 2026",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/kes-sivil-profil-tinggi-corak-landskap-mahkamah-pada-2026",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/kes-sivil-profil-tinggi-corak-landskap-mahkamah-pada-2026",
   "published": "2026-12-26T12:14:00+08:00"
  },
  {
   "title": "Higher Education Ministry unaffected by minister's resignation, says deputy",
-  "link": "https://www.malaysiakini.com/news/917212-higher-education-ministry-unaffected-by-ministers-resignation-says-deputy",
   "source": "Malaysiakini",
   "section": "Malaysia",
+  "link": "https://www.malaysiakini.com/news/917212-higher-education-ministry-unaffected-by-ministers-resignation-says-deputy",
   "published": "2026-12-26T12:10:15+08:00"
  },
  {
   "title": "New Zealand wildfire destroys 19 homes, hundreds evacuated on Christmas",
-  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/new-zealand-wildfire-destroys-19-homes-hundreds-evacuated-on-christmas",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/new-zealand-wildfire-destroys-19-homes-hundreds-evacuated-on-christmas",
   "published": "2026-12-26T11:56:05+08:00"
  },
  {
   "title": "Agong’s orders must be upheld, says Johari",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/agong-s-orders-must-be-upheld-says-johari",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/agong-s-orders-must-be-upheld-says-johari",
   "published": "2026-12-26T11:55:00+08:00"
  },
  {
   "title": "Higher Education Ministry running as usual despite uncertainty over minister’s position, says Adam Adli",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/higher-education-ministry-running-as-usual-despite-uncertainty-over-ministers-position-says-adam-adli/248522",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/higher-education-ministry-running-as-usual-despite-uncertainty-over-ministers-position-says-adam-adli/248522",
   "published": "2026-12-26T11:50:00+08:00"
  },
  {
   "title": "Be our ‘eyes and ears’: Pahang MB urges public to help curb ECRL cable theft",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/be-our-eyes-and-ears-pahang-mb-urges-public-to-help-curb-ecrl-cable-theft/248520",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/be-our-eyes-and-ears-pahang-mb-urges-public-to-help-curb-ecrl-cable-theft/248520",
   "published": "2026-12-26T11:47:00+08:00"
  },
  {
   "title": "Titah Agong mesti dijunjung, kata Johari",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/titah-agong-mesti-dijunjung-kata-johari",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/titah-agong-mesti-dijunjung-kata-johari",
   "published": "2026-12-26T11:46:48+08:00"
  },
  {
   "title": "Procurement officers empowered to act against bid-rigging cartels",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/procurement-officers-empowered-to-act-against-bid-rigging-cartels",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/procurement-officers-empowered-to-act-against-bid-rigging-cartels",
   "published": "2026-12-26T11:44:45+08:00"
  },
  {
   "title": "Only 14 and already on JPJ’s radar: Four girls suspected of illegal racing in Kota Baru",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/only-14-and-already-on-jpjs-radar-four-girls-suspected-of-illegal-racing-in-kota-baru/248519",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/only-14-and-already-on-jpjs-radar-four-girls-suspected-of-illegal-racing-in-kota-baru/248519",
   "published": "2026-12-26T11:43:00+08:00"
  },
  {
   "title": "Mat Sabu: Govt aid for farmers, entrepreneurs based on talent and effort, not politics",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/mat-sabu-govt-aid-for-farmers-entrepreneurs-based-on-talent-and-effort-not-politics/248517",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/mat-sabu-govt-aid-for-farmers-entrepreneurs-based-on-talent-and-effort-not-politics/248517",
   "published": "2026-12-26T11:40:00+08:00"
  },
  {
   "title": "NGO demands independent health checks on elephants in Japan zoo",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/ngo-demands-independent-health-checks-on-elephants-in-japan-zoo",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/ngo-demands-independent-health-checks-on-elephants-in-japan-zoo",
   "published": "2026-12-26T11:37:22+08:00"
  },
  {
   "title": "Procurement officers are ‘first line of defence’ against bid-rigging cartels, says Armizan",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/procurement-officers-are-first-line-of-defence-against-bid-rigging-cartels-says-armizan/248516",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/procurement-officers-are-first-line-of-defence-against-bid-rigging-cartels-says-armizan/248516",
   "published": "2026-12-26T11:37:00+08:00"
  },
  {
   "title": "Retirement home fire in southern Brazil kills 13, injures 7",
-  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/retirement-home-fire-in-southern-brazil-kills-13-injures-7",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/retirement-home-fire-in-southern-brazil-kills-13-injures-7",
   "published": "2026-12-26T11:29:00+08:00"
  },
  {
   "title": "Ex-Rim rep Ghazale dies",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/ex-rim-rep-ghazale-dies",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/ex-rim-rep-ghazale-dies",
   "published": "2026-12-26T11:20:37+08:00"
  },
  {
   "title": "Former Melaka deputy speaker Datuk Ghazale Muhamad dies after Subuh prayers",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/former-melaka-deputy-speaker-datuk-ghazale-muhamad-dies-after-subuh-prayers/248514",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/former-melaka-deputy-speaker-datuk-ghazale-muhamad-dies-after-subuh-prayers/248514",
   "published": "2026-12-26T11:15:00+08:00"
  },
  {
   "title": "The legal battles that shaped 2026",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/the-legal-battles-that-shaped-2026",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/the-legal-battles-that-shaped-2026",
   "published": "2026-12-26T11:11:55+08:00"
  },
  {
   "title": "MB Pahang kecewa kabel ECRL dicuri, seru masyarakat jadi ‘mata, telinga’",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/mb-pahang-kecewa-kabel-ecrl-dicuri-seru-masyarakat-jadi-mata-telinga",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/mb-pahang-kecewa-kabel-ecrl-dicuri-seru-masyarakat-jadi-mata-telinga",
   "published": "2026-12-26T11:09:40+08:00"
  },
  {
   "title": "Asyraf wants attacks on Johari to cease; Lokman expects eventual U-turn",
-  "link": "https://www.malaysiakini.com/news/917208-asyraf-wants-attacks-on-johari-to-cease-lokman-expects-eventual-u-turn",
   "source": "Malaysiakini",
   "section": "Malaysia",
+  "link": "https://www.malaysiakini.com/news/917208-asyraf-wants-attacks-on-johari-to-cease-lokman-expects-eventual-u-turn",
   "published": "2026-12-26T11:07:52+08:00"
  },
  {
   "title": "Heavy storm hits Canada’s Atlantic provinces, causing widespread outages",
-  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/heavy-storm-hits-canada-s-atlantic-provinces-causing-widespread-outages",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/heavy-storm-hits-canada-s-atlantic-provinces-causing-widespread-outages",
   "published": "2026-12-26T11:06:42+08:00"
  },
  {
   "title": "More than 100 flights to and from Jeju cancelled amid strong winds",
-  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/more-than-100-flights-to-and-from-jeju-cancelled-amid-strong-winds",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/more-than-100-flights-to-and-from-jeju-cancelled-amid-strong-winds",
   "published": "2026-12-26T11:00:24+08:00"
  },
  {
   "title": "14-year-old ‘Minah Rempits’ racing illegally in Kelantan",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/14-year-old-minah-rempits-racing-illegally-in-kelantan",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/14-year-old-minah-rempits-racing-illegally-in-kelantan",
   "published": "2026-12-26T10:40:05+08:00"
  },
  {
