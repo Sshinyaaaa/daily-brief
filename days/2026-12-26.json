@@ -1,23 +1,394 @@
 [
  {
-  "title": "Ku Nan’s son joins Selangor Wawasan",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/ku-nan-s-son-joins-selangor-wawasan",
+  "title": "Armed Forces closely monitoring provocations, including external claims on Sabah, says chief",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/armed-forces-closely-monitoring-provocations-including-external-claims-on-sabah-says-chief/248510",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-26T10:17:00+08:00"
+ },
+ {
+  "title": "Maybank2u web down until further notice, MAE app still works with lower FPX and overseas transfer limits",
+  "link": "https://soyacincau.com/2026/12/26/maybank2u-web-down-further-notice-mae-still-available-xrs/",
+  "source": "SoyaCincau",
+  "section": "Tech",
+  "published": "2026-12-26T10:09:48+08:00"
+ },
+ {
+  "title": "JPJ seizes nearly 5,000 luxury cars in 2 years",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/jpj-seizes-nearly-5-000-luxury-cars-in-2-years",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "published": "2026-12-26T10:04:53+08:00"
+ },
+ {
+  "title": "Group seeks safeguards for single enforcement phone number",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/group-seeks-safeguards-for-single-enforcement-phone-number",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T10:00:00+08:00"
+ },
+ {
+  "title": "‘Jumanji: Open World’ doesn’t top its predecessors but it’s still a blast",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2026/12/26/jumanji-open-world-doesn-t-top-its-predecessors-but-it-s-still-a-blast",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T10:00:00+08:00"
+ },
+ {
+  "title": "1 nombor rasmi perlu disokong pengesahan tambahan, kata pengguna siber",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/1-nombor-rasmi-perlu-disokong-pengesahan-tambahan-kata-pengguna-siber",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T10:00:00+08:00"
+ },
+ {
+  "title": "Your savings are safe, says Bank Negara as it reaffirms banking system on sound footing",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/your-savings-are-safe-says-bank-negara-as-it-reaffirms-banking-system-on-sound-footing/248508",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-26T09:56:00+08:00"
+ },
+ {
+  "title": "Sistem perbankan kukuh, wang simpanan selamat",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/sistem-perbankan-kukuh-wang-simpanan-selamat",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T09:48:32+08:00"
+ },
+ {
+  "title": "Bangladesh tightens security as Hasina revises return plan",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/bangladesh-tightens-security-as-hasina-revises-return-plan",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T09:48:19+08:00"
+ },
+ {
+  "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
+  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/26/china-s-lab-grown-diamond-boom-fading-demand-squeeze-global-industry",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T09:39:16+08:00"
+ },
+ {
+  "title": "13 Terengganu river stations breach threshold",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/13-terengganu-river-stations-breach-threshold",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T09:34:10+08:00"
+ },
+ {
+  "title": "US warship spotted off Cuba as fears of military strike mount",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T09:31:52+08:00"
+ },
+ {
+  "title": "PN’s support for Saarani may not benefit Umno in long run, says analyst",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/pn-s-support-for-saarani-may-not-benefit-umno-in-long-run-says-analyst",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T09:30:00+08:00"
+ },
+ {
+  "title": "Sokongan PN kukuhkan Saarani, belum tentu untungkan Umno, kata penganalisis",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/sokongan-pn-kukuhkan-saarani-belum-tentu-untungkan-umno-kata-penganalisis",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T09:30:00+08:00"
+ },
+ {
+  "title": "Sabah landfill fire burns into 10th day, air quality near Kota Kinabalu Polytechnic unhealthy",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/sabah-landfill-fire-burns-into-10th-day-air-quality-near-kota-kinabalu-polytechnic-unhealthy/248505",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-26T09:22:00+08:00"
+ },
+ {
+  "title": "Sabah’s place in Malaysia final and non-negotiable, says minister after Philippines renews claim",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/sabahs-place-in-malaysia-final-and-non-negotiable-says-minister-after-philippines-renews-claim/248504",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-26T09:18:00+08:00"
+ },
+ {
+  "title": "Palace complaint prompts JPJ crackdown on illegal racing outside Kota Lama Palace in Kota Baru",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/palace-complaint-prompts-jpj-crackdown-on-illegal-racing-outside-kota-lama-palace-in-kota-baru/248503",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-26T09:14:00+08:00"
+ },
+ {
+  "title": "Kelantan petrol stations caught selling RON95 to foreign vehicles in 23 cases since 2025",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/kelantan-petrol-stations-caught-selling-ron95-to-foreign-vehicles-in-23-cases-since-2025/248501",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-26T09:11:00+08:00"
+ },
+ {
+  "title": "YOURSAY | Can AI do a better job than our politicians?",
+  "link": "https://www.malaysiakini.com/news/917206-yoursay-can-ai-do-a-better-job-than-our-politicians",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2026-12-26T09:06:25+08:00"
+ },
+ {
+  "title": "Refugee children sing at Christmas to give back to Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2026/12/26/refugee-children-sing-at-christmas-to-give-back-to-malaysia",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T09:00:00+08:00"
+ },
+ {
+  "title": "Dari Taiping ke Labis, Neow bakal jadi taruhan MCA rampas kubu lama?",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/dari-taiping-ke-labis-neow-bakal-jadi-taruhan-mca-rampas-kubu-lama",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T09:00:00+08:00"
+ },
+ {
+  "title": "MetMalaysia warns of thunderstorms, strong winds in Kelantan, Pahang, Johor and Sarawak this morning",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/metmalaysia-warns-of-thunderstorms-strong-winds-in-kelantan-pahang-johor-and-sarawak-this-morning/248495",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-26T08:52:00+08:00"
+ },
+ {
+  "title": "Reveal who is facilitating Petronas-Petros talks, govt urged",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/reveal-who-is-facilitating-petronas-petros-talks-govt-urged",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T08:30:00+08:00"
+ },
+ {
+  "title": "Jamin ketelusan rundingan Petronas-Petros, dedah identiti pemudah cara, gesa Ahli Parlimen",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/jamin-ketelusan-rundingan-petronas-petros-dedah-identiti-pemudah-cara-gesa-ahli-parlimen",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T08:30:00+08:00"
+ },
+ {
+  "title": "JPJ sita 4,792 kenderaan mewah dalam Ops Luxury",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/jpj-sita-4-792-kenderaan-mewah-dalam-ops-luxury",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T08:29:28+08:00"
+ },
+ {
+  "title": "Will our children be proud or fearful of the Malaysia they will inherit? — Tengku Zafrul Aziz",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/will-our-children-be-proud-or-fearful-of-the-malaysia-they-will-inherit-tengku-zafrul-aziz/248490",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-26T08:24:00+08:00"
+ },
+ {
+  "title": "Finland reports new suspected Russian plane violation",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/finland-reports-new-suspected-russian-plane-violation",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T08:19:24+08:00"
+ },
+ {
+  "title": "MCA Youth info chief Neow tipped to contest in Labis in GE16",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/mca-youth-info-chief-neow-tipped-to-contest-in-labis-in-ge16",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T08:15:00+08:00"
+ },
+ {
+  "title": "The promise Cikgu Haq kept after the 2004 tsunami",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2026/12/26/the-promise-cikgu-haq-kept-after-the-2004-tsunami",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T08:00:00+08:00"
+ },
+ {
+  "title": "Kelangsungan Umno keutamaan pada perhimpunan khas 9 Jan, kata penganalisis",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/kelangsungan-umno-keutamaan-pada-perhimpunan-khas-9-jan-kata-penganalisis",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T08:00:00+08:00"
+ },
+ {
+  "title": "Janji Cikgu Haq kepada seorang ibu sebelum tsunami meragut nyawanya",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/janji-cikgu-haq-kepada-seorang-ibu-sebelum-tsunami-meragut-nyawanya",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T08:00:00+08:00"
+ },
+ {
+  "title": "Keluar atau kekal, Umno Selangor belum buat keputusan, kata pemimpin",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/keluar-atau-kekal-umno-selangor-belum-buat-keputusan-kata-pemimpin",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T07:42:52+08:00"
+ },
+ {
+  "title": "Umno’s survival likely to take precedence at Jan 9 assembly, says analyst",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/umno-s-survival-likely-to-take-precedence-at-jan-9-assembly-says-analyst",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T07:30:00+08:00"
+ },
+ {
+  "title": "Elak kerjasama PAS berkubur lagi, Umno perlu konsisten",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/elak-kerjasama-pas-berkubur-lagi-umno-perlu-konsisten",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T07:30:00+08:00"
+ },
+ {
+  "title": "North Korea’s Kim marks ski resort opening as ‘revolutionary’ success",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/north-korea-s-kim-marks-ski-resort-opening-as-revolutionary-success",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T07:28:10+08:00"
+ },
+ {
+  "title": "When lavish private residence becomes prison: Who foots the bill for Najib's house arrest?",
+  "link": "https://www.malaysiakini.com/news/917167-when-lavish-private-residence-becomes-prison-who-foots-the-bill-for-najibs-house-arrest",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2026-12-26T07:00:00+08:00"
+ },
+ {
+  "title": "Year One at six, bullying fears and SPM leaks shape Malaysia’s education story in 2026",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/year-one-at-six-bullying-fears-and-spm-leaks-shape-malaysias-education-story-in-2026/248460",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-26T07:00:00+08:00"
+ },
+ {
+  "title": "LRT Ampang Line at 30: The people and systems keeping it running",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/26/lrt-ampang-line-at-30-the-people-and-systems-keeping-it-running/247437",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2026-12-26T07:00:00+08:00"
+ },
+ {
+  "title": "At 82, Patricia has a new home for Christmas",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2026/12/26/at-82-patricia-has-a-new-home-for-christmas",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T07:00:00+08:00"
+ },
+ {
+  "title": "Umno guna kelemahan PKR, Amanah jadi modal kempen anti-DAP, kata penganalisis",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/umno-guna-kelemahan-pkr-amanah-jadi-modal-kempen-anti-dap-kata-penganalisis",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T07:00:00+08:00"
+ },
+ {
+  "title": "Patricia sambut Krismas di rumah baharu pada usia 82",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/patricia-sambut-krismas-di-rumah-baharu-pada-usia-82",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T07:00:00+08:00"
+ },
+ {
+  "title": "Aduan Istana Kelantan: JPJ lipat ganda operasi lumba haram",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/aduan-istana-kelantan-jpj-lipat-ganda-operasi-lumba-haram",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T06:59:23+08:00"
+ },
+ {
+  "title": "Christmas truce between Russia and Ukraine comes to end",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/christmas-truce-between-russia-and-ukraine-comes-to-end",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T06:43:16+08:00"
+ },
+ {
+  "title": "Flooding from heavy rains kills at least 8 in Ecuador",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/flooding-from-heavy-rains-kills-at-least-8-in-ecuador",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T06:30:11+08:00"
+ },
+ {
+  "title": "Umno will play up ‘DAP to blame for everything’ narrative in GE16, says analyst",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/umno-will-play-up-dap-to-blame-for-everything-narrative-in-ge16-says-analyst",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T06:30:00+08:00"
+ },
+ {
+  "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+  "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+  "source": "The Hacker News",
+  "section": "Security",
+  "published": "2026-12-26T06:10:54+08:00"
+ },
+ {
+  "title": "Iraq’s Kataeb Hezbollah claims Thursday attack on Kuwait",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/iraq-s-kataeb-hezbollah-claims-thursday-attack-on-kuwait",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T05:49:59+08:00"
+ },
+ {
+  "title": "Al Jazeera slams Pakistan ban as ‘serious escalation’",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/al-jazeera-slams-pakistan-ban-as-serious-escalation",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T05:40:31+08:00"
+ },
+ {
+  "title": "Milei predicts ‘inevitable end’ to inflation in Argentina",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/milei-predicts-inevitable-end-to-inflation-in-argentina",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T05:32:00+08:00"
+ },
+ {
+  "title": "Brazil swelters under intense Christmas Day heat wave",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/brazil-swelters-under-intense-christmas-day-heat-wave",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T05:24:54+08:00"
+ },
+ {
+  "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/26/us-military-says-no-major-long-range-attacks-reported-during-ukraine-ceasefire",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-26T05:17:32+08:00"
+ },
+ {
+  "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+  "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+  "source": "The Hacker News",
+  "section": "Security",
+  "published": "2026-12-26T02:28:52+08:00"
+ },
+ {
+  "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+  "source": "The Hacker News",
+  "section": "Security",
+  "published": "2026-12-26T01:19:21+08:00"
+ },
+ {
+  "title": "Ku Nan’s son joins Selangor Wawasan",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/ku-nan-s-son-joins-selangor-wawasan",
   "published": "2026-12-26T00:14:10+08:00"
  },
  {
   "title": "Anak Tengku Adnan Mansor sertai Wawasan",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/anak-tengku-adnan-mansor-sertai-wawasan",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/26/anak-tengku-adnan-mansor-sertai-wawasan",
   "published": "2026-12-26T00:07:58+08:00"
  },
  {
   "title": "King Charles III says new technology must not ‘eclipse’ our humanity",
-  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/king-charles-iii-says-new-technology-must-not-eclipse-our-humanity",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/26/king-charles-iii-says-new-technology-must-not-eclipse-our-humanity",
   "published": "2026-12-26T00:07:30+08:00"
  }
 ]
