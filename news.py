@@ -41,13 +41,6 @@ OTHER_SPORT = re.compile(
     r"\b(badminton|hockey|squash|netball|rugby|futsal|cycling|cyclist|athletics|swimming|diving|archery"
     r"|bowling|sepak ?takraw|volleyball|basketball|tennis|golf|esports|sukma|shuttlers?)\b", re.IGNORECASE)
 
-# Matched after the "MA-1234.122026: MyCERT Advisory -" prefix is removed.
-MYCERT_LOCAL = re.compile(
-    r"scam|phish|smishing|vishing|fraud|\bfake\b|impersonat|malaysia|\bbantuan\b|\bsumbangan\b|\bpercuma\b",
-    re.IGNORECASE)
-MYCERT_PREFIX = re.compile(r"^\s*MA-[\d.]+\s*:\s*MyCERT\s+(Advisory|Alert)\s*[-–:]\s*", re.IGNORECASE)
-MYCERT_DATE = re.compile(r"Published\s+date:\s*(\d{1,2} [A-Za-z]+ \d{4}, \d{1,2}:\d{2} ?[APap][Mm])")
-
 EXPLOITED = re.compile(
     r"actively (being )?(exploited|targeted)|active exploitation|exploited in (the wild|attacks)"
     r"|under (active )?attack|zero[- ]day|\bKEV\b", re.IGNORECASE)
@@ -77,18 +70,6 @@ def safe_link(url):
     return url if parts.scheme in ("http", "https") and parts.netloc else None
 
 
-def mycert_date(description):
-    """MyCERT gives no pubDate, only 'Published date: 24 December 2026, 5:35 pm'."""
-    match = MYCERT_DATE.search(description or "")
-    if not match:
-        return None
-    text = re.sub(r"\s?([APap][Mm])$", r" \1", match.group(1))
-    try:
-        return datetime.strptime(text, "%d %B %Y, %I:%M %p").replace(tzinfo=MYT)
-    except ValueError:
-        return None
-
-
 def is_local_football(title):
     """Malay Mail Sports covers every sport and league, so ask for clear signs."""
     if FOOTBALL.search(title):
@@ -100,18 +81,11 @@ def is_local_football(title):
     return bool(MALAYSIA.search(title) and NATIONAL_CLUE.search(title))
 
 
-def rejection(section, title, source=None):
+def rejection(section, title):
     """Why a section's topic filter drops this title, or None to keep it."""
     if section == "Football":
         # Selangor FC's own feed is all about the club; this is applied to the others.
         return None if is_local_football(title) else "not Harimau Malaya, Selangor FC or Super League"
-    if source == "MyCERT":
-        prefix = MYCERT_PREFIX.match(title)
-        if prefix and prefix.group(1).lower() == "alert":
-            return None
-        if MYCERT_LOCAL.search(MYCERT_PREFIX.sub("", title)):
-            return None
-        return "not a scam, phishing or Malaysia-specific alert"
     if section in ("Tech", "Hardware") and SHOPPING.search(title) and not SECURITY_NEWS.search(title):
         return "shopping title"
     return None
@@ -146,7 +120,7 @@ def select(news, now, removed=None):
                 elif source == "Selangor FC":
                     reason = None
                 else:
-                    reason = rejection(section, title, source)
+                    reason = rejection(section, title)
                 if reason:
                     removed.append((section, source, title, reason))
                 else:

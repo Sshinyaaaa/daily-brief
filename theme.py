@@ -7,9 +7,15 @@ CSP blocks style attributes, so shapes are coloured with classes only.
 STYLE = """
 :root{color-scheme:dark;--black:#0a0a1c;--violet:#9b6dff;--cyan:#52d6ff;--text:#e6e8ff}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-padding-bottom:4.5rem}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 body{margin:0;color:var(--text);font:15px/1.5 ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace;background:linear-gradient(#9b6dff1a 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,#9b6dff1a 1px,transparent 1px) 0 0/32px 32px,var(--black)}
-.page{max-width:52rem;margin:0 auto;padding:.8rem}
+.page{max-width:52rem;margin:0 auto;padding:.8rem .8rem calc(4.5rem + env(safe-area-inset-bottom))}
+.jump{position:fixed;right:.6rem;bottom:calc(.6rem + env(safe-area-inset-bottom));z-index:1;display:flex;gap:.4rem}
+.jump a{display:grid;place-items:center;min-width:3rem;min-height:3rem;padding:0 .5rem;background:var(--black);color:var(--cyan);border:2px solid var(--violet);font-size:.75rem;font-weight:700;text-transform:uppercase;clip-path:none}
+.jump a:hover{background:var(--violet);color:var(--black)}
+@supports (animation-timeline:scroll()){.jump{animation:jump-in linear both;animation-timeline:scroll(root);animation-range:4rem 10rem}}
+@keyframes jump-in{from{opacity:0;visibility:hidden}to{opacity:1;visibility:visible}}
 .plate{fill:#0bd9dc}.orange{fill:#f15a29}
 .line{fill:none;stroke-width:3}
 .line.orange{stroke:#f15a29}

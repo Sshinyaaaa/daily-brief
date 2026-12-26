@@ -16,14 +16,13 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
-from functools import partial
 from pathlib import Path
 from urllib.parse import urlsplit
 
 from defusedxml.ElementTree import fromstring
 
 import archive
-from news import LIMITS, feed_report, mycert_date, safe_link, select
+from news import LIMITS, feed_report, safe_link, select
 from theme import STYLE, emblem, pixel_text, strip
 
 ROOT = Path(__file__).parent
@@ -41,7 +40,6 @@ FEEDS = {
         ("SecurityWeek", "https://www.securityweek.com/feed/"),
     ],
     "Malaysian cyber": [
-        ("MyCERT", "https://www.mycert.org.my/portal/rss"),
         ("PDP", "https://www.pdp.gov.my/feed/"),
     ],
     "Security research": [
@@ -113,12 +111,8 @@ def parse_date(text):
     return None
 
 
-def parse_feed(body, date_from_description=None):
-    """Parse RSS or Atom into [(title, link, date or None)].
-
-    date_from_description reads a date from the description of a feed that has
-    no date element. The description itself is never kept.
-    """
+def parse_feed(body):
+    """Parse RSS or Atom into [(title, link, date or None)]."""
     # Some feeds (PDP) send a blank line before the XML declaration.
     root = fromstring(body.lstrip(), forbid_dtd=True)
     if local_name(root) not in ("rss", "feed", "RDF"):
@@ -127,22 +121,18 @@ def parse_feed(body, date_from_description=None):
     for element in root.iter():
         if local_name(element) not in ("item", "entry"):
             continue
-        title, link, dates, description = "", None, {}, ""
+        title, link, dates = "", None, {}
         for child in element:
             name = local_name(child)
             if name == "title":
                 title = "".join(child.itertext())
             elif name == "link" and child.get("rel", "alternate") == "alternate":
                 link = link or safe_link(child.get("href") or child.text)
-            elif name == "description":
-                description = "".join(child.itertext())
             elif name in ("pubDate", "published", "updated", "date"):
                 dates[name] = parse_date(child.text)
         # Titles are often entity-encoded twice; render() escapes them again.
         title = " ".join(html.unescape(title).split())[:300]
         when = dates.get("pubDate") or dates.get("published") or dates.get("date") or dates.get("updated")
-        if not when and date_from_description:
-            when = date_from_description(html.unescape(re.sub(r"<[^>]*>", " ", description)))
         if title and link:
             items.append((title, link, when))
     return items
@@ -244,6 +234,16 @@ def cve_row(entry, scores, tags=()):
             + f"<small>{html.escape(' · '.join(details))}</small>")
 
 
+# Malaysia and Football lead; the other headline sections keep their order.
+LEADING = ["Malaysia", "Football"]
+HEADLINE_ORDER = LEADING + [s for s in LIMITS if s not in LEADING]
+
+# Plain anchor links; theme.py fades them in once the page has been scrolled.
+JUMP = ('<nav class="jump" aria-label="Jump">'
+        '<a href="#top" aria-label="Top of page">Top</a>'
+        '<a href="#bottom" aria-label="Bottom of page">Bottom</a></nav>')
+
+
 def page(title, body):
     """The HTML around every page; all of them share the same strict policy."""
     return f"""<!doctype html>
@@ -257,8 +257,10 @@ def page(title, body):
 <style>{STYLE}</style>
 </head>
 <body>
-<div class="page">
-{body}</div>
+<div class="page" id="top">
+{body}<div id="bottom"></div>
+</div>
+{JUMP}
 </body>
 </html>
 """
@@ -286,7 +288,7 @@ def actions(today, days):
 
 def render_day(day, records):
     """One saved day, grouped by section, newest first."""
-    order = list(LIMITS) + sorted({r["section"] for r in records} - set(LIMITS))
+    order = HEADLINE_ORDER + sorted({r["section"] for r in records} - set(LIMITS))
     sections = []
     for section in order:
         rows = [link(r["link"], r["title"])
@@ -317,10 +319,9 @@ def render(now, kev, scores, epss_ok, news, watchlist, removed=None, days=()):
         watched = note + as_list([cve_row(e, scores, matches(e, watchlist)) for e in by_epss(hits, scores)])
         newest = note + as_list([cve_row(e, scores) for e in by_epss(recent(kev, today, NEW_DAYS), scores)])
     sections.append((f"Watchlist (last {WATCHLIST_DAYS} days)", CAVEAT + watched))
-    sections.append((f"Newly exploited CVEs (last {NEW_DAYS} days)", newest))
 
     picked = select(news, now, removed)
-    for section in LIMITS:
+    for section in HEADLINE_ORDER:
         feeds = news.get(section, [])
         down = "".join(unavailable(source) for source, items in feeds if items is None)
         rows = [link(url, title) + f"<small>{html.escape(source)}</small>"
@@ -328,6 +329,9 @@ def render(now, kev, scores, epss_ok, news, watchlist, removed=None, days=()):
         # With every feed down there is nothing to say "none" about.
         all_down = all(items is None for _, items in feeds)
         sections.append((section, down + ("" if all_down else as_list(rows))))
+
+    # After the Watchlist and the leading sections.
+    sections.insert(1 + len(LEADING), (f"Newly exploited CVEs (last {NEW_DAYS} days)", newest))
 
     ids, body = boxes(sections)
     names = [title.split(" (")[0] for title, _ in sections]
@@ -366,9 +370,8 @@ def build(watchlist, get=fetch, now=None, removed=None, history=None):
     now = now or datetime.now(timezone.utc)
     with ThreadPoolExecutor(8) as pool:
         kev_job = pool.submit(attempt, "CISA KEV", KEV_URL, MAX_KEV, parse_kev, get)
-        parsers = {"MyCERT": partial(parse_feed, date_from_description=mycert_date)}
         jobs = {section: [(source, pool.submit(attempt, source, url, MAX_FEED,
-                                                parsers.get(source, parse_feed), get))
+                                                parse_feed, get))
                           for source, url in feeds]
                 for section, feeds in FEEDS.items()}
         kev = kev_job.result()

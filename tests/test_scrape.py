@@ -126,7 +126,7 @@ class EscapingTests(unittest.TestCase):
         hrefs = [a["href"] for t, a in Tags(self.page).tags if t == "a"]
         self.assertTrue(hrefs)
         # The page's own jump links are the only other kind allowed.
-        ids = {"#" + a["id"] for t, a in Tags(self.page).tags if t == "section"}
+        ids = {"#" + a["id"] for t, a in Tags(self.page).tags if "id" in a}
         own = re.compile(r"day/\d{4}-\d{2}-\d{2}\.html")
         self.assertTrue(all(h in ids or own.fullmatch(h) or h.startswith(("http://", "https://")) for h in hrefs), hrefs)
         self.assertNotIn("Script link", self.page)
@@ -274,24 +274,30 @@ class WhitespaceAndPdpTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             scrape.parse_feed(b'\n<!DOCTYPE rss [<!ENTITY a "a">]><rss/>')
 
-    def test_mycert_filter_does_not_apply_to_pdp(self):
-        self.assertEqual(pick("Malaysian cyber", ("PDP", [item("Kenyataan media")])), ["Kenyataan media"])
 
+class LayoutTests(unittest.TestCase):
+    def test_main_page_section_order(self):
+        headings = re.findall(r"<h2>([^<(]+)", build())
+        self.assertEqual([h.strip() for h in headings],
+                         ["Watchlist", "Malaysia", "Football", "Newly exploited CVEs", "Security",
+                          "Malaysian cyber", "Security research", "Tech", "Hardware", "Weekend read"])
 
-class MyCertTests(unittest.TestCase):
-    def test_date_comes_from_description_and_description_is_dropped(self):
-        items = scrape.parse_feed(fixture("mycert.xml"), date_from_description=news.mycert_date)
-        self.assertEqual(items[0][2], datetime(2026, 12, 24, 17, 35, tzinfo=news.MYT))
-        self.assertIsNone(items[3][2])
-        self.assertNotIn("SECRET", repr(items))
+    def test_day_page_section_order(self):
+        rows = [{"title": s, "link": "https://example.com/" + str(i), "source": "A", "section": s,
+                 "published": NOW} for i, s in enumerate(["Security", "Football", "Tech", "Malaysia"])]
+        headings = re.findall(r"<h2>([^<]+)", scrape.render_day(NOW.date(), rows))
+        self.assertEqual(headings, ["Malaysia", "Football", "Security", "Tech"])
 
-    def test_keeps_scams_and_local_alerts_only(self):
-        removed = []
-        page_items = scrape.parse_feed(fixture("mycert.xml"), date_from_description=news.mycert_date)
-        titles = pick("Malaysian cyber", ("MyCERT", page_items), removed=removed)
-        self.assertEqual([t.split(":")[0] for t in titles], ["MA-1.122026", "MA-3.122026"])
-        self.assertEqual(sorted(r[3] for r in removed),
-                         ["no readable date", "not a scam, phishing or Malaysia-specific alert"])
+    def test_jump_buttons_on_every_page(self):
+        for text in (build(), scrape.render_day(NOW.date(), [])):
+            tags = Tags(text).tags
+            ids = [a["id"] for _, a in tags if "id" in a]
+            for name in ("top", "bottom"):
+                self.assertEqual(ids.count(name), 1)
+                self.assertIn({"href": "#" + name, "aria-label": name.title() + " of page"},
+                              [a for t, a in tags if t == "a"])
+            self.assertIn("prefers-reduced-motion:no-preference", text)
+            self.assertNotIn("<script", text)
 
 
 class SelectionTests(unittest.TestCase):

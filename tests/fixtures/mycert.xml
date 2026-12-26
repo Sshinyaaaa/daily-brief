@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Fixture</title>
-<item><title>MA-1.122026: MyCERT Advisory - Fake Aid Portal Phishing Campaign</title><link>https://example.com/m1</link><description>&lt;p&gt;SECRET DESCRIPTION&lt;/p&gt;&lt;p&gt;Published date: 24 December 2026, 5:35 pm&lt;/p&gt;</description></item>
-<item><title>MA-2.122026: MyCERT Advisory - Critical Vulnerability in ExampleServer (CVE-2026-0001)</title><link>https://example.com/m2</link><description>Published date: 24 December 2026, 5:34 pm</description></item>
-<item><title>MA-3.122026: MyCERT Alert - Year-End Holiday Period</title><link>https://example.com/m3</link><description>Published date: 19 December 2026, 10:37 am</description></item>
-<item><title>MA-4.122026: MyCERT Advisory - Scam without a date</title><link>https://example.com/m4</link><description>Published date: soon</description></item>
-</channel></rss>
