@@ -22,6 +22,7 @@ from urllib.parse import urlsplit
 from defusedxml.ElementTree import fromstring
 
 import archive
+import football
 from news import LIMITS, feed_report, safe_link, select
 from theme import STYLE, emblem, pixel_text, strip
 
@@ -64,6 +65,7 @@ FEEDS = {
         ("Malay Mail Sports", "https://www.malaymail.com/feed/rss/sports"),
     ],
     "Weekend read": [("Aeon", "https://aeon.co/feed.rss")],
+    football.WORLD: [(name, url) for name, (url, _) in football.FEEDS.items()],
 }
 
 TIMEOUT = 20  # seconds per socket operation
@@ -272,6 +274,19 @@ def boxes(sections):
                         for i, (t, c) in zip(ids, sections))
 
 
+def football_groups(picked):
+    """The four Football groups, in order. Only the international ones can be rumours."""
+    malaysia = [(source, title, url, when, False) for source, title, url, when in picked["malaysia"]]
+    blocks = []
+    for name, stories in [("Malaysia", malaysia), *picked["world"].items()]:
+        rows = [link(url, title)
+                + (' <span class="rumour">Rumour</span>' if rumour else "")
+                + f"<small>{html.escape(source)}</small>"
+                for source, title, url, _, rumour in stories]
+        blocks.append(f"<h3>{name}</h3>\n{as_list(rows)}\n")
+    return "".join(blocks)
+
+
 def day_link(day, prefix="day/"):
     return f'<a href="{prefix}{day.isoformat()}.html">{day:%a %d %b %Y}</a>'
 
@@ -320,9 +335,16 @@ def render(now, kev, scores, epss_ok, news, watchlist, removed=None, days=()):
         newest = note + as_list([cve_row(e, scores) for e in by_epss(recent(kev, today, NEW_DAYS), scores)])
     sections.append((f"Watchlist (last {WATCHLIST_DAYS} days)", CAVEAT + watched))
 
+    removed = [] if removed is None else removed
     picked = select(news, now, removed)
     for section in HEADLINE_ORDER:
         feeds = news.get(section, [])
+        if section == football.SECTION:
+            world = football.group(news, picked[section], now, removed)
+            feeds = feeds + news.get(football.WORLD, [])
+            down = "".join(unavailable(source) for source, items in feeds if items is None)
+            sections.append((section, down + football_groups({"malaysia": picked[section], "world": world})))
+            continue
         down = "".join(unavailable(source) for source, items in feeds if items is None)
         rows = [link(url, title) + f"<small>{html.escape(source)}</small>"
                 for source, title, url, _ in picked[section]]
@@ -390,7 +412,8 @@ def build(watchlist, get=fetch, now=None, removed=None, history=None):
         wanted = recent(kev, now.astimezone(MYT).date(), max(WATCHLIST_DAYS, NEW_DAYS))
         scores, epss_ok = fetch_epss([e["cve"] for e in wanted], get)
     history = {} if history is None else history
-    archive.add(history, news, now)
+    # BBC and ESPN stories are shown, never saved.
+    archive.add(history, {s: feeds for s, feeds in news.items() if s != football.WORLD}, now)
     return render(now, kev, scores, epss_ok, news, watchlist, removed, archive.by_day(history))
 
 

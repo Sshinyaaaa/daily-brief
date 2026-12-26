@@ -48,6 +48,9 @@ header p{margin:.4rem 0 0}
 .strip{display:block;width:100%;max-width:22rem;height:.9rem;margin-top:.7rem}\n.strip.foot{max-width:none;margin:0 0 1rem}
 h2{display:flex;align-items:center;gap:.7rem;margin:0 0 .9rem;font-size:1.05rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan)}
 h2::after{content:"";flex:1;min-width:2rem;height:12px;background:repeating-linear-gradient(-55deg,var(--violet) 0 7px,transparent 7px 13px)}
+h3{margin:1rem 0 .5rem;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--violet)}
+h2+h3{margin-top:0}
+.rumour{display:inline-block;border:1px solid var(--cyan);padding:0 .35rem;font-size:.7rem;text-transform:uppercase;color:var(--text)}
 ul{list-style:none;margin:0;padding:0}
 li{margin-bottom:.5rem;padding:.45rem .7rem;background:#0a0a1c;border-left:4px solid var(--violet);overflow-wrap:anywhere}
 li:hover{border-left-color:var(--cyan);background:#1e1b42}

@@ -14,6 +14,7 @@ from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import archive
+import football
 import news
 import scrape
 
@@ -298,6 +299,107 @@ class LayoutTests(unittest.TestCase):
                               [a for t, a in tags if t == "a"])
             self.assertIn("prefers-reduced-motion:no-preference", text)
             self.assertNotIn("<script", text)
+
+
+def world(**feeds):
+    """Football groups for the given feeds, e.g. world(espn=[item(...)])."""
+    names = {"mu": "BBC Man United", "bbc": "BBC Football", "europe": "BBC European", "espn": "ESPN"}
+    removed = []
+    picked = football.group({football.WORLD: [(names[k], v) for k, v in feeds.items()]}, [], NOW, removed)
+    return {g: [s[1] for s in v] for g, v in picked.items()}, removed
+
+
+class FootballGroupTests(unittest.TestCase):
+    def test_first_group_that_fits(self):
+        cases = {
+            "Man Utd consider move for Toney": "Man United",
+            "Manchester United beat Real Madrid": "Man United",
+            "Liverpool make move for Barcelona's Balde": "Premier League",
+            "Spurs host Bournemouth on Boxing Day": "Premier League",
+            "The Premier League has a transfer bubble": "Premier League",
+            "Real Madrid stretch La Liga lead": "Europe",
+            "Ajax appoint new head coach": "Europe",
+            "Gassama extends Rangers stay": "Europe",
+            "Inter go top after derby goal": "Europe",
+            "Sporting striker wanted": "Europe",
+        }
+        for title, group in cases.items():
+            self.assertEqual(football.group_of(title), group, title)
+
+    def test_false_matches(self):
+        for title in ("DC United appoint coach", "United Nations backs plan", "Sporting director leaves role",
+                      "A sporting gesture wins praise", "Inter Miami sign defender", "Inter-state talks on cup",
+                      "Texas Rangers win match", "Park rangers find goal", "Scottish Premier League at 30",
+                      "Indian Premier League auction", "Asian Champions League draw", "Villagers celebrate"):
+            self.assertIsNone(football.group_of(title), title)
+        self.assertEqual(football.group_of("Newcastle United sign keeper"), "Premier League")
+
+    def test_feed_home_groups_and_one_appearance(self):
+        story = item("Winners and losers", url="https://bbc.test/a?x=1")
+        groups, _ = world(bbc=[item("Winners and losers", url="https://bbc.test/a?x=2")], mu=[story],
+                          europe=[item("Raphinha shines"), item("Arsenal eye Raphinha", 2)])
+        self.assertEqual(groups, {"Man United": ["Winners and losers"],
+                                  "Premier League": ["Arsenal eye Raphinha"], "Europe": ["Raphinha shines"]})
+
+    def test_limits_and_age(self):
+        clubs = ["Arsenal", "Chelsea", "Everton", "Fulham", "Leeds", "Brentford"]
+        stories = [item(f"{c} news {w}", i) for i, (c, w) in enumerate(zip(clubs, WORDS))]
+        groups, removed = world(bbc=stories[:4], espn=stories[4:] + [item("Sunderland stale", 24 * 4)])
+        self.assertEqual(groups["Premier League"], [s[0] for s in stories[:3] + stories[4:]])
+        self.assertEqual(sorted(r[3] for r in removed), ["Premier League: 3 per source", "older than 3 days"])
+        groups, _ = world(mu=[item(f"Man Utd {w}", i) for i, w in enumerate(WORDS[:6])])
+        self.assertEqual(len(groups["Man United"]), 5)
+
+    def test_dropped_content(self):
+        base = "https://www.bbc.co.uk/sport/football/"
+        cases = [("Arsenal goal", base + "videos/abc", "video"),
+                 ("Arsenal chat", "https://www.bbc.co.uk/sounds/play/x", "audio"),
+                 ("Arsenal v Spurs", base + "live/abc", "live blog"),
+                 ("Premier League live updates: Spurs", "https://espn.test/x", "live blog"),
+                 ("Quiz: name the Arsenal XI", base + "articles/q", "quiz"),
+                 ("Who am I? Arsenal edition", base + "articles/w", "quiz"),
+                 ("Sign up to our Arsenal newsletter", base + "articles/n", "newsletter sign-up")]
+        for title, url, kind in cases:
+            groups, removed = world(bbc=[item(title, url=url)])
+            self.assertEqual((groups["Premier League"], [r[3] for r in removed]), ([], [kind]), title)
+        self.assertIsNone(football.dropped_kind("Salah set to sign up for new deal", base + "articles/z"))
+
+    def test_rumour_label_keeps_headline_and_link(self):
+        url = "https://www.bbc.co.uk/sport/football/articles/g?at_medium=RSS"
+        picked = football.group({football.WORLD: [("BBC Football", [
+            item("Celtic keen on Doak - gossip", url=url), item("Arsenal win", 2)])]}, [], NOW)
+        self.assertEqual(picked["Europe"][0][:3] + picked["Europe"][0][4:],
+                         ("BBC Sport", "Celtic keen on Doak - gossip", url, True))
+        self.assertFalse(picked["Premier League"][0][4])
+        self.assertTrue(football.is_rumour("News", "https://espn.test/transfer-rumors-news-x"))
+        page = scrape.football_groups({"malaysia": [], "world": picked})
+        self.assertEqual(page.count('class="rumour"'), 1)
+        self.assertEqual(re.findall(r"<h3>([^<]+)", page), ["Malaysia", "Man United", "Premier League", "Europe"])
+
+    def test_malay_mail_stories_move_down_only_when_not_local(self):
+        removed = []
+        news_in = {"Football": [("Malay Mail Sports", [item("Liverpool win again"), item("Harimau Malaya squad", 2),
+                                                        item("Liverpool badminton open", 3)])]}
+        chosen = news.select(news_in, NOW, removed)["Football"]
+        picked = football.group(news_in, chosen, NOW, removed)
+        self.assertEqual([s[1] for s in chosen], ["Harimau Malaya squad"])
+        self.assertEqual([s[1] for s in picked["Premier League"]], ["Liverpool win again"])
+        self.assertEqual([r[3] for r in removed], ["another sport"])
+
+    def test_world_football_is_never_archived(self):
+        history = {}
+        overrides = {u: None for u in feed_urls()}
+        overrides.update({u: "rss.xml" for u in feed_urls(football.WORLD)})
+        with contextlib.redirect_stderr(io.StringIO()):
+            page = scrape.build(WATCHLIST, fake_get(overrides), NOW, history=history)
+        self.assertIn("Headline one", section(page, "Football"))
+        self.assertEqual(history, {})
+
+    def test_config_lists_twenty_clubs(self):
+        aliases = {"Hull": "Hull City", "Man City": "Manchester City", "Man United": "Manchester United",
+                   "Man Utd": "Manchester United", "Nott'm Forest": "Nottingham Forest", "Spurs": "Tottenham"}
+        clubs = {aliases.get(c, c) for c in football.CONFIG["premier_league"]}
+        self.assertEqual(len(clubs), 20)
 
 
 class SelectionTests(unittest.TestCase):

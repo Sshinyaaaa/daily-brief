@@ -167,7 +167,7 @@ def feed_report(news):
     lines = []
     now = datetime.now(timezone.utc)
     for section, feeds in news.items():
-        days = LIMITS[section][1]
+        days = LIMITS[section][1] if section in LIMITS else 3  # World football
         for source, items in feeds:
             if items is None:
                 lines.append(f"WARNING [{section}] {source}: unavailable")

@@ -1,0 +1,20 @@
+{
+  "season": "2026-27",
+  "premier_league": [
+    "Arsenal", "Aston Villa", "Bournemouth", "Brentford", "Brighton", "Chelsea",
+    "Coventry", "Crystal Palace", "Everton", "Fulham", "Hull City", "Hull",
+    "Ipswich", "Leeds", "Liverpool", "Man City", "Manchester City",
+    "Man United", "Man Utd", "Manchester United", "Newcastle",
+    "Nottingham Forest", "Nott'm Forest", "Sunderland", "Tottenham", "Spurs"
+  ],
+  "europe_competitions": ["Champions League", "La Liga", "Serie A", "Bundesliga", "Ligue 1"],
+  "europe_clubs": [
+    "Real Madrid", "Barcelona", "Atletico Madrid", "Atlético Madrid",
+    "Bayern", "Borussia Dortmund", "Dortmund", "Bayer Leverkusen", "Leverkusen", "RB Leipzig",
+    "Juventus", "Juve", "AC Milan", "Inter Milan", "Napoli", "Roma", "Lazio",
+    "PSG", "Paris St-Germain", "Paris Saint-Germain", "Marseille",
+    "Benfica", "Porto", "Sporting CP", "Sporting Lisbon", "Ajax", "PSV", "Feyenoord",
+    "Celtic", "Galatasaray"
+  ],
+  "need_football_context": ["Sporting", "Inter", "Rangers"]
+}
