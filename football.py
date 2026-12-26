@@ -47,7 +47,7 @@ PL_NAME = re.compile(
         "Welsh", "Thai", "Singapore", "Darts")) + r"\bPremier League\b")
 EUROPE_NAMES = re.compile(
     "".join(rf"(?<!\b{q} )" for q in ("Asian", "AFC", "CAF", "Concacaf", "Women's Asian"))
-    + words(CONFIG["europe_competitions"]) + "|" + words(CONFIG["europe_clubs"]) + r"(?! Alegre)")
+    + words(CONFIG["europe_competitions"]) + "|" + words(CONFIG["europe_clubs"]) + r"(?! (?:Alegre|Open|Masters|Marathon))")
 # Ordinary words and names shared with other teams.
 AMBIGUOUS = re.compile(
     words(CONFIG["need_football_context"])
@@ -70,6 +70,11 @@ DROPPED_TITLES = [
     ("live blog", re.compile(r"\blive (updates|blog|text)\b|^live\b\s*[:!-]", re.IGNORECASE)),
     ("quiz", re.compile(r"\bquiz(zes)?\b|^who am i\b", re.IGNORECASE)),
     ("newsletter sign-up", re.compile(r"\bnewsletters?\b|\bsign up (to|for) (our|the)\b", re.IGNORECASE)),
+    ("how to follow or watch", re.compile(r"\bhow to (follow|watch)\b", re.IGNORECASE)),
+    # Score guesses only; season forecasts, previews and analysis stay.
+    ("score predictions", re.compile(
+        r"\w['\u2019]s predictions\b|\bpredictions v\b|\bscore predictions?\b|\sv\s[^:|-]*\bpredictions\b",
+        re.IGNORECASE)),
 ]
 RUMOUR = re.compile(r"\bgossip\b|\brumou?rs?\b|\blinked with\b", re.IGNORECASE)
 

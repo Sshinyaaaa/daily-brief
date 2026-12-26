@@ -364,6 +364,38 @@ class FootballGroupTests(unittest.TestCase):
             self.assertEqual((groups["Premier League"], [r[3] for r in removed]), ([], [kind]), title)
         self.assertIsNone(football.dropped_kind("Salah set to sign up for new deal", base + "articles/z"))
 
+    def test_real_bbc_video_links(self):
+        # Taken from the live feeds. Their fields match an article's; only the path differs.
+        for path in ("sport/football/videos/cmvgglvew8j9o", "news/videos/cmp3391y7yygo"):
+            url = f"https://www.bbc.co.uk/{path}?at_medium=RSS&at_campaign=rss"
+            self.assertEqual(football.dropped_kind("Which striker will Manchester United target?", url), "video")
+        article = "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS"
+        self.assertIsNone(football.dropped_kind("Man Utd consider move for England striker Toney", article))
+
+    def test_filler_is_dropped_but_previews_stay(self):
+        url = "https://www.bbc.co.uk/sport/football/articles/a"
+        for title in ("How to follow the Premier League on the BBC this weekend",
+                      "How to watch Arsenal v Spurs",
+                      "Sutton's predictions v Everything Everything drummer Michael Spearman",
+                      "'You might think I'm crazy' - Arsenal v Man Utd predictions"):
+            self.assertIsNotNone(football.dropped_kind(title, url), title)
+        for title in ("Who will be football's winners and losers in 2027? BBC Sport predictions",
+                      "Arsenal v Man Utd preview: team news and analysis",
+                      "How Arsenal learned to follow the leader"):
+            self.assertIsNone(football.dropped_kind(title, url), title)
+        # Only BBC and ESPN are filtered this way.
+        news_in = {"Football": [("Malay Mail Sports", [item("How to watch Liverpool")])]}
+        self.assertEqual(len(football.group(news_in, [], NOW)["Premier League"]), 1)
+
+    def test_madrid_and_depor_are_europe(self):
+        for title in ("Mourinho says Madrid had trouble at Depor", "Depor sign winger"):
+            self.assertEqual(football.group_of(title), "Europe", title)
+        self.assertIsNone(football.group_of("Nadal returns for Madrid Open"))
+        removed = []
+        news_in = {"Malaysia": [("Malay Mail", [item("Madrid summit ends")])]}
+        self.assertEqual(news.select(news_in, NOW, removed)["Football"], [])
+        self.assertEqual(football.group(news_in, [], NOW)["Europe"], [])
+
     def test_rumour_label_keeps_headline_and_link(self):
         url = "https://www.bbc.co.uk/sport/football/articles/g?at_medium=RSS"
         picked = football.group({football.WORLD: [("BBC Football", [
