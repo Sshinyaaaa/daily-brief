@@ -14,87 +14,164 @@
   "published": "2026-12-30T07:00:00+08:00"
  },
  {
-  "title": "Samsung’s speedy 32-inch Odyssey G7 gaming monitor is an incredible $400 off, an all-time low – upgrade to a dual mode 165/330Hz OLED display, only $599",
-  "link": "https://www.tomshardware.com/pc-components/samsungs-speedy-32-inch-odyssey-g7-gaming-monitor-is-an-incredible-usd400-off-an-all-time-low-upgrade-to-a-dual-mode-165-330hz-oled-display-only-usd599",
+  "title": "Balogun red card hurt USA’s World Cup prospects, says Pochettino",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2026/12/30/balogun-red-card-hurt-usa-s-world-cup-prospects-says-pochettino",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-30T05:20:43+08:00"
+ },
+ {
+  "title": "Kyiv worried global support could dwindle after Cuba strikes",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/30/kyiv-worried-global-support-could-dwindle-after-cuba-strikes",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-30T05:20:00+08:00"
+ },
+ {
+  "title": "Man City manager Maresca drops Donnarumma for Everton game",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2026/12/30/man-city-manager-maresca-drops-donnarumma-for-everton-game",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-30T05:10:42+08:00"
+ },
+ {
+  "title": "Zuckerberg, Musk, Altman to face US Congress AI hearing",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/30/zuckerberg-musk-altman-to-face-us-congress-ai-hearing",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-30T05:07:12+08:00"
+ },
+ {
+  "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+  "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "published": "2026-12-30T04:49:42+08:00"
+ },
+ {
+  "title": "Politics overrules personal experience: partisanship and antidepressants",
+  "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+  "source": "Ars Technica",
+  "section": "Tech",
+  "published": "2026-12-30T04:41:40+08:00"
+ },
+ {
+  "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+  "source": "BleepingComputer",
+  "section": "Security",
+  "published": "2026-12-30T04:36:45+08:00"
+ },
+ {
+  "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
+  "link": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-30T03:59:46+08:00"
+ },
+ {
+  "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+  "source": "BleepingComputer",
+  "section": "Security",
+  "published": "2026-12-30T03:17:32+08:00"
+ },
+ {
+  "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+  "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+  "source": "Ars Technica",
+  "section": "Tech",
+  "published": "2026-12-30T02:10:01+08:00"
+ },
+ {
+  "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+  "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+  "source": "SecurityWeek",
+  "section": "Security",
+  "published": "2026-12-30T01:58:28+08:00"
+ },
+ {
+  "title": "Samsung’s speedy 32-inch Odyssey G7 gaming monitor is an incredible $400 off, an all-time low – upgrade to a dual mode 165/330Hz OLED display, only $599",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "link": "https://www.tomshardware.com/pc-components/samsungs-speedy-32-inch-odyssey-g7-gaming-monitor-is-an-incredible-usd400-off-an-all-time-low-upgrade-to-a-dual-mode-165-330hz-oled-display-only-usd599",
   "published": "2026-12-30T01:00:00+08:00"
  },
  {
   "title": "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles — collectors blame a latent flaw in ‘Black Label’ pressings that damages discs’ encryption keys",
-  "link": "https://www.tomshardware.com/video-games/retro-gaming/mysterious-ps3-disc-error-prevents-pre-2010-games-from-running-on-original-consoles-collectors-blame-a-latent-flaw-in-black-label-pressings-that-damages-discs-encryption-keys",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/video-games/retro-gaming/mysterious-ps3-disc-error-prevents-pre-2010-games-from-running-on-original-consoles-collectors-blame-a-latent-flaw-in-black-label-pressings-that-damages-discs-encryption-keys",
   "published": "2026-12-30T00:45:00+08:00"
  },
  {
   "title": "Wyoming declares state of emergency after flood of cyberattacks",
-  "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
   "source": "BleepingComputer",
   "section": "Security",
+  "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
   "published": "2026-12-30T00:32:43+08:00"
  },
  {
   "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-  "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
   "source": "The Verge",
   "section": "Tech",
+  "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
   "published": "2026-12-30T00:30:00+08:00"
  },
  {
   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-  "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
   "published": "2026-12-30T00:11:48+08:00"
  },
  {
   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-  "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
   "published": "2026-12-30T00:11:45+08:00"
  },
  {
   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-  "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
   "published": "2026-12-30T00:07:53+08:00"
  },
  {
   "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea — $128,000 SK hynix RAM heist, stolen battery-plant SSDs, and warehouse GPU theft detailed",
-  "link": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed",
   "published": "2026-12-30T00:06:35+08:00"
  },
  {
   "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-  "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
   "source": "The Verge",
   "section": "Tech",
+  "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
   "published": "2026-12-30T00:04:50+08:00"
  },
  {
   "title": "UN chief calls for end to further military action in Cuba after US strikes",
-  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/30/un-chief-calls-for-end-to-further-military-action-in-cuba-after-us-strikes",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/30/un-chief-calls-for-end-to-further-military-action-in-cuba-after-us-strikes",
   "published": "2026-12-30T00:04:36+08:00"
  },
  {
   "title": "Yamaguchi stunned by world number 235 Matsumoto",
-  "link": "https://www.freemalaysiatoday.com/category/sports/2026/12/30/yamaguchi-stunned-by-world-number-235-matsumoto",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2026/12/30/yamaguchi-stunned-by-world-number-235-matsumoto",
   "published": "2026-12-30T00:04:08+08:00"
  },
  {
   "title": "Razer Barracuda V2 Pro review: Even more portable",
-  "link": "https://www.tomshardware.com/peripherals/gaming-headsets/razer-barracuda-v2-pro-review",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/peripherals/gaming-headsets/razer-barracuda-v2-pro-review",
   "published": "2026-12-30T00:00:00+08:00"
  }
 ]
