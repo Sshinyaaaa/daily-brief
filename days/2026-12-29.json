@@ -1,317 +1,555 @@
 [
  {
-  "title": "Red Hat Investigating Ansible Galaxy Hack",
-  "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+  "title": "New Harry Potter series breaks HBO streaming record",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2026/12/29/new-harry-potter-series-breaks-hbo-streaming-record",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T23:34:00+08:00"
+ },
+ {
+  "title": "Pelantikan Lukanisman buka peluang kerajaan iktiraf UEC, kata Adun DAP",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/pelantikan-lukanisman-buka-peluang-kerajaan-iktiraf-uec-kata-adun-dap",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T23:32:30+08:00"
+ },
+ {
+  "title": "Premium Build: Atlas’ Eyrie – building a boutique home server with consumer components",
+  "link": "https://www.tomshardware.com/desktops/pc-building/premium-build-atlas-eyrie-building-a-boutique-home-server-with-consumer-components",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-29T23:30:19+08:00"
+ },
+ {
+  "title": "LG teases the world's lightest 3.46-pound 17-inch RTX 5060 laptop",
+  "link": "https://www.tomshardware.com/laptops/gaming-laptops/lg-teases-the-worlds-lightest-3-46-pound-17-inch-rtx-5060-laptop-it-weighs-less-than-a-14-inch-razer-blade",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-29T23:25:41+08:00"
+ },
+ {
+  "title": "Push for federal UEC recognition, new minister from GPS urged",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/push-for-federal-uec-recognition-new-minister-from-gps-urged",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T23:20:00+08:00"
+ },
+ {
+  "title": "Spanish king asks conservative leader to form government",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/29/spanish-king-asks-conservative-leader-to-form-government",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T23:07:00+08:00"
+ },
+ {
+  "title": "Kioxia Exceria G3 4TB SSD review: PCIe 5.0 Speed, QLC Limits",
+  "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-exceria-g3-4tb-ssd-review",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-29T23:03:14+08:00"
+ },
+ {
+  "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+  "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+  "source": "BleepingComputer",
+  "section": "Security",
+  "published": "2026-12-29T23:00:16+08:00"
+ },
+ {
+  "title": "Wisma Putra gains a gem, says Yeoh in farewell to deputy",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/wisma-putra-gains-a-gem-says-yeoh-in-farewell-to-deputy",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T22:53:00+08:00"
+ },
+ {
+  "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game — controller-only memory exploit injects code right into NES RAM",
+  "link": "https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-29T22:46:22+08:00"
+ },
+ {
+  "title": "Silicon Power’s 4TB PCIe 4.0 SSD is now less than $0.12 cents per GB – at almost $100 off, it’s one of the best deals available for a 4TB PCIe 4.0 M.2 SSD",
+  "link": "https://www.tomshardware.com/pc-components/silicon-powers-4tb-pcie-4-0-ssd-is-now-less-than-usd0-12-cents-per-gb-at-almost-usd100-off-its-one-of-the-best-deals-available-for-a-4tb-pcie-4-0-m-2-ssd",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-29T22:45:46+08:00"
+ },
+ {
+  "title": "Astronauts complete third spacewalk to repair ISS cooling system",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/29/astronauts-complete-third-spacewalk-to-repair-iss-cooling-system",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T22:45:00+08:00"
+ },
+ {
+  "title": "Hidden Claude Code data collector used on less than 10% of users",
+  "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+  "source": "BleepingComputer",
+  "section": "Security",
+  "published": "2026-12-29T22:43:10+08:00"
+ },
+ {
+  "title": "Hannah ucap selamat jalan pada Lo, anggap Wisma Putra dapat ‘permata’",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/hannah-ucap-selamat-jalan-pada-lo-anggap-wisma-putra-dapat-permata",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T22:43:00+08:00"
+ },
+ {
+  "title": "Over 5,700 migrants died trying to reach Spain in 2026, says rights group",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/29/over-5-700-migrants-died-trying-to-reach-spain-in-2026-says-rights-group",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T22:31:00+08:00"
+ },
+ {
+  "title": "Woman dies, husband breaks leg in Ducati crash on PLUS",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/woman-dies-husband-breaks-leg-in-ducati-crash-on-plus",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T22:26:00+08:00"
+ },
+ {
+  "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums",
+  "link": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-29T22:15:49+08:00"
+ },
+ {
+  "title": "Reject Naik’s view discouraging festive greetings, says bishop",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/reject-naik-s-view-discouraging-festive-greetings-says-bishop",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T22:15:00+08:00"
+ },
+ {
+  "title": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer arrested",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/29/deaths-from-bangladesh-unrest-over-hasina-rise-to-17-ex-cricketer-arrested",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T22:14:00+08:00"
+ },
+ {
+  "title": "BN dalam kerajaan tak beri banyak kelebihan kepada PM, kata Tun Faisal",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/bn-dalam-kerajaan-tak-beri-banyak-kelebihan-kepada-pm-kata-tun-faisal",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T22:11:00+08:00"
+ },
+ {
+  "title": "Bersatu man doubts returning Umno ministers will go all out for govt",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/bersatu-man-doubts-returning-umno-ministers-will-go-all-out-for-govt",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T22:03:00+08:00"
+ },
+ {
+  "title": "A new app tries to redefine your relationship with phone calls",
+  "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+  "source": "The Verge",
+  "section": "Tech",
+  "published": "2026-12-29T22:00:00+08:00"
+ },
+ {
+  "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+  "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+  "source": "The Verge",
+  "section": "Tech",
+  "published": "2026-12-29T22:00:00+08:00"
+ },
+ {
+  "title": "PlayStation has been training AI on your personal data for months",
+  "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+  "source": "The Verge",
+  "section": "Tech",
+  "published": "2026-12-29T21:57:14+08:00"
+ },
+ {
+  "title": "US aircraft remain near Cuba after attack",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/29/us-aircraft-remain-near-cuba-after-attack",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T21:55:00+08:00"
+ },
+ {
+  "title": "Kemelut politik uji Perlembagaan Persekutuan, kata Badan Peguam",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/kemelut-politik-menguji-perlembagaan-persekutuan-kata-majlis-peguam",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T21:37:00+08:00"
+ },
+ {
+  "title": "Bournemouth boss Rose backs ’emotional’ Soler for first Premier League start",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2026/12/29/bournemouth-boss-rose-backs-emotional-soler-for-first-premier-league-start",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T21:33:21+08:00"
+ },
+ {
+  "title": "China plans to ban Bitcoin mining hardware production, sales, and storage",
+  "link": "https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2026-12-29T21:21:23+08:00"
+ },
+ {
+  "title": "Political turmoil has tested Federal Constitution, says Bar",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/political-turmoil-has-tested-federal-constitution-says-bar",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T21:21:00+08:00"
+ },
+ {
+  "title": "Vatican shares images of new papal puppy",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/29/vatican-shares-images-of-new-papal-puppy",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T21:13:00+08:00"
+ },
+ {
+  "title": "CISO Conversations: James Blake, CISO of CISOs",
+  "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
   "source": "SecurityWeek",
   "section": "Security",
+  "published": "2026-12-29T21:02:30+08:00"
+ },
+ {
+  "title": "Red Hat Investigating Ansible Galaxy Hack",
+  "source": "SecurityWeek",
+  "section": "Security",
+  "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
   "published": "2026-12-29T21:00:19+08:00"
  },
  {
   "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-  "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
   "source": "Ars Technica",
   "section": "Tech",
+  "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
   "published": "2026-12-29T21:00:18+08:00"
  },
  {
   "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash — RTX 4080 hits RTX 4080 Super core count while RTX 4050 laptop gains 20% more cores",
-  "link": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
   "published": "2026-12-29T21:00:00+08:00"
  },
  {
   "title": "A guide to Congress’ big plans for Big Tech",
-  "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
   "source": "The Verge",
   "section": "Tech",
+  "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
   "published": "2026-12-29T21:00:00+08:00"
  },
  {
   "title": "Claude’s office suite is a logical step toward workplace slopification",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
   "source": "The Verge",
   "section": "Tech",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
   "published": "2026-12-29T21:00:00+08:00"
  },
  {
   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-  "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
   "published": "2026-12-29T20:46:39+08:00"
  },
  {
   "title": "Asus, Acer, and MSI inventories rocket as they seek to protect themselves from price rises — but consumers are losing interest in their pricey PCs",
-  "link": "https://www.tomshardware.com/pc-components/asus-acer-and-msi-inventories-rocket-as-they-seek-to-protect-themselves-from-price-rises-but-consumers-are-losing-interest-in-their-pricey-pcs",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/pc-components/asus-acer-and-msi-inventories-rocket-as-they-seek-to-protect-themselves-from-price-rises-but-consumers-are-losing-interest-in-their-pricey-pcs",
   "published": "2026-12-29T20:42:51+08:00"
  },
  {
+  "title": "‘Status quo’ doesn’t mean Zahid must be reappointed DPM, says ex-Umno man",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/status-quo-doesn-t-mean-zahid-must-be-reappointed-dpm-says-ex-umno-man",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T20:38:00+08:00"
+ },
+ {
+  "title": "Status quo tak bermaksud Zahid kekal TPM, kata Puad",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/rombakan-kabinet-tak-bercanggah-titah-kekal-status-quo-kata-puad",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T20:37:00+08:00"
+ },
+ {
   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-  "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
   "published": "2026-12-29T20:31:15+08:00"
  },
  {
   "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU — rivals HBM4E without TSVs, targets 84GB and 3.1 TB/s per stack at less than half the energy",
-  "link": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
   "published": "2026-12-29T20:30:00+08:00"
  },
  {
   "title": "Red Hat takes Ansible Galaxy offline following security breach",
-  "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
   "source": "BleepingComputer",
   "section": "Security",
+  "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
   "published": "2026-12-29T20:28:42+08:00"
  },
  {
+  "title": "China tells firms to boost cybersecurity after AI hacking",
+  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/29/china-tells-firms-to-boost-cybersecurity-after-ai-hacking",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2026-12-29T20:25:49+08:00"
+ },
+ {
   "title": "A Defensive Framework to Mitigate Agentic Attacks",
-  "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
   "published": "2026-12-29T20:15:11+08:00"
  },
  {
   "title": "Pogba calls on former Man Utd players to stop criticising current squad",
-  "link": "https://www.freemalaysiatoday.com/category/sports/2026/12/29/pogba-calls-on-former-man-utd-players-to-stop-criticising-current-squad",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2026/12/29/pogba-calls-on-former-man-utd-players-to-stop-criticising-current-squad",
   "published": "2026-12-29T20:09:00+08:00"
  },
  {
   "title": "Wisma Putra: 149 Malaysians seek assistance after Kashmir snowfall hits flights, roads",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/wisma-putra-149-malaysians-seek-assistance-after-kashmir-snowfall-hits-flights-roads/248894",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/wisma-putra-149-malaysians-seek-assistance-after-kashmir-snowfall-hits-flights-roads/248894",
   "published": "2026-12-29T20:08:00+08:00"
  },
  {
   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-  "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
   "published": "2026-12-29T20:03:05+08:00"
  },
  {
   "title": "Film Technica: Our top picks for the best films of 2026",
-  "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
   "source": "Ars Technica",
   "section": "Tech",
+  "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
   "published": "2026-12-29T20:00:15+08:00"
  },
  {
   "title": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000 — GPUs reportedly surface with Korean-market warranty stickers",
-  "link": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers",
   "published": "2026-12-29T20:00:00+08:00"
  },
  {
   "title": "The movies we couldn’t stop talking about in 2026",
-  "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
   "source": "The Verge",
   "section": "Tech",
+  "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
   "published": "2026-12-29T20:00:00+08:00"
  },
  {
   "title": "Salji tebal di Kashmir, 149 rakyat Malaysia terganggu perjalanan mohon bantuan",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/salji-tebal-di-kashmir-149-rakyat-malaysia-terganggu-perjalanan-mohon-bantuan",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/salji-tebal-di-kashmir-149-rakyat-malaysia-terganggu-perjalanan-mohon-bantuan",
   "published": "2026-12-29T19:57:26+08:00"
  },
  {
   "title": "149 stranded M’sians in Kashmir seek high commission’s help",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/149-stranded-m-sians-in-kashmir-seek-high-commission-s-help",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/149-stranded-m-sians-in-kashmir-seek-high-commission-s-help",
   "published": "2026-12-29T19:55:00+08:00"
  },
  {
   "title": "UK’s minister says Britain ‘can’t support’ US strikes on Cuba",
-  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/29/uk-minister-says-britain-can-t-support-us-strikes-on-cuba",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2026/12/29/uk-minister-says-britain-can-t-support-us-strikes-on-cuba",
   "published": "2026-12-29T19:38:00+08:00"
  },
  {
   "title": "Loke wants flight-style etiquette videos on ECRL trains after passenger misconduct goes viral",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/loke-wants-flight-style-etiquette-videos-on-ecrl-trains-after-passenger-misconduct-goes-viral/248892",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/loke-wants-flight-style-etiquette-videos-on-ecrl-trains-after-passenger-misconduct-goes-viral/248892",
   "published": "2026-12-29T19:34:00+08:00"
  },
  {
   "title": "Cabinet reshuffle a boost for MA63, gives Borneo leaders stronger role, says Mustapha",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/cabinet-reshuffle-a-boost-for-ma63-gives-borneo-leaders-stronger-role-says-mustapha/248891",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/cabinet-reshuffle-a-boost-for-ma63-gives-borneo-leaders-stronger-role-says-mustapha/248891",
   "published": "2026-12-29T19:32:00+08:00"
  },
  {
   "title": "Rombakan Kabinet iktiraf kepimpinan Sabah, Sarawak dan Labuan, kata Mustapha",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/rombakan-kabinet-iktiraf-kepimpinan-sabah-sarawak-dan-labuan-kata-mustapha",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/rombakan-kabinet-iktiraf-kepimpinan-sabah-sarawak-dan-labuan-kata-mustapha",
   "published": "2026-12-29T19:31:48+08:00"
  },
  {
   "title": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro — Aurora Silicon hits 32.7 hours of desktop use and doubles macOS screen-idle time",
-  "link": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
   "published": "2026-12-29T19:30:00+08:00"
  },
  {
   "title": "Stocks rise as markets shrug off US attack on Cuba",
-  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/29/stocks-rise-as-markets-shrug-off-us-attack-on-cuba",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/29/stocks-rise-as-markets-shrug-off-us-attack-on-cuba",
   "published": "2026-12-29T19:29:21+08:00"
  },
  {
   "title": "Nearly 150kg of cannabis found along Terengganu coast since Dec 21, police step up patrols",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/nearly-150kg-of-cannabis-found-along-terengganu-coast-since-dec-21-police-step-up-patrols/248889",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/nearly-150kg-of-cannabis-found-along-terengganu-coast-since-dec-21-police-step-up-patrols/248889",
   "published": "2026-12-29T19:29:00+08:00"
  },
  {
   "title": "Buat konsert di Myanmar, bintang K-pop Rain dikecam",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2026/12/29/buat-konsert-di-myanmar-bintang-k-pop-rain-dikecam",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2026/12/29/buat-konsert-di-myanmar-bintang-k-pop-rain-dikecam",
   "published": "2026-12-29T19:21:59+08:00"
  },
  {
   "title": "Anthropic removes Claude feature that silently scanned your devices",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
   "source": "The Verge",
   "section": "Tech",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
   "published": "2026-12-29T19:11:29+08:00"
  },
  {
   "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU — experimental gpucc hits 61x in SQLite, with major performance catches",
-  "link": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
   "published": "2026-12-29T19:00:00+08:00"
  },
  {
   "title": "Stand by Zahid, don’t let posts divide Umno, says Johor leader",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/stand-by-zahid-don-t-let-posts-divide-umno-says-johor-leader",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/stand-by-zahid-don-t-let-posts-divide-umno-says-johor-leader",
   "published": "2026-12-29T19:00:00+08:00"
  },
  {
   "title": "Microsoft Defender fails to block malicious sites on iPhones",
-  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
   "source": "BleepingComputer",
   "section": "Security",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
   "published": "2026-12-29T18:56:50+08:00"
  },
  {
   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-  "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
   "source": "SecurityWeek",
   "section": "Security",
+  "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
   "published": "2026-12-29T18:50:00+08:00"
  },
  {
   "title": "TQ Wuling Starlight EV open for booking in Malaysia, 7-seater electric MPV with power sliding doors estimated from RM129,800",
-  "link": "https://soyacincau.com/2026/12/29/tq-wuling-starlight-ev-mpv-malaysia-open-booking/",
   "source": "SoyaCincau",
   "section": "Tech",
+  "link": "https://soyacincau.com/2026/12/29/tq-wuling-starlight-ev-mpv-malaysia-open-booking/",
   "published": "2026-12-29T18:48:29+08:00"
  },
  {
   "title": "K-pop star Rain faces backlash over Myanmar show",
-  "link": "https://www.freemalaysiatoday.com/category/leisure/2026/12/29/k-pop-star-rain-faces-backlash-over-myanmar-show",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2026/12/29/k-pop-star-rain-faces-backlash-over-myanmar-show",
   "published": "2026-12-29T18:47:00+08:00"
  },
  {
   "title": "Umno’s political scheming proved costly, says PKR MP",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/umno-s-political-scheming-proved-costly-says-pkr-mp",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/umno-s-political-scheming-proved-costly-says-pkr-mp",
   "published": "2026-12-29T18:43:00+08:00"
  },
  {
   "title": "Ringgit ends higher ahead of FOMC minutes",
-  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/29/ringgit-ends-higher-ahead-of-fomc-minutes",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/29/ringgit-ends-higher-ahead-of-fomc-minutes",
   "published": "2026-12-29T18:37:00+08:00"
  },
  {
   "title": "Pemimpin Umno Johor seru ahli berdiri teguh di belakang Zahid",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/pemimpin-umno-johor-seru-ahli-berdiri-teguh-di-belakang-zahid",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/pemimpin-umno-johor-seru-ahli-berdiri-teguh-di-belakang-zahid",
   "published": "2026-12-29T18:32:00+08:00"
  },
  {
   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-  "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
   "source": "SecurityWeek",
   "section": "Security",
+  "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
   "published": "2026-12-29T18:25:43+08:00"
  },
  {
   "title": "Standard Chartered outage: Online banking and SC Mobile are back up, and here’s what you need to do",
-  "link": "https://soyacincau.com/2026/12/29/standard-chartered-outage-online-banking-and-sc-mobile-are-back-up-and-heres-what-you-need-to-do/",
   "source": "SoyaCincau",
   "section": "Tech",
+  "link": "https://soyacincau.com/2026/12/29/standard-chartered-outage-online-banking-and-sc-mobile-are-back-up-and-heres-what-you-need-to-do/",
   "published": "2026-12-29T18:21:28+08:00"
  },
  {
   "title": "Johor Baru residents urged to be alert after crocodile sighting in Sungai Skudai (VIDEO)",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/johor-baru-residents-urged-to-be-alert-after-crocodile-sighting-in-sungai-skudai-video/248883",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/johor-baru-residents-urged-to-be-alert-after-crocodile-sighting-in-sungai-skudai-video/248883",
   "published": "2026-12-29T17:55:00+08:00"
  },
  {
   "title": "Bursa ends higher for fifth consecutive session",
-  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/29/bursa-ends-higher-for-fifth-consecutive-session",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/29/bursa-ends-higher-for-fifth-consecutive-session",
   "published": "2026-12-29T17:50:00+08:00"
  },
  {
   "title": "Anwar tekad terus perbaiki kelemahan, lunas amanah rakyat",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/anwar-tekad-terus-perbaiki-kelemahan-lunas-amanah-rakyat",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/anwar-tekad-terus-perbaiki-kelemahan-lunas-amanah-rakyat",
   "published": "2026-12-29T17:48:00+08:00"
  },
  {
   "title": "Anwar vows to address his shortcomings in 2027",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/anwar-vows-to-address-his-shortcomings-in-2027",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/anwar-vows-to-address-his-shortcomings-in-2027",
   "published": "2026-12-29T17:47:00+08:00"
  },
  {
   "title": "Hampir 150kg bungkusan dipercayai dadah ditemukan di pantai Terengganu",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/hampir-150kg-bungkusan-dipercayai-dadah-ditemukan-di-pantai-terengganu",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/29/hampir-150kg-bungkusan-dipercayai-dadah-ditemukan-di-pantai-terengganu",
   "published": "2026-12-29T17:46:21+08:00"
  },
  {
   "title": "Asian markets bounce after selloff as Cuba fears subside for now",
-  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/29/asian-markets-bounce-after-selloff-as-cuba-fears-subside-for-now",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/business/2026/12/29/asian-markets-bounce-after-selloff-as-cuba-fears-subside-for-now",
   "published": "2026-12-29T17:35:51+08:00"
  },
  {
@@ -477,9 +715,9 @@
  },
  {
   "title": "Umno Youth chief Dr Akmal claims Cabinet reshuffle goes against King’s ‘status quo’ decree",
-  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/umno-youth-chief-dr-akmal-claims-cabinet-reshuffle-goes-against-kings-status-quo-decree/248867",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2026/12/29/umno-youth-chief-dr-akmal-claims-cabinet-reshuffle-goes-against-kings-status-quo-decree/248867",
   "published": "2026-12-29T16:02:00+08:00"
  },
  {
