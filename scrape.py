@@ -23,6 +23,7 @@ from defusedxml.ElementTree import fromstring
 
 import archive
 import football
+import ideas
 from news import LIMITS, feed_report, safe_link, select
 from theme import STYLE, emblem, pixel_text, strip
 
@@ -296,7 +297,7 @@ def actions(today, days):
     earlier = [day for day in sorted(days, reverse=True) if day < today]
     listed = ("<ul>" + "".join(f"<li>{day_link(day)}</li>" for day in earlier) + "</ul>"
               if earlier else "<p>No earlier days saved yet.</p>")
-    return (f'<div class="box actions">\n<a class="button" href="day/{today.isoformat()}.html">All of today\'s news</a>\n'
+    return (f'<div class="box actions">\n<a class="button" href="ideas.html">Ideas</a>\n<a class="button" href="day/{today.isoformat()}.html">All of today\'s news</a>\n'
             f'<details><summary class="button">Previous days</summary>{listed}</details>\n'
             f'<a class="button" href="{html.escape(WORKFLOW_URL)}" rel="noopener noreferrer">Refresh</a>\n</div>\n')
 
@@ -438,6 +439,14 @@ def main(out=ROOT / "site" / "index.html", get=fetch, folder=None, require_archi
         old.unlink()
     for day, records in days.items():
         (day_folder / f"{day.isoformat()}.html").write_text(render_day(day, records), encoding="utf-8", newline="\n")
+    data = ideas.load()
+    if data:  # the Ideas pages; Recent reads stay off the public site
+        ideas_folder = out.parent / "ideas"
+        ideas_folder.mkdir(exist_ok=True)
+        for old in ideas_folder.glob("*.html"):
+            old.unlink()
+        for name, text in ideas.pages(data, now.astimezone(MYT).date(), [], page).items():
+            (out.parent / name).write_text(text, encoding="utf-8", newline="\n")
     if folder:
         archive.save(history, folder)
     print(f"Wrote {out} and {len(days)} day pages; {len(history)} headlines archived")

@@ -1,0 +1,1678 @@
+{
+ "topics": [
+  {
+   "id": 1,
+   "name": "Philosophy and Eastern Thought"
+  },
+  {
+   "id": 2,
+   "name": "Thought Experiments and Paradoxes"
+  },
+  {
+   "id": 3,
+   "name": "Psychology and Replication Status"
+  },
+  {
+   "id": 4,
+   "name": "Dark Psychology: Recognition and Defense"
+  },
+  {
+   "id": 5,
+   "name": "Influence and Communication"
+  },
+  {
+   "id": 6,
+   "name": "Thinking Better: Mental Models, Biases, Fallacies, and Probability"
+  },
+  {
+   "id": 7,
+   "name": "Life Skills: Learning, Habits, Sleep, Focus, and Foundations"
+  },
+  {
+   "id": 8,
+   "name": "Ideologies and Big Ideas"
+  },
+  {
+   "id": 9,
+   "name": "Weird and Fascinating Facts"
+  },
+  {
+   "id": 10,
+   "name": "Philosophy in Novels, Films, Games, and Myths"
+  }
+ ],
+ "entries": [
+  {
+   "id": "1.1",
+   "title": "Stoicism and the Dichotomy of Virtue vs. Indifferents",
+   "idea": "Stoicism teaches that virtue (wisdom in action) is the sole true good, vice is the sole evil, and external outcomes are \"indifferent\" to a flourishing life.",
+   "explanation": "Emerging in Hellenistic Athens around the Stoa Poikilê (painted porch), Stoicism treats logic, physics, and ethics as an interlocking system—analogous to the bones, soul, and flesh of a living organism. Rather than suppressing feelings into robotic numbness, Stoics aim to replace destructive passions (pathē) like anger, fear, and grief with rational affective dispositions rooted in accurate judgments about what actually harms character. In Stoic ethics, you may rationally prefer health, wealth, or reputation, yet your happiness depends solely on ordering those preferences in line with reason and nature. Later Roman Stoics such as Epictetus, Seneca, and Marcus Aurelius brought this rigorous framework directly into daily resilience and civic duty.",
+   "example": "U.S. Admiral James Stockdale famously drew on Epictetus while imprisoned as a prisoner of war in Vietnam, distinguishing between his physical captivity and his unassailable moral agency.",
+   "criticism": "Early Stoic psychological monism treats every emotional conflict as merely an oscillation between mistaken opinions, which critics (following Aristotle) argue feels colorless and fails to capture the real struggle between reason and overpowering desire. Moreover, drawing an absolute boundary between the perfectly wise sage and everyone else as \"equally ignorant\" sets an unrealistic bar.",
+   "evidence": "not an empirical claim",
+   "question": "Notice the last time you felt anger. What exact judgment—such as \"they wronged me and deserve retaliation\"—triggered the feeling? Write down one alternative interpretation that requires no anger.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "SEP: Epictetus",
+     "url": "https://plato.stanford.edu/entries/epictetus/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "SEP: Stoicism",
+     "url": "https://plato.stanford.edu/entries/stoicism/"
+    }
+   ],
+   "topic": 1
+  },
+  {
+   "id": "1.2",
+   "title": "Philosophical Daoism and Perspective-Shifting in the Zhuangzi",
+   "idea": "The Zhuangzi challenges rigid social norms and fixed value judgments by showing how every perspective depends on context, language, and habit.",
+   "explanation": "Written during China's Warring States period (475–221 BCE), the Zhuangzi is a playful, philosophically sharp collection of allegories associated with Master Zhuang. Rather than prescribing a single rigid rulebook, it critiques how humans invent artificial ideals—wealth, fame, rigid status—and then trap themselves trying to meet them. Engaging directly with early Chinese debates on language and logic, the text emphasizes \"inner freedom\": loosening our attachment to ingrained patterns of thought and arbitrary binaries like useful versus useless or life versus death. Spontaneity here does not mean reckless whim; it means moving flexibly in response to circumstances without being blinded by prejudice.",
+   "example": "In a famous anecdote from the text, when officials offer Zhuangzi a prestigious government post, he asks whether a sacred turtle would prefer its bones honored in a temple or to stay alive \"dragging its tail in the mud\"—illustrating the trade-off between status and autonomy.",
+   "criticism": "Critics—including the later Confucian thinker Xunzi—argue that radical perspectivism and skepticism toward conventional distinctions can erode the shared moral norms and institutional commitments necessary for a stable society.",
+   "evidence": "not an empirical claim",
+   "question": "Identify one \"manufactured ideal\" in your degree or career path that you pursue out of habit rather than genuine interest. Ask what it looks like from an outsider's vantage point.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "IEP: Zhuangzi (Chuang-tzu)",
+     "url": "https://iep.utm.edu/zhuangzi-chuang-tzu-chinese-philosopher/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "SEP: Zhuangzi",
+     "url": "https://plato.stanford.edu/entries/zhuangzi/"
+    }
+   ],
+   "topic": 1
+  },
+  {
+   "id": "1.3",
+   "title": "Buddhist Not-Self (Anātman / Anattā)",
+   "idea": "Early Buddhism argues that what we call a permanent, unified \"self\" is really an ever-changing causal stream of five physical and mental aggregates.",
+   "explanation": "The doctrine of anātman (Pāli: anattā), often more accurately translated as \"not-self\" rather than \"no-self,\" forms one of the Three Marks of Existence alongside impermanence (anitya) and unsatisfactoriness (duḥkha). Instead of denying that conventional identity exists in everyday speech, the Buddha challenges the intuitive assumption that any component of experience—body, feelings, perceptions, dispositions, or consciousness—is a fixed, unchanging core that we permanently control. Because phenomena are impermanent and subject to affliction beyond our command, clinging to them as \"me\" or \"mine\" drives suffering. Treating experience as a dynamic process rather than a solid entity serves as a practical path toward loosening grasping and aversion.",
+   "example": "During mindfulness practice or simple introspection, noticing how physical pain, frustration, or pride arises and fades without your permission mirrors the canonical observation that what we cannot control (\"let it be thus\") cannot be a permanent self.",
+   "criticism": "If there is no enduring self across moments, rival classical Indian philosophers—and modern critics—ask how moral responsibility, memory, personal continuity, and even the motivation to pursue liberation make coherent sense.",
+   "evidence": "not an empirical claim",
+   "question": "For one minute, watch your thoughts arise without steering them. Can you locate a single unchanging \"controller\" inside the stream?",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "IEP: Buddha",
+     "url": "https://iep.utm.edu/buddha/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "SEP: Mind in Indian Buddhist Philosophy",
+     "url": "https://plato.stanford.edu/entries/mind-indian-buddhism/"
+    }
+   ],
+   "topic": 1
+  },
+  {
+   "id": "1.4",
+   "title": "Kant's Categorical Imperative",
+   "idea": "Morality requires acting only on principles you could consistently want everyone else to follow, while never treating rational beings merely as tools.",
+   "explanation": "Immanuel Kant argued that ethics cannot rely purely on shifting desires or predicted consequences; it rests on practical reason. Unlike a hypothetical imperative (\"if you want X, do Y\"), which only demands means-end consistency, the Categorical Imperative binds every rational agent unconditionally. Its Universal Law formula tests whether your personal maxim (say, breaking a promise when convenient) destroys itself if everyone adopted it. Its Humanity formula demands respecting people as \"ends-in-themselves\" rather than mere instruments. Together, these rules establish integrity and autonomy as the backbone of duty-driven ethics—a framework increasingly applied to AI ethics and corporate governance.",
+   "example": "A tech firm facing financial pressure evaluates cutting flexible work and parental leave by asking whether leadership would endorse that policy as a universal rule applied consistently across the industry—regardless of short-term profit.",
+   "criticism": "Because the Categorical Imperative prioritizes duty regardless of consequences, critics argue it can be rigidly inflexible in extreme dilemmas where breaking a rule (such as deceiving an attacker) would prevent severe harm.",
+   "evidence": "not an empirical claim",
+   "question": "Think of a minor shortcut you took this week (e.g., exaggerating a deadline excuse). Would that shortcut still work if everyone in your class or workplace did it routinely?",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "Atlantic OER: Chapter 5 – Categorical Imperative",
+     "url": "https://pressbooks.atlanticoer-relatlantique.ca/actingresponsibly/chapter/chapter-5-categorical-imperative/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "SEP: Kant's Moral Philosophy",
+     "url": "https://plato.stanford.edu/entries/kant-moral/"
+    }
+   ],
+   "topic": 1
+  },
+  {
+   "id": "1.5",
+   "title": "Epicurus, Determinism, and the Atomic \"Swerve\"",
+   "idea": "Epicurus rejected both logical fatalism and strict causal determinism, proposing an indeterministic atomic \"swerve\" so the future remains genuinely open.",
+   "explanation": "Ancient philosophers wrestled with a chilling puzzle: if every statement about tomorrow (like \"you will recover from this illness\") is already definitely true or false today, does that mean everything happens by inexorable necessity? Both Aristotle and Epicurus worried that the Principle of Bivalence, paired with unbroken causal chains, traps humans in fatalism. Working within atomistic materialism, Epicurus argued that some things happen by necessity, some by chance, and some genuinely depend on us—introducing an uncaused atomic \"swerve\" to preserve an open future. In contrast, Stoics accepted causal determinism while arguing that our own past choices still shape our character, keeping us responsible for who we become.",
+   "example": "In cybersecurity risk modeling, analysts distinguish deterministic system failures (a hard-coded buffer overflow) from probabilistic or open-ended human choices, avoiding the fatalistic error of assuming breaches are inevitable regardless of controls.",
+   "criticism": "Critics note that merely inserting random, uncaused events (like an atomic swerve) does not clearly explain rational control or voluntary authorship—randomness is not the same thing as deliberate agency.",
+   "evidence": "not an empirical claim",
+   "question": "When a plan fails, distinguish which factors were genuinely fixed constraints, which were chance, and which depended on your own choices.",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "SEP: Free Will in Antiquity",
+     "url": "https://plato.stanford.edu/entries/freedom-ancient/"
+    }
+   ],
+   "topic": 1
+  },
+  {
+   "id": "1.6",
+   "title": "Existentialism",
+   "idea": "Existentialism argues that because human beings have no pre-written essence or guarantee of objective meaning, we must confront our radical freedom and take responsibility for the lives we shape.",
+   "explanation": "Rather than viewing philosophy from a detached bird's-eye view, existentialism begins from the standpoint of the engaged individual making concrete choices. Søren Kierkegaard pioneered this shift by emphasizing \"subjective truth\"—the urgent, personal question of what I am to do, not merely what I am to know. Later thinkers like Jean-Paul Sartre and Simone de Beauvoir argued that freedom is the condition for all values: we can always question or redefine our roles, which generates anxiety (angst) because no external rulebook relieves us of authorship. Martin Heidegger similarly described how everyday life easily lets us drift into \"the anyone\"—doing whatever social expectations suggest instead of choosing authentically.",
+   "example": "Choosing whether to stay in a stable family business you dislike or switch careers late in your twenties—feeling dizzy not because you lack options, but because no test can guarantee you picked the \"correct\" one.",
+   "criticism": "Critics argue that existentialism can overstate radical individual freedom while underplaying real material constraints (poverty, illness, structural bias) or slide into subjective drift without shared ethical criteria.",
+   "evidence": "not an empirical claim",
+   "question": "Notice one decision this week you framed as \"I had to.\" Ask: was that truly a hard constraint, or a choice you preferred not to own?",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "SEP: Kierkegaard",
+     "url": "https://plato.stanford.edu/entries/kierkegaard/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "SEP: Existentialism",
+     "url": "https://plato.stanford.edu/entries/existentialism/"
+    }
+   ],
+   "topic": 1
+  },
+  {
+   "id": "2.1",
+   "title": "The Chinese Room Argument",
+   "idea": "John Searle's Chinese Room imagines a non-Chinese speaker following English rules to answer Chinese messages, arguing that running a program alone never produces genuine understanding.",
+   "explanation": "Introduced in 1980 as a direct challenge to \"Strong AI\"—the claim that an appropriately programmed computer literally understands language—the Chinese Room isolates the gap between syntax (manipulating formal symbols) and semantics (grasping meaning). Even if the person inside the room outputs flawless Chinese replies that fool native speakers, they have no idea what any symbol means. The thought experiment echoes Gottfried Leibniz's earlier \"Mill\" analogy in the Monadology, which imagined walking inside a giant thinking machine and finding only mechanical parts pushing one another, never conscious perception. In the age of large language models, Searle's critique remains central to AI debates.",
+   "example": "Modern large language models fluently generate code, essays, and translations by predicting token patterns without necessarily possessing grounded sensory experience or conscious intent—precisely the impression of intelligence without \"internal smarts\" Searle flagged.",
+   "criticism": "The Systems Reply objects that the person inside the room is merely one component (like a CPU); while the person doesn't understand Chinese, the entire system (person, rulebook, room, and paper) might. Others challenge the broader premise by arguing that sufficiently rich syntactic processing can give rise to semantics.",
+   "evidence": "not an empirical claim",
+   "question": "Next time you use an LLM to explain a vulnerability, ask yourself: if it confidently outputs a plausible patch, how does its processing differ from a human security engineer understanding the threat model?",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "SEP: The Chinese Room Argument",
+     "url": "https://plato.stanford.edu/entries/chinese-room/"
+    }
+   ],
+   "topic": 2
+  },
+  {
+   "id": "2.2",
+   "title": "The Original Position and the Veil of Ignorance",
+   "idea": "John Rawls asks us to design society's basic rules from behind a \"veil of ignorance,\" not knowing what wealth, talent, class, or status we will have inside it.",
+   "explanation": "Drawing on earlier impartial-perspective thinkers like David Hume and Immanuel Kant, Rawls reframed justice as a social contract negotiated by free and equal representatives. Because choosers behind the veil of ignorance lack personal knowledge that could bias them toward self-serving rules, purely prudential reasoning is forced to become impartial. The procedure is anchored in \"reflective equilibrium,\" moving back and forth between the veil's constraints and our widely shared moral intuitions. Its core insight is deceptively simple: a fair system should look defensible even if you randomly landed in its worst-off position.",
+   "example": "Designing a corporate bug-bounty policy, open-source governance charter, or university grading rubric as though you didn't know whether you'd be the senior maintainer or a first-year contributor mirrors Rawlsian impartiality.",
+   "criticism": "Critics question whether stripping away all personal context yields realistic human agreement, or whether communities with fundamentally competing ideas of \"the good life\" can converge on a single neutral set of justice principles without importing hidden assumptions.",
+   "evidence": "not an empirical claim",
+   "question": "Pick one contentious rule at your university or workplace. Redesign it assuming a coin flip decides whether you enforce it or live under its strictest penalty.",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "SEP: Original Position",
+     "url": "https://plato.stanford.edu/entries/original-position/"
+    }
+   ],
+   "topic": 2
+  },
+  {
+   "id": "2.3",
+   "title": "Descartes' Evil Genius and the Method of Doubt",
+   "idea": "René Descartes imagines an all-powerful deceiver manipulating all of his sensory experiences to test whether any belief can survive radical skepticism.",
+   "explanation": "In Meditations on First Philosophy (1641), Descartes set out to build knowledge on an unshakeable foundation by systematically rejecting any belief that admits even the slightest doubt. After noting how dreams mimic waking life, he escalates to the Evil Genius hypothesis: what if a malicious entity feeds his mind false perceptions of the physical world and even deceives him about simple truths? By pushing skepticism to its absolute limit, Descartes discovers one anchor that resists deception—Cogito ergo sum (to be deceived, he must exist as a thinking thing). Today, the Evil Genius is the philosophical grandfather of simulation theory and adversarial security thinking.",
+   "example": "In cybersecurity, verifying trust across a zero-trust network or assuming an attacker controls the wire (man-in-the-middle) applies a practical version of Cartesian doubt: never trust inputs solely because they look authentic.",
+   "criticism": "Critics quickly flagged the Cartesian Circle: Descartes attempts to validate his \"clear and distinct\" perception rule by proving a non-deceiving God exists—yet that proof itself relies on clear and distinct perceptions.",
+   "evidence": "not an empirical claim",
+   "question": "Audit one assumption you rely on daily (e.g., \"this Wi-Fi login page is legitimate\"). What evidence would survive if an adversarial genius spoofed the interface?",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "SEP: Descartes' Epistemology",
+     "url": "https://plato.stanford.edu/entries/descartes-epistemology/"
+    }
+   ],
+   "topic": 2
+  },
+  {
+   "id": "2.4",
+   "title": "Personal Identity: Fission and Teletransportation",
+   "idea": "Imagining a brain split in two or a teleporter that malfunctions and duplicates you exposes a sharp puzzle about what makes \"you\" survive over time.",
+   "explanation": "Philosophers distinguish between characterization (the traits that define who you feel you are) and persistence (what makes a person at time A numerically identical to a person at time B). Consider a malfunctioning teleporter that scans your physical and mental state, prints a perfect duplicate in the \"out\" box, yet fails to destroy the original in the \"in\" box—so two indistinguishable people wake up. Or imagine cerebral fission creating \"Lefty\" and \"Righty\". Because one entity cannot be numerically identical with two separate people who now diverge, philosophers like Derek Parfit argue that numerical identity itself may not be what actually matters in survival.",
+   "example": "Every time software developers clone a running virtual machine (VM) with identical RAM and disk state, they create a branching computational twin—raising practical questions about logs, cryptographic keys, and identity that echo philosophical fission.",
+   "criticism": "Animalists and brute-physical theorists push back against purely psychological-continuity views, arguing that \"we\" are fundamentally biological human organisms—and psychological accounts struggle to explain how an organism could fail to think the same thoughts we do.",
+   "evidence": "not an empirical claim",
+   "question": "If you uploaded your exact memories into a backup instance right before a fatal accident, would that instance be you surviving, or a twin inheriting your diary?",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "SEP: Personal Identity",
+     "url": "https://plato.stanford.edu/entries/identity-personal/"
+    }
+   ],
+   "topic": 2
+  },
+  {
+   "id": "2.5a",
+   "title": "The Ship of Theseus",
+   "idea": "Plutarch's puzzle asks whether a wooden ship stays the same object if every single plank is gradually replaced over time—and especially which ship is the \"real\" one if the old planks are reassembled into a second vessel.",
+   "explanation": "Preserved in ancient accounts by Plutarch, the Ship of Theseus exposes a clash between two everyday rules for identity over time: spatiotemporal continuity (gradually repairing an object preserves it) and original constitution (same parts equal same object). When a museum repairs the ship plank by plank until none of the original timber remains, common sense still calls it Theseus's ship. Yet when someone saves every discarded plank and rebuilds them into a second vessel, our intuitions split sharply—because one original ship cannot be identical to two separate ships at once. Philosophers use this paradox to examine material constitution, sortals (kind-terms), and whether persistence is merely a convenient logical construction.",
+   "example": "Every cell in parts of the human body turns over across years, yet we still treat a seventy-year-old as the same person they were at seven.",
+   "criticism": "Some metaphysicians argue the paradox stems from assuming ordinary objects must satisfy an overly strict all-or-nothing identity rule; under \"relative identity\" or four-dimensional views, the contradiction dissolves once we specify what kind of continuity we care about.",
+   "evidence": "not an empirical claim",
+   "question": "Think of a favorite café or sports club whose staff, venue, and menu all changed over ten years. At what point (if any) did it stop being \"the same place\"?",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "SEP: Material Constitution",
+     "url": "https://plato.stanford.edu/entries/material-constitution/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "SEP: Relative Identity",
+     "url": "https://plato.stanford.edu/entries/identity-relative/"
+    }
+   ],
+   "topic": 2
+  },
+  {
+   "id": "2.5b",
+   "title": "The Trolley Problem",
+   "idea": "Introduced by Philippa Foot and expanded by Judith Jarvis Thomson, the Trolley Problem asks why most people accept flipping a switch to divert a runaway trolley from five people onto one, yet reject pushing a bystander onto the tracks to save the same five.",
+   "explanation": "Both scenarios trade one life for five, yet our moral intuitions diverge dramatically. Philosophers explore two primary explanations. The Doctrine of Double Effect holds that causing harm as a foreseen side effect of pursuing a good goal (diverting a threat) differs morally from causing harm as a means to that goal (using a person's body to stop the train). The Doing vs. Allowing Harm distinction similarly probes whether redirecting an existing threat differs from initiating a new lethal act. Together, these cases expose the friction between consequentialism (counting outcomes) and deontology (protecting individual rights against being used).",
+   "example": "Hospital triage or public-health resource allocation, where administrators face painful trade-offs between redirecting limited care versus actively harming one patient to save several others.",
+   "criticism": "Consequentialists argue the distinction between intended and merely foreseen harm is morally arbitrary when outcomes match; other critics note that stripped-down thought experiments hide real-world uncertainty and alternative options.",
+   "evidence": "not an empirical claim",
+   "question": "Write down one concrete moral difference between pulling the switch and pushing someone directly—then ask whether that rule still holds in everyday life (e.g., lying by omission vs. lying outright).",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "SEP: Philippa Foot",
+     "url": "https://plato.stanford.edu/entries/philippa-foot/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "SEP: Doing vs. Allowing Harm",
+     "url": "https://plato.stanford.edu/entries/doing-allowing/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "SEP: Doctrine of Double Effect",
+     "url": "https://plato.stanford.edu/archives/spr2026/entries/double-effect/"
+    }
+   ],
+   "topic": 2
+  },
+  {
+   "id": "3.1",
+   "title": "Milgram's Obedience to Authority",
+   "idea": "Ordinary people often comply with harmful commands from a perceived legitimate authority—even while feeling intense personal distress.",
+   "explanation": "Stanley Milgram's 1960s experiments instructed participants to deliver escalating fake electric shocks to a protesting \"learner\" whenever prompted by a stern experimenter. In the baseline Yale setup, 65% continued to the highest voltage. Decades later, Jerry Burger (2009) conducted an ethically modified partial replication stopping at the 150-volt mark—the watershed point where 79% of Milgram's continuers went on to be fully obedient. Burger found 72.5% obeyed, with no statistically significant difference from Milgram's original 80% at that threshold. Crucially, obedience was never blind apathy; participants visibly experienced extreme tension and reluctance, yet situational legitimacy overrode hesitation.",
+   "example": "In a workplace simulation referenced in obedience research, nurses were instructed by phone to administer an unauthorized dose, illustrating how institutional hierarchy and quiet coercion distort judgment.",
+   "criticism": "Second-wave critical engagement highlights that Milgram's experimenters did not maintain a truly standardized environment across or within conditions—meaning the studies may not strictly qualify as experiments by modern standards—and Burger's ethical cutoff at 150 volts limits direct comparison to full-voltage outcomes.",
+   "evidence": "mixed (The obedience rate conceptually replicated in Burger 2009, while methodological rigor and Milgram's strict interpretations face major re-evaluation.)",
+   "question": "Think of a minor workplace or academic directive that felt slightly wrong. What social cue made complying easier than pausing to ask \"why\"?",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "The Decision Lab: Obedience",
+     "url": "https://thedecisionlab.com/reference-guide/psychology/obedience"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "PubMed: Reflections on \"Replicating Milgram\" (Burger, 2009)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19209960/"
+    }
+   ],
+   "topic": 3
+  },
+  {
+   "id": "3.2",
+   "title": "The Stanford Marshmallow Test",
+   "idea": "Preschoolers who resist eating one marshmallow for a promised second treat demonstrate attentional control—yet the test's fame for predicting adult success largely dissolved under replication.",
+   "explanation": "Walter Mischel's 1960s Stanford study offered children one immediate treat or two if they waited alone. Early longitudinal follow-ups linked longer waiting to better adolescent SAT scores and life outcomes, turning the test into a cultural icon of willpower. However, a large pre-registered conceptual replication by Watts, Duncan, and Quan (2018) found the link to later achievement shrunk dramatically—and largely vanished once family background and socioeconomic status (SES) were controlled. A 2024 follow-up extending to age 26 concluded plainly that Marshmallow Test performance \"does not reliably predict adult functioning\". The test's lasting value lies in showing how children distract themselves from \"hot\" cues.",
+   "example": "Children wait significantly longer when given reliable, predictable reward expectations—suggesting that eating the first treat quickly can be a rational calibration to unstable promises rather than a lack of grit.",
+   "criticism": "Extrapolating from a tiny, privileged sample (32 children at Bing Nursery School) to sweeping claims that teaching toddlers willpower alone fixes inequality ignores structural economic factors.",
+   "evidence": "mixed (Attentional distraction mechanisms remain supported; long-term adult prediction failed to hold once home environment/SES were controlled.)",
+   "question": "Next time you face a tempting distraction (like your phone), test Mischel's \"cool system\" tactic: hide the cue out of sight rather than staring at it and relying on willpower.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "Simply Psychology: Marshmallow Test",
+     "url": "https://www.simplypsychology.org/marshmallow-test.html"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "PMC: Revisiting the Marshmallow Test (Watts et al., 2018)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6050075/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "PMC: 2024 Age-26 Follow-Up (Sperber et al., 2024)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11581930/"
+    }
+   ],
+   "topic": 3
+  },
+  {
+   "id": "3.3",
+   "title": "Ego Depletion (Replication Report)",
+   "idea": "Ego depletion claims self-control drains a limited, muscle-like energy tank—a popular theory that failed to replicate meaningfully in a major multi-lab registered replication.",
+   "explanation": "Rather than relying on secondary blogs, the key evidence is the Registered Replication Report led by Martin Hagger and colleagues (2016) across multiple independent laboratories, alongside earlier meta-analytic critiques by Carter et al. (2015). Where small, early lab studies claimed exerting self-control on one task impaired performance on a second unrelated task, the large pre-registered multi-lab replication found the ego-depletion effect was close to zero. Fatigue, boredom, and shifting priorities are real everyday experiences, but the neat pop-psychology metaphor of a rapidly emptying willpower fuel tank is not supported by robust multi-lab evidence.\nVohs et al. 2021 (36 labs, 3,531 people): the preregistered analysis found no evidence of the effect; an exploratory one found a significant effect.",
+   "example": "After spending an afternoon resisting junk food, you still manage to concentrate effortlessly on a hobby you genuinely love—showing motivation shifts matter more than an empty \"willpower meter.\"",
+   "criticism": "Defenders argue the specific computer-based tasks used in the 2016 replication didn't adequately induce depletion, though critics note that fragile effects requiring ideal conditions generalize poorly to real life.",
+   "evidence": "weak (Close to zero in large pre-registered multi-lab replication.)",
+   "question": "Next time you feel \"too depleted\" to do a chore, change one aspect of the setup (location, music, or stakes) for ten minutes and observe whether energy returns.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "PubMed: Hagger et al. (2016) Abstract",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27474142/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "PMC: Discussion of Hagger et al. (2016) & Carter et al. (2015)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013521/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "Vohs et al. 2021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34520296/"
+    }
+   ],
+   "topic": 3
+  },
+  {
+   "id": "3.4",
+   "title": "The Stanford Prison Experiment",
+   "idea": "Philip Zimbardo's 1971 mock prison study claimed that ordinary college students spontaneously descended into sadistic guards and broken prisoners simply from adopting social roles.",
+   "explanation": "Long treated in introductory psychology as a dramatic demonstration that evil situations overpower good people, the Stanford Prison Experiment (SPE) has faced devastating re-examination—most prominently in Thibault Le Texier's 2019 American Psychologist paper, Debunking the Stanford Prison Experiment. Today, introductory courses increasingly discuss the SPE alongside ego depletion and power posing as a cautionary tale about flawed classic studies whose popular legend outran their scientific rigor.\nArchive research by Thibault Le Texier (2019) found the guards were given precise instructions on how to treat prisoners, so their behaviour was not purely spontaneous. Zimbardo disputed his critique.",
+   "example": "Popular commentary frequently invokes the SPE whenever institutional abuses occur, attributing misconduct purely to \"bad barrels\" while overlooking leadership coaching, explicit incentives, and individual choices.",
+   "criticism": "Thibault Le Texier's (2019) American Psychologist critique directly challenges the experiment's validity as a clean, unmediated demonstration of automatic role-conformity.",
+   "evidence": "myth (As a clean, unmediated demonstration of pure situational role-play; severely undermined by scholarly critique.)",
+   "question": "When a news story explains a corporate or tech scandal by saying \"it was just the toxic culture,\" ask: what explicit rules or rewards were leaders actually enforcing?",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "The Psychologist (BPS): Time to change the story",
+     "url": "https://thepsychologist.bps.org.uk/time-change-story"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "Le Texier (2019), doi:10.1037/amp0000401",
+     "url": "https://doi.org/10.1037/amp0000401"
+    }
+   ],
+   "topic": 3
+  },
+  {
+   "id": "3.5",
+   "title": "The Bystander Effect (Cross-National CCTV Study)",
+   "idea": "Classic lab studies warned that crowds breed apathy, yet real-world cross-national CCTV footage shows bystanders intervene far more often than the famous \"nobody helps\" myth suggests.",
+   "explanation": "For half a century, textbooks cited the Kitty Genovese story and Darley & Latané's lab experiments to argue that people rarely help when others are watching. In 2020, Richard Philpot and colleagues published \"Would I Be Helped? Cross-National CCTV Footage Shows That Intervention Is the Norm in Public Conflicts\" in American Psychologist, analyzing real-life street conflicts across multiple countries. Companion work by Levine, Philpot, & Kovalenko (2020) further argues that violence-reduction training should rethink the pessimistic bystander framing and build on existing prosocial willingness to intervene.\nAt least one bystander helped in about 9 of 10 of 219 public conflicts.",
+   "example": "When someone trips and drops groceries on a busy sidewalk or commuter train, usually at least one—often several—strangers immediately step in to help.",
+   "criticism": "Lab-based diffusion of responsibility still appears in ambiguous, low-urgency situations; the critique targets overgeneralizing that narrow effect into a bleak rule about all public emergencies.",
+   "evidence": "mixed (Diffusion of responsibility occurs in ambiguous settings, but public non-intervention as a universal norm is overstated.)",
+   "question": "If you ever need help in a public place, make eye contact with one specific person and give a clear request (\"You in the blue jacket, please call an ambulance\") to eliminate ambiguity.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "Ovid / American Psychologist: Philpot et al. (2020) Abstract",
+     "url": "https://www.ovid.com/journals/ampsy/fulltext/10.1037/amp0000469~would-i-be-helped-cross-national-cctv-footage-shows-that"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "Taylor & Francis: Citing Levine, Philpot, & Kovalenko (2020)",
+     "url": "https://www.tandfonline.com/doi/full/10.1080/00224545.2026.2729059"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "Lancaster University: 219 public conflicts",
+     "url": "https://eprints.lancs.ac.uk/id/eprint/134891"
+    }
+   ],
+   "topic": 3
+  },
+  {
+   "id": "4.2",
+   "title": "Cyber Social Engineering and Helpdesk Impersonation (e.g., Scattered Spider)",
+   "idea": "Modern attackers bypass technical firewalls by impersonating employees to IT helpdesks, tricking staff into resetting passwords, multi-factor authentication (MFA), or SIM cards.",
+   "explanation": "As the FBI's IC3 Public Service Announcement (PSA240411) highlights, threat groups like Scattered Spider harvest employee details and credentials, then call helpdesks claiming they lost their phone or got locked out. They exploit helpfulness, time pressure, and weak out-of-band verification to swap SIM cards, add attacker-controlled MFA devices, or enable call forwarding. Notice how this mirrors classic psychological compliance: helpdesk staff are trained to resolve tickets quickly and stay polite, making refusal feel socially awkward. Defense relies on structural verification—callback to verified numbers, disabling email-based MFA, locking carrier SIM changes, and marking external emails explicitly.",
+   "example": "Attackers impersonate a company employee calling customer support or an IT desk, requesting an urgent password/OTP reset or SIM transfer to gain persistent access to corporate cloud networks.",
+   "criticism": "Relying purely on \"tell employees to be more careful\" fails under stress; without technical guardrails (strong MFA, strict carrier locks, mandatory out-of-band verification), social engineering repeatedly defeats human vigilance.",
+   "evidence": "strong (Verified in FBI IC3 operational advisories.)",
+   "risk": "Helpdesk/customer support teams rewarded for fast ticket closure, executives with high public footprints, and individuals reusing passwords or posting phone numbers publicly.",
+   "appealing": "The urge to be helpful, competent, and responsive to a seemingly stressed colleague in urgent need.",
+   "question": "Check your own mobile carrier settings right now: enable a carrier PIN/lock against unauthorized SIM swaps and disable voicemail default PINs.",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "FBI IC3 PSA240411: Social Engineering Techniques",
+     "url": "https://www.ic3.gov/PSA/2024/PSA240411"
+    }
+   ],
+   "topic": 4
+  },
+  {
+   "id": "4.4",
+   "title": "Remotely Coerced Violence and Online Extremist Networks (764 / The Com)",
+   "idea": "Decentralized online networks such as 764 and The Com deploy coercive control, social engineering, and blackmail to manipulate targets remotely.",
+   "explanation": "Research from the Combating Terrorism Center (CTC) at West Point documents how hybrid networks like 764 and The Com fuse online social engineering with blackmail and coercive control—often crafting a false sense of trust or intimacy before exerting leverage over victims.",
+   "example": "Decentralized actors initiate friendly online interactions, then pivot to blackmail or social-engineering coercion to force compliance.",
+   "criticism": "Because these networks hybridize cybercrime, extortion, and violent threats rather than following classic hierarchical terrorist structures, analysts debate how best to classify and disrupt them.",
+   "evidence": "strong (Documented by the Combating Terrorism Center at West Point.)",
+   "risk": "Young or isolated users active on unmoderated chat spaces and platforms where strangers can quickly establish false rapport or extract personal leverage.",
+   "appealing": "Initial camaraderie, insider belonging, and intense personal attention from peers who seem to \"get\" them.",
+   "question": "If you advise younger siblings or friends, remind them: if someone threatens to expose private material, never pay or obey—complying hands them more leverage. Save the evidence first, then block, then report.",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "West Point CTC: Remotely Coerced Violence (764 / The Com)",
+     "url": "https://ctc.westpoint.edu/remotely-coerced-violence-764-the-com-network-and-the-hybridization-of-threats/"
+    }
+   ],
+   "topic": 4
+  },
+  {
+   "id": "4.5a",
+   "title": "Pickup and Seduction Tactics",
+   "idea": "\"Pickup artist\" (PUA) programs repackage social pressure, transactional framing, and pop-evolutionary scripts as repeatable \"game\" to bypass hesitation or discomfort.",
+   "explanation": "Led by commercial \"game\" coaches popularized in the 2000s (such as VH1's The Pickup Artist), PUA communities frame dating as a performance of status and masculinity governed by evolutionary \"rules\". Peer-reviewed analyses identify tactics like treating women's stated boundaries as playful \"shit tests\" to ignore, using gaslighting to destabilize confidence, and invoking pseudo-Darwinian stories to justify skipping explicit consent. What research supports vs. doesn't: Peer-reviewed literature explicitly notes that strategies advocated by the PUA community are not currently supported by peer-reviewed evidence and rely on untested \"just-so storytelling\". Research does support that genuine kindness, generosity, shared interests, and warmth reliably predict attractiveness—and that dating anxiety affects all genders, not just men.",
+   "example": "A stranger at a café ignores a polite \"I'm busy,\" reframes your refusal as \"playing hard to get,\" or drops a backhanded remark aimed at making you prove yourself.",
+   "criticism": "Treating intimacy as a manipulative transaction violates consent and respect and teaches anxious learners to treat real people as puzzles rather than equals.",
+   "evidence": "weak (For PUA \"game\" scripts and evolutionary claims; strong for prosocial traits like kindness driving attraction.)",
+   "risk": "Young men feeling lonely or socially anxious who want guaranteed step-by-step formulas, and targets who feel socially pressured to remain polite when uncomfortable.",
+   "appealing": "Practical encouragement to overcome fear of rejection, build confidence, dress well, and actually start conversations is genuinely appealing—making the manipulative layer easier to overlook.",
+   "question": "Test the difference in everyday conversation: ask one curious question about a shared interest and respect a short reply immediately.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "PMC: Manosphere evolutionary just-so storytelling (2025)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12645320/"
+    }
+   ],
+   "timeline": [
+    {
+     "stage": "1. Canned Approach",
+     "happens": "Rehearsed opener, sudden boldness, or loud \"pre-selection\" posture.",
+     "phrases": "\"Quick question—my friend thinks...\" / bold teasing remark.",
+     "feels": "Startled, intrigued, or put slightly on the spot.",
+     "why": "Interrupts autopilot and demands a polite quick reply.",
+     "warning": "Ignores body language, headphones, or context cues.",
+     "respond": "Give a neutral one-line answer and return to what you were doing."
+    },
+    {
+     "stage": "2. Qualification / Negging",
+     "happens": "Mixing light compliments with small put-downs to lower comfort.",
+     "phrases": "\"You're actually pretty smart for someone who...\"",
+     "feels": "Mildly stung, oddly motivated to prove them wrong.",
+     "why": "Triggers a subtle urge to win back approval.",
+     "warning": "Praise feels weirdly conditional or backhanded.",
+     "respond": "Don't audition for validation; disengage calmly or call out the dig."
+    },
+    {
+     "stage": "3. \"Shit Test\" Reframing",
+     "happens": "Treating a genuine boundary or \"no\" as a playful joke to push past.",
+     "phrases": "\"Stop playing hard to get\" / \"You don't really mean that.\"",
+     "feels": "Unheard, annoyed, doubting whether you overreacted.",
+     "why": "Uses social friction so enforcing boundaries feels awkward.",
+     "warning": "Repeatedly ignoring clear verbal \"no\" or discomfort.",
+     "respond": "Repeat the boundary plainly without softening or explaining."
+    },
+    {
+     "stage": "4. Gaslighting / Pressure",
+     "happens": "Shifting blame onto you for being \"too sensitive\" or \"uptight\".",
+     "phrases": "\"It was just a joke—why are you so defensive?\"",
+     "feels": "Confused, guilty, questioning your own reaction.",
+     "why": "Erodes trust in your instincts so they stay in control.",
+     "warning": "Any push to bypass explicit consent.",
+     "respond": "Leave the space immediately; move near friends or public staff."
+    }
+   ],
+   "topic": 4
+  },
+  {
+   "id": "4.5b",
+   "title": "Red Pill and \"Alpha Male\" Communities",
+   "idea": "Online \"Red Pill\" (TRP) and \"alpha male\" spaces promise young men hidden \"truths\" about status and relationships—mixing basic self-improvement advice with anti-feminist grievance and zero-sum gender cynicism.",
+   "explanation": "Research analyzing the manosphere (such as Ribeiro et al. 2021 and a 2023 qualitative study of 30 former redpillers) shows TRP is one of the most active hubs in the manosphere—accumulating over 1.2 million posts and 29 million comments on Reddit alone since 2013, with an estimated 84% of users aged 18–34. Scholars note the ideology functions as a \"refusal of vulnerability\", framing relationships through harsh transactional hierarchies. What research supports vs. doesn't: Research confirms the communities' massive online reach, demographics, and links to misogynistic resentment; research does not support Red Pill biological determinism or claims that women universally chase rigid \"alpha\" dominance. Quantitative studies also find platform moderation (bans/quarantines) can both displace hardened users to fringe sites and catalyze some users to migrate toward deradicalization forums like r/exredpill.",
+   "example": "A young man searching YouTube for fitness or break-up recovery gets algorithmically funneled toward clips mocking vulnerability and telling him every relationship is a power war.",
+   "criticism": "Former members report that the ideology ultimately deepens loneliness, paranoia, and resentment rather than delivering genuine connection or peace.",
+   "evidence": "strong (For demographic/rhetorical patterns documented in peer-reviewed studies; weak/myth for its pseudo-evolutionary claims.)",
+   "risk": "Young men (late teens to early 30s) navigating breakups, loneliness, career uncertainty, or lack of offline male friendships.",
+   "appealing": "Acknowledging that dating can feel brutal, encouraging physical training, discipline, and self-respect—honest needs wrapped in hostile framing.",
+   "question": "Check your video feed recommendations: if a \"self-improvement\" creator spends more time telling you who to resent than what skill to build, mute the channel.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "arXiv (2025): Moderation & Migration to r/exredpill",
+     "url": "https://arxiv.org/html/2505.03772v1"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "Taylor & Francis (2023): Young Men Joining and Leaving TRP",
+     "url": "https://www.tandfonline.com/doi/full/10.1080/09589236.2023.2260318"
+    }
+   ],
+   "timeline": [
+    {
+     "stage": "1. Relatable Hook",
+     "happens": "Searches for gym, confidence, or heartbreak land on sharp, blunt advice.",
+     "phrases": "\"Nobody is coming to save you—start lifting.\"",
+     "feels": "Energized, seen, finally given clear rules.",
+     "why": "Meets real frustration with simple agency.",
+     "warning": "Black-and-white tone dividing men into \"winners\" vs. \"weak.\"",
+     "respond": "Keep practical health habits; ignore status-slur framing."
+    },
+    {
+     "stage": "2. \"Awakening\" Frame",
+     "happens": "Insider jargon (\"swallowing the pill\") promises secret knowledge outsiders hide.",
+     "phrases": "\"Wake up—everything society told you is a lie.\"",
+     "feels": "Enlightened, superior, slightly anxious.",
+     "why": "Gives instant meaning and in-group identity.",
+     "warning": "Critics dismissed automatically as \"brainwashed\".",
+     "respond": "Diversify sources; read women's and empirical psychology views too."
+    },
+    {
+     "stage": "3. Cynical Generalizing",
+     "happens": "Broad sweeping rules replace empathy; vulnerability mocked as weakness.",
+     "phrases": "\"All women only care about status.\" / \"Never open up.\"",
+     "feels": "Guarded, cynical, quietly lonelier.",
+     "why": "Protects ego from rejection by writing off connection.",
+     "warning": "Every setback blamed on a rigid \"market value\" score.",
+     "respond": "Talk honestly with real-world friends who don't use forum jargon."
+    },
+    {
+     "stage": "4. Echo Chamber / Upsell",
+     "happens": "Algorithm loops keep outrage high; paid \"war room\" groups monetize insecurity.",
+     "phrases": "\"Join the brotherhood before it's too late.\"",
+     "feels": "Trapped, angry, afraid of falling back.",
+     "why": "Shared resentment locks in belonging and subscriptions.",
+     "warning": "Urged to cut off offline friends or mainstream spaces.",
+     "respond": "Unfollow/mute feeds; visit grounded recovery spaces like r/exredpill."
+    }
+   ],
+   "topic": 4
+  },
+  {
+   "id": "4.5c",
+   "title": "Coercive Control in Relationships",
+   "idea": "Coercive control is an ongoing pattern of non-physical—and sometimes physical—controlling behavior designed to isolate, monitor, intimidate, and strip a partner of independence.",
+   "explanation": "Survivor organizations including Refuge (UK) and the National Domestic Violence Hotline (US) emphasize that coercive control is a sustained pattern over time, not a single bad argument—and can be just as damaging as physical violence. In England and Wales, it is a criminal offense, yet a Refuge / Manchester Metropolitan University study found that in the year ending March 2021, police recorded 33,954 offenders of coercive control. The study also reports 373 convictions. The two counts do not follow the same cases, so they are not a conviction rate. In Malaysia, groups such as the Women's Aid Organisation (WAO) and All Women's Action Society (AWAM) have pioneered empirical research and survivor support on domestic violence.",
+   "example": "A partner checks your phone location constantly, controls access to the bank account, discourages visits to family, and punishes disagreement with days of silent treatment or rage.",
+   "criticism": "Because control unfolds subtly across ordinary texts and rules rather than one dramatic bruise, bystanders—and legal systems—often fail to recognize or prosecute it early.",
+   "evidence": "strong (Recognized by survivor advocacy bodies, UK criminal law, and university criminology research.)",
+   "risk": "Anyone—especially young people in early relationships, financially dependent partners, or people isolated from local family support.",
+   "appealing": "It almost always starts wearing the costume of intense romance, devotion, and protectiveness (\"I just care about you so much\").",
+   "question": "Notice how you feel around someone: do you feel free to disagree, see friends alone, and keep your own money—or are you constantly walking on eggshells?",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "Refuge UK: What Is Domestic Abuse / Coercive Control",
+     "url": "https://refuge.org.uk/what-is-domestic-abuse/about-domestic-abuse/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "Refuge / Manchester Metropolitan Study",
+     "url": "https://refuge.org.uk/refuge-manchester-metropolitan-study-coercive-control/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "National Domestic Violence Hotline",
+     "url": "https://www.thehotline.org/resources/including-domestic-violence-in-showusyourleave/"
+    }
+   ],
+   "timeline": [
+    {
+     "stage": "1. Love-Bombing",
+     "happens": "Intense affection, rapid commitment, constant texting early on.",
+     "phrases": "\"You're my soulmate—I've never felt this before.\"",
+     "feels": "Euphoric, safe, swept away.",
+     "why": "Creates deep emotional investment before red flags appear.",
+     "warning": "Moving too fast; expecting instant exclusivity.",
+     "respond": "Keep your normal pace, hobbies, and weekly friend time."
+    },
+    {
+     "stage": "2. Subtle Isolation",
+     "happens": "Critiquing your friends/family; framing outside input as hostile.",
+     "phrases": "\"Your sister just wants to break us up.\"",
+     "feels": "Torn, guilty, exhausted from defending friends.",
+     "why": "Shrinks your reality-check network.",
+     "warning": "Dropping friends or hobbies to \"keep the peace.\"",
+     "respond": "Keep at least one private, trusted outside contact."
+    },
+    {
+     "stage": "3. Rules & Monitoring",
+     "happens": "Policing clothes, passwords, schedules, location, or spending.",
+     "phrases": "\"If you love me, you'd share your password.\"",
+     "feels": "Anxious, constantly checking yourself, walking on eggshells.",
+     "why": "Replaces your autonomy with habitual compliance.",
+     "warning": "Double standards—strict rules for you, none for them.",
+     "respond": "Do not surrender independent access to money, ID, or phone."
+    },
+    {
+     "stage": "4. DARVO & Fear",
+     "happens": "Confrontations flipped into attacks; threats, intimidation, or rage.",
+     "phrases": "\"You made me act like this.\" / \"Nobody else will want you.\"",
+     "feels": "Ashamed, drained, convinced you're the problem.",
+     "why": "Erodes self-trust so leaving feels impossible.",
+     "warning": "Fear of how they'll react when you say \"no.\"",
+     "respond": "Quietly document incidents; contact a confidential helpline before leaving."
+    },
+    {
+     "stage": "5. Safe Exit",
+     "happens": "Leaving is often the highest-risk window—requiring planning, not confrontation.",
+     "phrases": "(Promises to change forever, or sudden escalation.)",
+     "feels": "Terrified, grieving, conflicted.",
+     "why": "Trauma bonds pull survivors back after calm apologies.",
+     "warning": "Sudden threats or stalking when you distance yourself.",
+     "respond": "Build a safety plan with WAO (Malaysia) or Refuge / The Hotline rather than warning the abuser first."
+    }
+   ],
+   "topic": 4
+  },
+  {
+   "id": "4.5d",
+   "title": "Cults and High-Control Groups",
+   "idea": "High-control groups suppress individual judgment and keep members dependent by systematically regulating daily behavior, information access, permitted thoughts, and emotions.",
+   "explanation": "Steven Hassan's BITE model (Behavior, Information, Thought, Emotional control) organizes common undue-influence tactics observed in destructive cults and trafficking networks. While Hassan's own 2021 PhD dissertation reported high internal reliability (.98 reliability score, Cronbach's α = .93 across 1,044 participants), independent scholars caution against over-relying on it as a courtroom doctrine—warning in a peer-reviewed MDPI critique that prosecuting forced labor purely on \"psychological coercion\" theory lacks solid legal footing. Real-world legal cases nonetheless highlight how subtle dependency, shame, and sleep/food control can bind educated adults. NXIVM's leader, Keith Raniere, was convicted in 2019 of racketeering, sex trafficking and forced labour conspiracy, among other charges, and sentenced to 120 years in prison.",
+   "example": "A volunteer or wellness group begins with free workshops, then gradually schedules late-night meetings, restricts outside reading, and frames leaving as betraying humanity.",
+   "criticism": "Defining \"cult\" too loosely risks lumping demanding but voluntary religions, activist clubs, or sports teams together with genuinely abusive coercive groups. Critics say BITE's signs are too broad and that Hassan's study sampled only ex-members. These critics openly oppose the model.",
+   "evidence": "mixed (Useful descriptive checklist; reliability figures are self-reported in Hassan's own dissertation and legally contested.)",
+   "risk": "Ordinary, intelligent people going through major transitions—starting university, grief, relocation, burnout, or searching for deep purpose.",
+   "appealing": "Instant community, shared purpose, structured routine, and the exhilarating feeling of belonging to something bigger than yourself.",
+   "question": "Check any tight-knit group you join with one test: how do members speak about the last person who chose to leave?",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "Psychiatric Times: BITE Model & Undue Influence Laws",
+     "url": "https://www.psychiatrictimes.com/view/putting-the-new-framework-into-practice"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "MDPI Independent Critique of BITE Model in Legal Cases",
+     "url": "https://www.mdpi.com/2313-5778/10/4/141"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "Hassan Dissertation (ResearchGate)",
+     "url": "https://www.researchgate.net/publication/348419785_THE_BITE_MODEL_OF_AUTHORITARIAN_CONTROL_UNDUE_INFLUENCE_THOUGHT_REFORM_BRAINWASHING_MIND_CONTROL_TRAFFICKING_AND_THE_LAW_A_dissertation_submitted"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "U.S. Attorney's Office, EDNY: Keith Raniere sentenced to 120 years",
+     "url": "https://www.justice.gov/usao-edny/pr/nxivm-leader-keith-raniere-sentenced-120-years-prison-racketeering-and-sex-trafficking"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "NPR Illinois: NXIVM leader Keith Raniere found guilty of all charges",
+     "url": "https://www.nprillinois.org/generationlisten/2019-06-19/nxivm-leader-keith-raniere-found-guilty-of-all-charges-in-sex-cult-case"
+    }
+   ],
+   "timeline": [
+    {
+     "stage": "1. Warm Welcome",
+     "happens": "Intense friendliness, praise, and low-stakes intro session (yoga, study, charity).",
+     "phrases": "\"You have such rare potential—we're so glad you're here.\"",
+     "feels": "Uplifted, accepted, relieved to belong.",
+     "why": "Lowers defenses by meeting genuine loneliness.",
+     "warning": "Unusually intense affection before they really know you.",
+     "respond": "Enjoy the event, but delay major commitments for weeks."
+    },
+    {
+     "stage": "2. Info Filtering",
+     "happens": "Steering you away from critics; loaded insider vocabulary.",
+     "phrases": "\"Outsiders spread lies because they fear our truth.\"",
+     "feels": "Loyal, curious, wary of Google searches.",
+     "why": "Controls inputs so internal claims seem obvious.",
+     "warning": "Discouraging outside reading, news, or family opinions.",
+     "respond": "Deliberately read independent critics in private."
+    },
+    {
+     "stage": "3. Fatigue & Rules",
+     "happens": "Tight schedules, late-night sessions, financial asks, or lifestyle policing.",
+     "phrases": "\"True growth requires sacrifice.\"",
+     "feels": "Tired, stretched thin, eager to prove commitment.",
+     "why": "Sleep/time pressure weakens critical reflection.",
+     "warning": "Increasing time/money demands with vague rewards.",
+     "respond": "Protect sleep, personal finances, and outside routines."
+    },
+    {
+     "stage": "4. Doubt = Failure",
+     "happens": "Questioning leadership reframed as ego, sin, or personal weakness.",
+     "phrases": "\"Your doubt is just your old self sabotaging you.\"",
+     "feels": "Ashamed, guilty for asking basic questions.",
+     "why": "Thought-stopping clichés shut down reasoning.",
+     "warning": "No honest exit path without public shaming or loss.",
+     "respond": "Reconnect quietly with family/friends; step away gradually with support."
+    }
+   ],
+   "topic": 4
+  },
+  {
+   "id": "4.5e",
+   "title": "Online Gurus and Hustle Courses",
+   "idea": "Deceptive online \"business coaching\" and AI-hustle programs lure buyers with cheap entry promises and fake lifestyle proof, then funnel them into expensive upsells worth tens of thousands of dollars.",
+   "explanation": "Regulators such as the U.S. Federal Trade Commission (FTC) have repeatedly acted against deceptive income claims, putting over 1,100 businesses on notice. One case, against MOBE, ended in a $17M+ settlement, and the FTC alleged over $300M of fraud across its affiliates. Under Operation AI Comply (launched September 2024), the FTC pursued other sellers of \"passive income\" store and AI-automation programs. In those cases the FTC alleged that some sellers took tens of millions of dollars from buyers, charged fees above $45,000, and did not honour earnings-linked refund guarantees. These are allegations against those companies, not findings against every program on the market.",
+   "example": "A $27 beginner webinar on \"AI side hustles\" ends with a high-pressure sales call pushing a $15,000 \"done-for-you\" store financed on a credit card.",
+   "criticism": "Because ordinary skills courses carry no promise of income, buyers struggle to distinguish poor-value training from illegal deceptive earnings claims—and FTC refunds can take years.",
+   "evidence": "strong (Documented in FTC enforcement actions, settlements, and consumer advisories.)",
+   "risk": "Students, gig workers, laid-off staff, or anyone feeling squeezed by rising living costs and hoping for fast financial breathing room.",
+   "appealing": "Genuine skills (e-commerce, coding, marketing, AI workflows) can earn money—which blurs the line between honest skill education and predatory \"guaranteed return\" pitches.",
+   "question": "Before buying any paid course, ask the seller: what exact percentage of all past buyers reached the advertised income figure—and search [company name] + FTC / scam / complaint.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "FTC Consumer Alert: How to spot and avoid business coaching scams",
+     "url": "https://consumer.ftc.gov/consumer-alerts/2026/04/how-spot-and-avoid-business-coaching-scams"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "CBS News: MOBE $17M FTC Settlement",
+     "url": "https://www.cbsnews.com/news/federal-trade-commission-my-online-business-education-17-million-fine/"
+    }
+   ],
+   "timeline": [
+    {
+     "stage": "1. Aspirational Ad",
+     "happens": "Luxury cars, screenshots of Stripe dashboards, simple \"AI blueprint\" promise.",
+     "phrases": "\"Make 5–6 figures working 2 hours a day!\"",
+     "feels": "Hopeful, restless, tempted to escape grind.",
+     "why": "Exploits real financial anxiety and anchoring.",
+     "warning": "Screenshots/testimonials with zero verifiable buyer averages.",
+     "respond": "Ignore lifestyle flexing; ask for syllabus and full price upfront."
+    },
+    {
+     "stage": "2. Cheap Entry Funnel",
+     "happens": "Free webinar or $47 course delivering basic surface tips plus intense urgency.",
+     "phrases": "\"Only 3 seats left tonight—timer ends at midnight!\"",
+     "feels": "Rushed, FOMO, eager not to miss the wave.",
+     "why": "Scarcity + small commitment prime bigger spending.",
+     "warning": "Artificial countdowns; sales calls pushing immediate payment links.",
+     "respond": "Never buy on a live call; wait 48 hours and search complaints."
+    },
+    {
+     "stage": "3. The High-Ticket Upsell",
+     "happens": "Told the starter tier isn't enough—you need the 45k \"mentorship\" or \"done-for-you\" store.",
+     "phrases": "\"If you're serious about winning, put it on a card—you'll make it back.\"",
+     "feels": "Pressured, embarrassed to look \"uncommitted.\"",
+     "why": "Sunk cost + status shaming drive reckless borrowing.",
+     "warning": "Encouraging debt or hiding terms behind earnings guarantees.",
+     "respond": "Hard stop at the upsell; talk to a trusted friend before paying."
+    },
+    {
+     "stage": "4. Blame & Refund Trap",
+     "happens": "Program underperforms; support blames your \"mindset\" or denies conditional refunds.",
+     "phrases": "\"You didn't follow the system hard enough.\"",
+     "feels": "Humiliated, broke, reluctant to speak up.",
+     "why": "Shame keeps victims quiet so new buyers keep arriving.",
+     "warning": "Refund linked to unrealistic earnings hurdles.",
+     "respond": "Stop paying; dispute charges with bank; report to FTC (ReportFraud.ftc.gov) or local consumer tribunal; avoid paid \"recovery\" agents."
+    }
+   ],
+   "topic": 4
+  },
+  {
+   "id": "4.5f",
+   "title": "Romance and Investment Scams (incl. Clone Firms & Pig Butchering)",
+   "idea": "Modern romance-investment scams (\"pig butchering\") and Malaysian \"clone firm\" scams pair fabricated emotional trust or fake regulator branding with spoofed trading apps to drain victims' savings.",
+   "explanation": "Both U.S. agencies (FBI, Secret Service, FinCEN) and Malaysia's Securities Commission (InvestSmart SC) document a sharp surge in relationship-based investment fraud. In the U.S., FBI IC3 reported $3.31 billion in investment fraud losses in 2022, including $2.57 billion in crypto scams (+183% from 2021). In Malaysia, InvestSmart warns heavily against Clone Firm Scams, where scammers hijack real logos of SC-licensed firms on Facebook or Telegram and ask victims to wire funds into unrelated personal (\"mule\") bank accounts. Many front-line pig-butchering operators are themselves human-trafficking victims forced to run scripts.",
+   "example": "A stranger on Telegram using a real investment firm's logo promises risk-free returns, displays fake profits on an app, and instructs payment to an individual's personal bank account.",
+   "criticism": "Basic \"spot the typo\" phishing advice misses these schemes entirely because the real weapon is patient human trust and convincing fake dashboards.",
+   "evidence": "strong (Verified by FBI, FinCEN, U.S. Secret Service, and Securities Commission Malaysia.)",
+   "risk": "Anyone seeking companionship online, retirees protecting nest eggs, or everyday savers hoping to beat inflation via social-media tips.",
+   "appealing": "Consistent warm attention, a sense of partnership, and genuine real-world stories of people growing money through investing—hijacked by spoofed platforms.",
+   "question": "Bookmark Malaysia's official SC Investment Checker and never transfer investment funds into an individual's bank account.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "InvestSmart SC Malaysia: Clone Firm Scams",
+     "url": "https://investsmartsc.my/clone-firm-scams/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "U.S. Secret Service Alert: Pig Butchering (Jan 2025 PDF)",
+     "url": "https://www.secretservice.gov/sites/default/files/reports/2025-01/Public-Alerts-2025-Cryptocurrency-Scams-Pig-Butchering.pdf"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "FinCEN Alert FIN-2023-Alert005 (PDF)",
+     "url": "https://www.fincen.gov/system/files/shared/FinCEN_Alert_Pig_Butchering_FINAL_508c.pdf"
+    }
+   ],
+   "timeline": [
+    {
+     "stage": "1. Accidental Contact",
+     "happens": "Friendly \"wrong number\" text, dating-app match, or Telegram/Facebook group invite.",
+     "phrases": "\"Oops wrong number—you seem really kind though!\"",
+     "feels": "Pleasantly surprised, harmless, polite.",
+     "why": "Disarms skepticism since nothing financial is mentioned yet.",
+     "warning": "Unsolicited message shifting quickly to chat apps.",
+     "respond": "Do not engage random wrong-number texts."
+    },
+    {
+     "stage": "2. Grooming / Rapport",
+     "happens": "Weeks of daily attention, shared life stories, avoiding live meetups.",
+     "phrases": "\"I'd love to visit soon—let's build our future together.\"",
+     "feels": "Valued, emotionally attached, hopeful.",
+     "why": "Emotional anchoring overrides skepticism.",
+     "warning": "Refuses unscripted video/in-person meets.",
+     "respond": "Talk to friends/family about new online contacts."
+    },
+    {
+     "stage": "3. Test Deposit & Proof",
+     "happens": "Introduced to a spoofed app; tiny initial deposit shows fast fake \"gains\" and allows a small withdrawal.",
+     "phrases": "\"Just try RM500 and see how easy withdrawals are.\"",
+     "feels": "Thrilled, relieved, trusting the app.",
+     "why": "Small staged win proves fake legitimacy.",
+     "warning": "Payments sent to unrelated personal (\"mule\") accounts.",
+     "respond": "Check licensing directly on SC Investment Checker (sc.com.my)."
+    },
+    {
+     "stage": "4. Withdrawal Trap",
+     "happens": "When trying to pull out larger funds, fake taxes, fees, or account locks appear.",
+     "phrases": "\"Pay 20% clearance tax first to unlock your profits.\"",
+     "feels": "Panicked, desperate to recover savings.",
+     "why": "Loss aversion pushes victims to send good money after bad.",
+     "warning": "Any demand for fees to withdraw your own money.",
+     "respond": "Stop sending funds immediately; report to bank, police, SC Malaysia (aduan@seccom.com.my / 03-6204 8999) or FBI IC3; ignore paid \"recovery\" scammers."
+    }
+   ],
+   "topic": 4
+  },
+  {
+   "id": "5.1",
+   "title": "The Scarcity Principle",
+   "idea": "People perceive options as more valuable simply because they appear rare, limited, or about to disappear—even when the item's objective quality hasn't changed.",
+   "explanation": "Documented by Robert Cialdini in Influence (1984), scarcity gains power by colliding two strong psychological levers: reactance (the urge to reclaim freedom when our choices feel threatened) and loss aversion (pain from losing roughly outweighs pleasure from gaining). Combined with social proof (\"only 3 spots left—847 already enrolled\"), scarcity neutralizes procrastination by turning \"maybe later\" into a felt loss. Marketers distinguish ethical scarcity (honest inventory or cohort caps) from manipulative dark patterns (fake countdown timers that reset every midnight).",
+   "example": "A bakery displaying only two croissants left on the tray makes the last ones look tastier than a full rack of twenty.",
+   "criticism": "Overused or fabricated scarcity quickly breeds cynicism; once audiences notice fake \"2 left!\" alerts or perpetual sales, trust erodes permanently.",
+   "evidence": "mixed (Directional principle is well supported across behavioral research, though exact lift percentages circulated by marketing blogs are vendor claims rather than peer-reviewed benchmarks.)",
+   "question": "When a countdown timer pressures you to buy or click immediately, impose a mandatory 24-hour cooling-off rule. Ask: would I still want this if supply were unlimited?",
+   "links": [],
+   "research": "Worchel, S., Lee, J., & Adewole, A. (1975), \"Effects of supply and demand on ratings of object value,\" Journal of Personality and Social Psychology (146 participants rated identical cookies in jars; scarce cookies—and especially cookies going from abundant to scarce—were rated more desirable and valuable).",
+   "topic": 5
+  },
+  {
+   "id": "5.2",
+   "title": "Social Proof and Herding Cascades",
+   "idea": "Especially under uncertainty, people look to the visible choices of others as a shortcut for what is safe, accurate, or worth doing.",
+   "explanation": "Social proof isn't just peer pressure—it is an information-saving heuristic. In a digital manipulation experiment summarized by The Decision Lab, giving a single artificial upvote to an online comment made the first real viewer 32% more likely to give that comment a thumbs-up compared to an unmanipulated comment. Rating systems, bestseller lists, and star reviews are meant to capture public opinion, yet in practice they often create it. In security and misinformation, bot networks deliberately manufacture fake consensus to exploit this exact shortcut.",
+   "example": "Seeing a packed café next to an empty one makes travelers queue at the crowded door without tasting either menu—just as fake GitHub stars or automated review farms mislead developers evaluating open-source libraries.",
+   "criticism": "Social proof fails spectacularly during bubbles, rumors, or coordinated astroturfing—where early noise gets mistaken for genuine independent validation.",
+   "evidence": "strong (Replicated across conformity and digital herding studies.)",
+   "question": "Before installing a trending tool or trusting a viral thread, read the three-star and critical reviews first, ignoring the headline upvote count.",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "The Decision Lab: Obedience & Social Influence",
+     "url": "https://thedecisionlab.com/reference-guide/psychology/obedience"
+    }
+   ],
+   "topic": 5
+  },
+  {
+   "id": "5.3",
+   "title": "Reciprocity",
+   "idea": "Receiving an unsolicited favor, gift, or concession creates a strong internal obligation to give something back in return.",
+   "explanation": "Reciprocity underpins human cooperation across cultures, keeping alliances smooth without formal contracts. Yet in persuasion, it becomes asymmetric: a small free sample, unasked-for compliment, or tiny concession can elicit a disproportionately larger return favor or purchase. Ethical communication uses reciprocity generously without hidden strings; manipulation manufactures fake debts to guilt people into compliance.",
+   "example": "Accepting a free sample at a supermarket booth makes shoppers noticeably more likely to drop a full pack into their basket.",
+   "criticism": "Vendor marketing blogs frequently cite dramatic conversion lifts (for example, one vendor blog claims \"+350% email capture\") without transparent peer-reviewed controls; real-world effectiveness depends heavily on whether the recipient suspects ulterior motives.",
+   "evidence": "mixed (Core social norm is well established; extreme commercial conversion claims trace to vendor marketing blogs.)",
+   "question": "Practice separating genuine generosity from strategic traps: if a stranger's unasked favor immediately precedes a big request, mentally reset the obligation to zero.",
+   "links": [],
+   "research": "Regan, D. T. (1971), \"Effects of a favor and liking on compliance,\" Journal of Experimental Social Psychology, 7(6), 627–639, doi:10.1016/0022-1031(71)90025-4. (Also notes a field experiment of 407 pedestrians in Brittany, France: giving candy before a survey request increased compliance.)",
+   "topic": 5
+  },
+  {
+   "id": "5.4",
+   "title": "Commitment and Consistency",
+   "idea": "Once people take a small initial step—especially publicly or in writing—they feel strong psychological pressure to act consistently with it later.",
+   "explanation": "Part of Cialdini's core framework, commitment and consistency explain why \"foot-in-the-door\" sequences work. Public commitments weigh heavier than private thoughts, and written pledges bind more tightly than casual verbal agreement. In positive settings, this helps you stick to study schedules or gym goals; in adversarial settings, scammers and cults escalate harmless micro-yeses into devastating financial or behavioral traps.",
+   "example": "Agreeing to sign a small neighborhood petition makes people more likely later to say yes to a larger request on the same cause.",
+   "criticism": "As with other Cialdini principles, rigid consistency can blind people to updating beliefs when new evidence proves the original path was wrong. Marketing-blog percentage claims are unverified vendor figures.",
+   "evidence": "mixed (Well-known phenomenon in social psychology; commercial lift metrics are unverified vendor claims.)",
+   "question": "Spot one commitment you're keeping solely because you announced it publicly, not because it still makes sense. Give yourself permission to pivot.",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "HBS Working Paper PDF",
+     "url": "https://www.hbs.edu/ris/Publication%20Files/08-058_17eca3fb-6891-4572-a8f0-7f25a4b92729.pdf"
+    }
+   ],
+   "research": "Freedman, J. L., & Fraser, S. C. (1966), \"Compliance without pressure: The foot-in-the-door technique,\" Journal of Personality and Social Psychology, 4(2), 195–202.",
+   "topic": 5
+  },
+  {
+   "id": "5.5",
+   "title": "Choice Architecture and Pricing Psychology (Charm Pricing, Zero-Price & Decoy Effects)",
+   "idea": "Small changes in how options are presented—like ending prices in .99, making one item $0, or adding an unattractive decoy—predictably steer decisions without changing underlying value.",
+   "explanation": "Choice architecture covers the invisible design of menus, pricing tables, and defaults. Three classics stand out: charm pricing ($9.99 reads as \"nine-something\" because the leftmost digit dominates—in a field experiment by Eric Anderson and Duncan Simester, a dress in a mail-order catalog sold better at $39 than at $34); the zero-price effect (dropping from $3 to $0 triggers a far larger jump in demand than dropping from $7 to $3); and the decoy effect (adding a third, less attractive option influences our perception of the original two). Luxury brands flip charm pricing by using round numbers ($500) to signal quality rather than discounts.",
+   "example": "SaaS pricing grids routinely place a highlighted middle tier flanked by a crippled starter plan and an expensive enterprise tier—nudging buyers straight down the center.",
+   "criticism": "Over-engineered pricing tricks risk backfiring when informed consumers recognize dark patterns and penalize the brand.",
+   "evidence": "strong (Extensively documented in behavioral economics field experiments.)",
+   "question": "Before picking a subscription tier, hide the decoy/enterprise column and write down only the exact features you will use in the next 30 days.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "EconPapers Abstract: Anderson & Simester (2003)",
+     "url": "https://econpapers.repec.org/RePEc:kap:qmktec:v:1:y:2003:i:1:p:93-110"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "Northwestern Kellogg PDF: Anderson & Simester (2003)",
+     "url": "https://www.kellogg.northwestern.edu/faculty/anderson_e/htm/personalpage_files/Papers/Effects_of_9_Price_Endings_on_Retail_Sales.pdf"
+    }
+   ],
+   "research": "Anderson, E. T., & Simester, D. I. (2003), \"Effects of $9 Price Endings on Retail Sales: Evidence from Field Experiments,\" Quantitative Marketing and Economics, 1(1), 93–110. Across three catalog field experiments, $9 endings increased demand—strongest for new items where buyers have less price information.\nShampanier, K., Mazar, N., & Ariely, D. (2007), \"Zero as a special price: The true value of free products,\" Marketing Science, 26(6), 742–757.",
+   "topic": 5
+  },
+  {
+   "id": "6.1",
+   "title": "Bayes' Theorem and Base-Rate Neglect",
+   "idea": "Bayes' Theorem provides the exact rule for updating how confident you should be in a hypothesis after seeing new evidence—forcing you to respect the baseline probability (prior).",
+   "explanation": "Formally, Bayesian updating calculates:\nwhere  is your prior probability before seeing evidence , and  is the likelihood of observing  if hypothesis  were true. Its everyday superpower is defeating base-rate neglect. Suppose a random drug test has 95% sensitivity and 90% specificity (10% false positive rate), and only 3% of people actually use the drug. Even with a positive test, the true probability the person uses the drug is far below 95%—because in a low-base-rate population, false positives outnumber true positives.",
+   "example": "Intrusion detection systems (IDS) in cybersecurity face the exact same math: when real attacks are rare (low prior), even a 99%-accurate alert rule can flood analysts with mostly false positives.",
+   "criticism": "In real life, people rarely possess neat, exact priors—triggering the \"problem of the priors\" debate between subjective and objective Bayesians—and strict probabilism demands unrealistic computational idealization.",
+   "evidence": "strong (Mathematical theorem and cornerstone of epistemology/statistics.)",
+   "question": "Check the drug-test calculation yourself using natural frequencies: out of 1,000 people, 30 use the drug (28.5 true positives) and 970 don't (97 false positives). So 28.5 / (28.5 + 97) = 22.7% (about 23%) of positives are true users.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "SEP Supplement: Bayes' Theorem Examples",
+     "url": "https://plato.stanford.edu/entries/bayes-theorem/supplement.html"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "SEP: Bayes' Theorem",
+     "url": "https://plato.stanford.edu/entries/bayes-theorem/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "SEP: Bayesian Epistemology",
+     "url": "https://plato.stanford.edu/entries/epistemology-bayesian/"
+    }
+   ],
+   "topic": 6
+  },
+  {
+   "id": "6.2",
+   "title": "The Framing Effect and Prospect Theory",
+   "idea": "Presenting identical outcomes as gains versus losses predictably shifts human preferences from cautious risk-aversion to bold risk-taking.",
+   "explanation": "In Amos Tversky and Daniel Kahneman's landmark 1981 Science paper, participants evaluated an outbreak threatening 600 lives. Two separate groups saw the two framings. In the group told about lives saved, 72% chose the certain option (200 people saved) over a 1/3 chance of saving all 600. In the other group, told about deaths, 78% chose the gamble (a 2/3 chance that 600 die) over 400 certain deaths. Even physicians and university faculty exhibited this reversal. Prospect Theory explains why: we judge outcomes relative to a shifting reference point, not absolute final wealth.",
+   "example": "Choosing between yogurt labeled \"90% fat-free\" versus \"10% fat\"—two mathematically identical statements that steer separate shoppers differently.",
+   "criticism": "Framing effects weaken when people have deep domain familiarity, slow down to translate percentages into neutral expected values, or explicitly compare both frames side-by-side.",
+   "evidence": "strong (Classic foundational finding in behavioral decision theory.)",
+   "question": "Whenever a proposal sounds urgent (\"save 90%\" or \"lose 10%\"), forcibly rewrite it in the opposite frame before deciding.",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "Tversky & Kahneman (1981) PDF (Columbia)",
+     "url": "https://sites.stat.columbia.edu/gelman/surveys.course/TverskyKahneman1981.pdf"
+    }
+   ],
+   "topic": 6
+  },
+  {
+   "id": "6.3",
+   "title": "Loss Aversion",
+   "idea": "Psychologically, losing something hurts roughly twice as powerfully as gaining an equivalent amount feels good.",
+   "explanation": "Stemming from Kahneman and Tversky's Prospect Theory, loss aversion drives our asymmetric sensitivity around the status quo. Because losses loom larger than gains, people routinely hold onto failing investments, refuse to cancel unused subscriptions once embedded in their routine, and react far more intensely to \"don't miss out on $50\" than \"win $50\".",
+   "example": "Free-trial software models rely on loss aversion: once users invest hours configuring settings during a 14-day trial, canceling feels like losing a working setup rather than not buying a new product.",
+   "criticism": "The neat \"2×\" ratio appears widely as a rule of thumb in secondary summaries, though real-world magnitude varies sharply by stakes and context rather than obeying a fixed universal constant.",
+   "evidence": "mixed (Directional asymmetry is well supported; a rigid universal 2:1 constant is overstated.)",
+   "question": "Ask the \"clean slate\" question for one stagnant habit or project: if I didn't already own this today, would I actively buy or start it?",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "The Decision Lab: Pricing Psychology (Loss Aversion)",
+     "url": "https://thedecisionlab.com/reference-guide/psychology/pricing-psychology"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "Tversky & Kahneman (1981) (PDF)",
+     "url": "https://sites.stat.columbia.edu/gelman/surveys.course/TverskyKahneman1981.pdf"
+    }
+   ],
+   "topic": 6
+  },
+  {
+   "id": "6.4",
+   "title": "Anchoring Bias",
+   "idea": "The first number or reference point you encounter disproportionately pulls your subsequent estimates and willingness to pay—even when the anchor is arbitrary.",
+   "explanation": "Identified by Tversky and Kahneman, anchoring occurs when human judgment starts from an initial piece of information and adjusts insufficiently away from it. Displaying a $2,000 handbag at a store entrance makes a $500 handbag beside it feel modest. When launching the original iPad in 2010, Steve Jobs first flashed an estimated $999 price before revealing the actual $499 price—making half a grand look like a bargain. Consumer protection laws in the EU require crossed-out \"original\" prices to reflect the lowest price from the previous 30 days to curb fabricated anchors.",
+   "example": "Seeing a RM2,000 jacket near the entrance of a shop makes a RM500 jacket next to it feel modest—even though RM500 is still expensive on its own.",
+   "criticism": "Strong anchors work best under uncertainty; when evaluators possess firm objective market benchmarks (e.g., public hardware pricing), anchoring shrinks substantially.",
+   "evidence": "strong (Replicated widely across estimation, pricing, and negotiation settings.)",
+   "question": "Before checking a sale tag's crossed-out price, guess what you'd genuinely pay from scratch—then compare.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "Harvard Business School PDF (Citing Tversky & Kahneman 1974)",
+     "url": "https://www.hbs.edu/ris/Publication%20Files/08-058_17eca3fb-6891-4572-a8f0-7f25a4b92729.pdf"
+    }
+   ],
+   "research": "Tversky, A., & Kahneman, D. (1974), \"Judgment under uncertainty: Heuristics and biases,\" Science, 185(4157), 1124–1131.",
+   "topic": 6
+  },
+  {
+   "id": "6.5",
+   "title": "Informal Fallacies (Relevance and Ambiguity)",
+   "idea": "Informal fallacies are recurring errors in everyday reasoning where an argument sounds persuasive yet fails due to irrelevant premises, hidden ambiguity, or unjustified leaps.",
+   "explanation": "Unlike formal logic errors (invalid syllogisms), informal fallacies thrive in natural language. Philosophers commonly categorize them into fallacies of relevance (appealing to authority, emotion, or attacking the person instead of the claim) and fallacies of ambiguity (sliding quietly between two meanings of the same loaded word). Recognizing classic patterns—sometimes nicknamed the \"gang of eighteen\"—lets you debug arguments cleanly without getting swept away by rhetoric.",
+   "example": "Online tech debates frequently substitute ad hominem jabs (\"you don't even work at a big lab\") or equivocation (using \"AI\" to mean both a narrow classifier and human-like sentience) for evidence.",
+   "criticism": "Informal-logic scholars warn against \"fallacy-hunting\" as a cheap debating trick: simply shouting a Latin name doesn't prove a conclusion false, and some moves (like questioning an expert's conflict of interest) are legitimately relevant in real-world arguments.",
+   "evidence": "not an empirical claim",
+   "question": "Read a heated opinion piece today and ask: what is the strongest version of their argument (steelmanning), separate from any sloppy phrasing?",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "SEP: Fallacies",
+     "url": "https://plato.stanford.edu/entries/fallacies/"
+    }
+   ],
+   "topic": 6
+  },
+  {
+   "id": "7.1",
+   "title": "The Testing Effect (Retrieval Practice vs. Re-reading)",
+   "idea": "Actively pulling information out of memory (self-testing) builds dramatically stronger long-term retention than passively re-reading or highlighting it.",
+   "explanation": "In a landmark 2006 Psychological Science study, Roediger and Karpicke compared repeated studying with retrieval practice. On an immediate test 5 minutes later, re-reading won (83% vs. 71%)—explaining why students feel re-reading works. Yet one week later, the results flipped dramatically: students who read once and practiced retrieval three times retained 61%, whereas those who re-read four times remembered only 40%. Classroom studies confirm positive correlations between self-testing habits and midterm scores (e.g., r = 0.339, p = 0.001).",
+   "example": "Learning a new language by covering the translation and recalling each word aloud rather than staring down a vocabulary sheet.",
+   "criticism": "Retrieval practice is less effective if you have zero initial comprehension or never check feedback—practicing errors repeatedly without correcting them risks locking in misconceptions.",
+   "evidence": "strong (Replicated extensively across labs and real classrooms.)",
+   "question": "After reading 30 minutes today, close the book/tab and write down five key points entirely from memory before peeking back.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "PubMed: Roediger & Karpicke (2006)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "UC Merced PDF Handout: Roediger & Karpicke (2006)",
+     "url": "https://facultyacademy.ucmerced.edu/sites/g/files/ufvvjh886/f/page/documents/roedigerkarpicke2006.pdf"
+    }
+   ],
+   "research": "Roediger, H. L., & Karpicke, J. D. (2006), \"Test-enhanced learning: Taking memory tests improves long-term retention,\" Psychological Science, 17(3), 249–255.",
+   "topic": 7
+  },
+  {
+   "id": "7.2",
+   "title": "Habit Formation (66-Day Median vs. the 21-Day Myth)",
+   "idea": "Forming an automatic daily habit takes far longer than the famous \"21 days\"—averaging around two months, with wide variation across people and behaviors.",
+   "explanation": "The popular \"21 days to build a habit\" rule stems from a misreading of Maxwell Maltz (1960). Empirical tracking by Lally et al. (2010) found a median of 66 days for automaticity—ranging from 18 to 254 days—and a systematic review by Singh et al. (2024; 20 studies, 2,601 participants) corroborated a median of 59 to 66 days. Missing a single day did not significantly hinder long-term habit formation. \"If-then\" implementation intentions and lowering environmental friction dramatically outperform sheer willpower.",
+   "example": "Putting running shoes directly beside your front door makes a morning walk easier to repeat consistently without relying on motivation.",
+   "criticism": "Even the 66-day figure is a planning guideline rather than a guarantee; Lally et al.'s original study lasted 12 weeks and derived the 66-day median from the 39 participants who fit the model.",
+   "evidence": "mixed (The 21-day claim is a myth; the 59–66 day median is supported as a rough benchmark with wide individual variance.)",
+   "question": "Pick one tiny habit, write an if-then cue (\"When I finish lunch, I will do 10 minutes of practice lab\"), and treat one missed day as normal noise rather than failure.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "ResearchGate PDF/Abstract: Singh et al. (2024)",
+     "url": "https://www.researchgate.net/publication/386593213_Time_to_Form_a_Habit_A_Systematic_Review_and_Meta-Analysis_of_Health_Behaviour_Habit_Formation_and_Its_Determinants"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "PMC11641623: Singh et al. (2024) Full Text",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/"
+    }
+   ],
+   "research": "Singh, B., Murphy, A., Maher, C., & Smith, A. E. (2024), \"Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants,\" Healthcare, 12(23):2488. Across four studies timing habit formation, medians ranged 59–66 days and means 106–154 days, with huge individual spread (4–335 days). Meta-analysis showed significant habit-score improvements post-intervention (SMD: 0.69, 95% CI: 0.49–0.88). Builds on Lally et al. (2010), European Journal of Social Psychology.",
+   "topic": 7
+  },
+  {
+   "id": "7.3",
+   "title": "Circadian Rhythms and the Two-Process Sleep System",
+   "idea": "Sleep quality and alertness are governed by two interacting biological systems: sleep pressure building while you're awake, and an internal ~24-hour circadian clock tuned by light.",
+   "explanation": "Research compiled by the U.S. National Heart, Lung, and Blood Institute (NHLBI) emphasizes that circadian oscillators—driven by clock genes such as hPer2 and specialized retinal photoreceptors—coordinate core sleep-wake cycles. Disrupting this alignment (through shift work, erratic weekend schedules, or bright late-night light) creates persistent circadian mismatch and cognitive sluggishness. Fixing a steady wake-up time acts as a primary anchor that helps pull the rest of your sleep schedule into alignment.",
+   "example": "Students who stay up late gaming and sleep past noon on weekends induce \"social jetlag,\" forcing their circadian clock to constantly re-adjust every Monday morning.",
+   "criticism": "While core circadian biology is solid, rigid universal bedtime rules overlook real genetic variation across chronotypes and sleep-disorder heritability.",
+   "evidence": "strong (Established mammalian and human circadian physiology.)",
+   "question": "Keep your alarm set to the exact same wake-up time for seven consecutive days—even on the weekend—and note your mid-afternoon energy.",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "NHLBI: Sleep Research Plan Revision – Circadian Biology (PDF)",
+     "url": "https://www.nhlbi.nih.gov/files/docs/ncsdr/comments.pdf"
+    }
+   ],
+   "topic": 7
+  },
+  {
+   "id": "7.4",
+   "title": "Focus and \"Hot vs. Cool\" Attentional Control",
+   "idea": "Sustainable focus comes less from white-knuckling impulses and more from designing your environment to hide \"hot\" triggers while engaging \"cool,\" abstract planning systems.",
+   "explanation": "Drawing on Walter Mischel's experimental work, self-regulation involves a constant tug-of-war between the impulsive hot system (vivid, immediate cues) and the reflective cool system (abstract goals and planning). Children who simply covered the marshmallow or imagined it as a \"round white cloud\" waited vastly longer than those who stared at it trying to \"be strong\". Similarly, in digital environments, placing notifications and social feeds out of immediate reach outperforms fighting constant micro-temptations.",
+   "example": "Leaving your phone physically in another room while studying removes the \"hot\" visual cue altogether—converting focus from a willpower battle into a default.",
+   "criticism": "Environmental design alone cannot resolve chronic sleep deprivation, high stress, or genuine task confusion—if you don't know the first concrete step of an assignment, distraction still wins.",
+   "evidence": "strong (Basic attentional-cueing mechanism consistently supported since the 1970s.)",
+   "question": "Before your next 45-minute study block, put your phone out of sight in another room and close every unrelated browser tab.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "Simply Psychology: Hot vs. Cool Self-Control",
+     "url": "https://www.simplypsychology.org/marshmallow-test.html"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "Stanford Media Lab: Media Marshmallow Test (Publication Page)",
+     "url": "https://sml.stanford.edu/publications/2018/media-marshmallow-test-psychological-and-physiological-effects-applying-self"
+    }
+   ],
+   "topic": 7
+  },
+  {
+   "id": "7.5a",
+   "title": "Social Confidence: Weak Ties and \"Mistakenly Seeking Solitude\"",
+   "idea": "People routinely underestimate how pleasant brief chats with strangers and acquaintances will be—missing easy daily boosts to happiness and belonging.",
+   "explanation": "In Mistakenly Seeking Solitude (2014), Nicholas Epley and Juliana Schroeder asked commuters on trains and buses either to talk to a nearby stranger or sit in solitude. Commuters who connected reported a more positive (and no less productive) ride than those who stayed silent—even though separate predictors expected solitude to feel better. Similarly, Sandstrom & Dunn (2014) found that casual \"weak ties\" (baristas, neighbors, classmates) accounted for 60% of daily social interactions in their tally studies and measurably boosted feelings of belonging.",
+   "example": "Asking a fellow commuter or classmate one small, friendly question at a bus stop instead of instinctively staring at your phone.",
+   "criticism": "Short positive chats modestly lift daily mood rather than replacing close friendships or treating clinical social anxiety.",
+   "evidence": "strong (Replicated across field transit, waiting-room, and daily-diary studies.)",
+   "question": "On your next commute or coffee run, exchange one warm sentence beyond \"thanks\" and check afterward whether it felt better than predicted.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "ResearchGate Summary: Epley & Schroeder (2014)",
+     "url": "https://www.researchgate.net/publication/263899201_Mistakenly_Seeking_Solitude"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "UC Berkeley Haas PDF: Epley & Schroeder (2014)",
+     "url": "https://faculty.haas.berkeley.edu/jschroeder/Publications/Epley&Schroeder2014.pdf"
+    }
+   ],
+   "topic": 7
+  },
+  {
+   "id": "7.5b",
+   "title": "Money Basics (Malaysia): Budgeting, Compound Interest & Retirement Benchmarks",
+   "idea": "Personal financial resilience rests on tracking cash flow with a simple budget, understanding how compound interest works for savings and against debt, and building an emergency buffer before chasing investments.",
+   "explanation": "Malaysia's Financial Education Network (FEN)—co-chaired by Bank Negara Malaysia (BNM) and the Securities Commission (SC)—publishes national core competencies emphasizing budgeting and understanding compound interest on savings. Its National Strategy 2.0 highlights the practical stakes: 31% of Malaysians still do not have enough money for basic needs. Meanwhile, AKPK (Agensi Kaunseling dan Pengurusan Kredit) links stronger financial knowledge directly to healthier financial habits, while noting that simply knowing what compound interest is does not automatically stop impulsive spending. EPF has three savings targets for age 60: Basic RM390,000 (being phased in by RM30,000 a year until 2030), Adequate RM650,000 and Enhanced RM1.3 million.",
+   "example": "Automating savings right after payday—and building 3–6 months of living expenses in cash before putting extra money into long-term vehicles like ASB or PRS—prevents emergency withdrawals from retirement savings.",
+   "criticism": "Standard financial literacy tips assume steady disposable income; for low-income households squeezed by cost of living, knowledge alone cannot close a wage gap.",
+   "evidence": "strong (For compound-interest math and positive correlation between literacy and saving in Malaysian AKPK/FEN data.)",
+   "question": "Track every expense for 14 days in three buckets—fixed needs, flexible wants, and savings—to see your real baseline before setting a budget.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "FEN: Financial Literacy Core Competencies for Malaysian Adults (PDF)",
+     "url": "https://www.fenetwork.my/wp-content/uploads/2023/02/Financial-Literacy-Core-Competencies-for-Malaysian-Adults.pdf"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "FEN National Strategy 2.0 (PDF)",
+     "url": "https://www.fenetwork.my/wp-content/uploads/2025/10/FEN_NS2_ENG_Interactive_FA_LowRes.pdf"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "BNM Open Data Catalogue",
+     "url": "https://data.bnm.gov.my/data-catalogue"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "AKPK Knowledge Centre",
+     "url": "https://www.akpk.org.my/sme-knowledge-centre"
+    }
+   ],
+   "topic": 7
+  },
+  {
+   "id": "8.1",
+   "title": "Liberalism",
+   "idea": "Liberalism starts from the presumption that individual liberty is normatively basic, meaning any government restriction on freedom bears the burden of justification.",
+   "explanation": "Classical (\"old\") liberalism emphasizes negative liberty (freedom from coercion and limited government), while modern (\"new\" or political) liberalism highlights positive or republican liberty and fair terms of cooperation among diverse citizens. Supporters believe constitutional rights, rule of law, tolerance of competing worldviews, and mutual reciprocity allow pluralistic societies to cooperate peacefully without state imposition of a single dogma. Critics say liberalism can atomize communities, underweight traditional duties, or—from the left—tolerate steep economic inequalities beneath formal legal equality. Historical record: Rooted in Enlightenment social-contract thinkers (Hobbes, Locke, Rousseau, Kant) and John Stuart Mill, liberal institutions expanded religious tolerance, free speech, and constitutional democracies over recent centuries, though historically often implemented unevenly.",
+   "example": "Modern democratic constitutions enforcing equal speech rights and independent courts—protecting even unpopular views unless justified by compelling public harm.",
+   "criticism": "Competing factions argue over whether liberty requires shrinking the state (classical view) or actively guaranteeing material conditions so freedom is meaningful (egalitarian view).",
+   "evidence": "not an empirical claim",
+   "question": "Where should the line fall when one person's freedom conflicts with another's—like platform moderation versus open speech?",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "SEP: Rawls – Political Liberalism",
+     "url": "https://plato.stanford.edu/entries/rawls/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "SEP: Liberalism",
+     "url": "https://plato.stanford.edu/entries/liberalism/"
+    }
+   ],
+   "topic": 8
+  },
+  {
+   "id": "8.2",
+   "title": "Conservatism",
+   "idea": "Burkean conservatism views society as a complex, inherited web of institutions and favors cautious, gradual reform over sweeping rationalist redesign.",
+   "explanation": "Philosophical conservatism—distinct from reactionary rollback or pure free-market libertarianism—is anchored in humility about abstract human reason. Supporters believe long-standing customs, families, and local institutions embody centuries of hard-won practical wisdom that fragile utopian blueprints often shatter. Critics say clinging to tradition risks preserving inherited injustices, stalls necessary reforms, and begs the question: whose tradition counts? Historical record: Emerging in reaction to the upheaval of the French Revolution (Edmund Burke), conservatism evolved across diverse national paths—from British parliamentary incrementalism (Michael Oakeshott, Roger Scruton) to distinctly different authoritarian variants in 19th-century Latin America.",
+   "example": "Chesterton's Fence thinking in software engineering: never delete a weird legacy rule until you understand exactly what failure it was built to prevent.",
+   "criticism": "Critics from liberal, communitarian, and left perspectives note that particularist skepticism struggles to specify a consistent standard for when an existing tradition has become indefensible.",
+   "evidence": "not an empirical claim",
+   "question": "Identify one \"old-fashioned\" norm in your community or university. Does it still protect something valuable, or only inertia?",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "SEP: Conservatism",
+     "url": "https://plato.stanford.edu/entries/conservatism/"
+    }
+   ],
+   "topic": 8
+  },
+  {
+   "id": "8.3",
+   "title": "Socialism",
+   "idea": "Socialism proposes placing the bulk of society's means of production under social, democratic control to eliminate capitalist exploitation, alienation, and domination.",
+   "explanation": "Philosophers separate socialist thought into three dimensions: its core ideals (DI), institutional designs (DII), and paths of transformation (DIII). Supporters believe private ownership of productive capital concentrates power and extracts surplus value from workers, fostering exploitation, domination, alienation, and inequality—which central/participatory planning, market socialism, or piecemeal reforms could remedy. Critics say centralized planning suffers from severe information and incentive problems, risks bureaucratic tyranny, and erodes individual property freedoms. Historical record: Spanning labor movements, democratic welfare reforms, and 20th-century state-socialist regimes, outcomes diverged starkly: incremental social-democratic policies expanded welfare protections in many democracies, whereas several centrally planned one-party states experienced severe political repression and economic inefficiency alongside rapid industrialization.",
+   "example": "Worker-owned cooperatives and public utilities operate alongside—or in contrast to—shareholder-owned corporations.",
+   "criticism": "Opponents argue that without market price signals and private risk-taking, complex economies struggle to allocate resources efficiently or protect personal liberty from state power.",
+   "evidence": "not an empirical claim",
+   "question": "Compare a worker cooperative, a public utility, and a venture-backed startup. How do incentives and accountability shift in each?",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "SEP: Socialism",
+     "url": "https://plato.stanford.edu/entries/socialism/"
+    }
+   ],
+   "topic": 8
+  },
+  {
+   "id": "8.4",
+   "title": "Libertarianism",
+   "idea": "Libertarianism treats individual self-ownership and freedom from coercion as the paramount political value, strictly limiting—or eliminating—state power.",
+   "explanation": "Often mislabeled solely as \"right-wing,\" libertarianism encompasses both right-libertarianism (strong private property rights, minimal state) and left-libertarianism (combining self-ownership with egalitarian claims over unowned natural resources). Supporters believe voluntary exchange, peaceful consent, and minimal coercion maximize both human dignity and social cooperation, including liberal positions on personal/social freedoms. Critics say absolute property rights ignore stark background inequalities, fail to protect vulnerable dependents or shared environments, and cannot supply reliable public goods without collective enforcement. Historical record: While thinkers like Robert Nozick (Anarchy, State, and Utopia, 1974) galvanized modern debates, no pure minimal-state or stateless society has persisted at modern industrial scale; instead, libertarian ideas chiefly influenced deregulation movements, privacy advocacy, and civil-liberties coalitions.",
+   "example": "Digital civil-liberties advocates opposing warrantless mass surveillance draw directly on libertarian skepticism toward coercive state authority.",
+   "criticism": "Critics argue that unregulated private concentrations of power can coerce individuals just as severely as governments—and that natural-resource ownership requires collective justification.",
+   "evidence": "not an empirical claim",
+   "question": "Where does \"free voluntary contract\" stop being truly voluntary when one side holds overwhelming leverage?",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "SEP: Libertarianism",
+     "url": "https://plato.stanford.edu/entries/libertarianism/"
+    }
+   ],
+   "topic": 8
+  },
+  {
+   "id": "8.5",
+   "title": "Effective Altruism and Longtermism",
+   "idea": "Effective Altruism (EA) applies quantitative, utilitarian-style reasoning to maximize the good per dollar donated—with its \"longtermist\" branch arguing that safeguarding potential future generations deserves major priority.",
+   "explanation": "Supporters believe directing resources rigorously toward high-leverage charities (tracked by organizations like GiveWell and 80,000 Hours) saves far more lives than emotional giving; in an online discussion citing historical EA Forum funding data (2025 update), roughly $243 million of $863 million went toward longtermist risks, indicating most tracked funding still targeted near-term causes. Critics say hyper-calculating utilitarianism risks ignoring minority rights, democratic accountability, and Global South voices, turning into an insulated, billionaire-influenced subculture—and warn that longtermism can act as \"ideological cover\" excusing present harms for speculative sci-fi futures. Historical record: EA built influential grantmaking networks and global health evaluations, but suffered a severe reputational crisis in 2022 when crypto exchange FTX—led by prominent EA donor Sam Bankman-Fried—collapsed amid fraud charges, prompting fierce internal reckoning over \"ends-justify-the-means\" ethics.",
+   "example": "Comparing cost-effectiveness of proven health interventions—contrasted with the cautionary tale of FTX collapsing while associated with EA earning-to-give.",
+   "criticism": "The over-optimization critique warns that maximizing a single speculative metric—especially across distant centuries we cannot predict—invites fanaticism and blinds actors to basic integrity.",
+   "evidence": "not an empirical claim (Empirical claims about specific health charities are testable; longtermist expected-value calculations are deeply contested.)",
+   "question": "If you had $1,000 to donate, would you prioritize a proven near-term intervention or a tiny probability of averting a catastrophic future risk? Why?",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "80,000 Hours Podcast: Toby Ord on Perils of Maximising Good",
+     "url": "https://80000hours.org/podcast/episodes/toby-ord-perils-of-maximising-good/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "Cambridge Philosophy: Critique of Longtermism & AI Harms",
+     "url": "https://www.cambridge.org/core/journals/philosophy/article/longtermism-is-ideological-cover-for-the-harms-of-ai-philosophy-in-the-time-of-technofascism/B881544A895C5056D2C03FBC33A0F5C4"
+    }
+   ],
+   "topic": 8
+  },
+  {
+   "id": "9.1",
+   "title": "Open-Label Placebos (Honest Placebos That Still Work)",
+   "idea": "Patients given inert sugar pills while explicitly told they contain no active medicine still show measurable relief for certain subjective symptoms.",
+   "explanation": "For decades, doctors assumed deception was mandatory for placebo effects. Yet Harvard researcher Ted Kaptchuk and colleagues ran randomized controlled trials giving patients honest, open-label placebos (OLP) for irritable bowel syndrome (IBS), chronic pain, and cancer fatigue—and even opioid use disorder alongside methadone, improving retention and sleep. Neuroimaging shows placebo responses engage real neurotransmitter pathways (dopamine, endorphins, cannabinoids). Rather than magic or gullibility, Kaptchuk frames OLP through non-conscious predictive processing and the healing ritual of engaged clinical care.",
+   "example": "In a 2023 JAMA Network Open trial, participants receiving methadone plus knowingly inert placebo pills remained in opioid-treatment programs significantly longer than those receiving methadone alone.",
+   "criticism": "Placebos do not cure underlying disease—they modify subjective symptom perception (pain, nausea, fatigue) and remain backed by relatively small trials requiring larger replication.",
+   "evidence": "mixed (Promising, intriguing randomized trials for subjective symptoms, though sample sizes remain modest.)",
+   "question": "Notice how much of your comfort during a minor headache comes from the ritual of caring for yourself (tea, quiet room, pause) alongside any pill.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "Harvard Medical School: Open-Label Placebo in Opioid Use Disorder",
+     "url": "https://hms.harvard.edu/news/open-label-placebo-improved-outcomes-opioid-use-disorder"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "PMC: Open-Label Placebo Clinical Evidence (Kaptchuk & Miller)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6889847/"
+    }
+   ],
+   "topic": 9
+  },
+  {
+   "id": "9.2",
+   "title": "The Antikythera Mechanism",
+   "idea": "Discovered in a 1st-century BCE Greek shipwreck, the Antikythera Mechanism is a geared bronze analog computer built roughly a millennium before any comparable known clockwork.",
+   "explanation": "Recovered in 1901 off the Greek island of Antikythera, the corroded fragments baffled historians for decades until X-ray tomography (Freeth et al., Nature 2006) revealed astonishingly sophisticated epicyclic gear trains. The handheld device tracked the Sun, Moon, lunar phases, the 19-year Metonic calendar, the 223-month Saros eclipse-prediction cycle, and Olympic game schedules. Using a pin-and-slot offset of roughly 1.1 mm between two gears, ancient engineers mechanically reproduced the Moon's variable orbital speed (an approximation of Kepler's second law).",
+   "example": "Modern 3D mechanical reconstructions (such as UCL's 2021 cosmos model) show the front plate tracked planetary cycles alongside engraved instructions on the bronze doors.",
+   "criticism": "Because key planetary front gears are missing from the surviving fragments, several aspects of how the exact planetary displays worked remain carefully argued hypotheses rather than fully recovered hardware.",
+   "evidence": "strong (Peer-reviewed CT imaging in Nature and UCL mechanical reconstructions.)",
+   "question": "Consider what everyday technology we take for granted that might completely vanish from the archaeological record in 2,000 years—leaving only a single cryptic relic behind.",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "Antikythera Mechanism Research Project: 2006 Nature Summary",
+     "url": "https://www.antikythera-mechanism.gr/project/publications/nature-2006"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "PMC: A Model of the Cosmos in the Antikythera Mechanism (Freeth et al., 2021)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7955085/"
+    }
+   ],
+   "topic": 9
+  },
+  {
+   "id": "9.3",
+   "title": "A Brainless Slime Mold Rebuilt the Tokyo Rail Network",
+   "idea": "Guided purely by simple local flow rules, a single-celled slime mold (Physarum polycephalum) grew a food network rivaling Tokyo's real-world rail system in roughly a day.",
+   "explanation": "In a 2010 Science paper, researchers led by Atsushi Tero placed 36 oat flakes on a dish mimicking the Greater Tokyo Area, used bright light (which the mold avoids) to simulate terrain barriers, and released the yellow, brainless amoeba-like cell at \"Tokyo\". First, it explored outward indiscriminately; then it pruned unused tubes while thickening high-flow veins. Comparing the result against human-engineered rail lines on cost, efficiency, and fault tolerance, the slime mold matched human planners—without blueprints, meetings, or a single neuron.",
+   "example": "Engineers translated the mold's local rule (\"reinforce busy tubes, shrink idle ones\") into adaptive mathematical algorithms for decentralized routing and self-healing communication networks.",
+   "criticism": "As skeptical observers rightly note, physical path optimization under identical geographic constraints naturally converges toward efficient graphs—just as Tokyo's population centers also expanded alongside its rails.",
+   "evidence": "strong (Published in Science, Tero et al. 2010.)",
+   "question": "Where in network architecture or software teams do simple local rules outperform brittle top-down central planning?",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "National Geographic: Slime Mould Simulates Tokyo Rail Network",
+     "url": "https://www.nationalgeographic.com/science/article/slime-mould-attacks-simulates-tokyo-rail-network"
+    }
+   ],
+   "topic": 9
+  },
+  {
+   "id": "9.4",
+   "title": "Split-Brain Patients and Divided Hemispheric Awareness",
+   "idea": "Severing the corpus callosum between brain hemispheres reveals startling independence: stimuli flashed only to the right hemisphere cannot be named verbally by split-brain patients because of the disconnection.",
+   "explanation": "Pioneered by Roger Sperry and Michael Gazzaniga, split-brain research studied patients whose connecting bridge of nerve fibers (corpus callosum) had been cut. Because visual fields cross via the optic chiasm, information in the left visual field projects solely to the right hemisphere. In experiments, split-brain patients could not verbally describe stimuli presented strictly in the left visual field because of the disconnection from speech centers. These classic findings sparked decades of philosophical debate over whether split-brain patients display \"split consciousness\".",
+   "example": "The disconnection phenomenon illustrates how conscious verbal awareness does not automatically have direct access to all internal processing across the brain.",
+   "criticism": "Later researchers caution against pop-science oversimplifications (\"left-brain logical / right-brain creative\"); healthy intact brains constantly integrate both hemispheres, and extreme \"split consciousness\" claims remain actively debated.",
+   "evidence": "strong (For hemispheric lateralization in split-brain patients; myth for pop-psychology \"left-brain vs. right-brain personality types\".)",
+   "question": "Remember this the next time you feel 100% certain why you made a snap judgment—how much of that explanation is direct access versus after-the-fact storytelling?",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "UCSB PDF: Gazzaniga – The Split Brain in Man",
+     "url": "https://people.psych.ucsb.edu/gazzaniga/PDF/The%20Split%20Brain%20in%20Man.pdf"
+    }
+   ],
+   "topic": 9
+  },
+  {
+   "id": "9.5",
+   "title": "Predictive Processing: The Brain as a \"File Compression\" Machine",
+   "idea": "Instead of passively absorbing raw sensory data like a camera, your brain constantly predicts what should happen next and mostly pays attention to unexpected errors.",
+   "explanation": "Modern computational neuroscience describes perception as a balance between top-down neural predictions (\"Bayesian priors\") and bottom-up sensory feedback. Like an efficient file-compression program in a computer, the brain uses prediction to handle static, predictable inputs and reserves valuable processing capacity for prediction errors—mismatches between expectation and reality. This mechanism helps explain why open-label placebos can perturb persistent pain loops and central sensitization.",
+   "example": "You don't consciously notice the fabric of your shirt all day because your brain predicts it accurately—until a loose tag shifts and generates a sudden prediction error.",
+   "criticism": "Critics argue predictive processing is sometimes phrased so broadly that it can retrofit almost any psychological finding after the fact, making sharp falsifiable predictions harder to isolate.",
+   "evidence": "mixed (Major, influential theoretical framework in cognitive neuroscience, still actively tested against competing models.)",
+   "question": "Walk down a familiar hallway and notice what assumptions your brain fills in automatically without looking closely.",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "Program in Placebo Studies: Kaptchuk (2018) on Predictive Processing (PDF)",
+     "url": "https://programinplacebostudies.org/wp-content/uploads/2018/10/Kaptchuk-PBM-OLP-2018.pdf"
+    }
+   ],
+   "topic": 9
+  },
+  {
+   "id": "10.1",
+   "title": "Albert Camus: Absurdism, The Plague, and Sisyphus",
+   "idea": "Camus confronts the \"absurd\"—the collision between our longing for clear meaning and an indifferent universe—by urging lucid revolt, honesty, and solidarity instead of despair or false leaps of faith.",
+   "explanation": "Often grouped with existentialists (whom he actually criticized), Albert Camus examined how to live authentically once reason hits its limits. He rejected suicide as an escape from absurdity, advocating instead a defiant embrace of facing one's fate. In his novel The Plague (La Peste), there is no flashy grand heroism; as the narrator famously states, the only way to fight the plague is with decency / honesty (honnêteté). That quiet civic ethic pairs remarkably well with steady, unglamorous technical work like incident response.",
+   "example": "Security defenders patching endless vulnerabilities knowing new bugs will always emerge mirror Sisyphus—finding meaning in steady craft and protecting real people rather than expecting final utopia.",
+   "criticism": "Critics argue Camus's \"revolt\" offers poetic emotional poise without fully resolving whether moral decency holds objective authority in a silent universe.",
+   "evidence": "not an empirical claim",
+   "question": "Read Camus's reflection on The Plague alongside a modern crisis novel or game: what counts as \"quiet honesty\" when big solutions fail?",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "SEP: Albert Camus",
+     "url": "https://plato.stanford.edu/entries/camus/"
+    },
+    {
+     "kind": "Short read & deeper read",
+     "title": "SEP Camus Notes on The Plague",
+     "url": "https://plato.stanford.edu/archives/fall2025/entries/camus/notes.html"
+    }
+   ],
+   "topic": 10
+  },
+  {
+   "id": "10.2",
+   "title": "Fyodor Dostoevsky: Notes from Underground and The Grand Inquisitor",
+   "idea": "Dostoevsky explores the dark underside of human freedom—showing how people may rebel against neat, \"rational\" blueprints even when doing so hurts them, simply to prove they are not mechanical cogs.",
+   "explanation": "In Notes from Underground (1864), the nameless narrator pushes back furiously against utopian social theories that reduce human beings to predictable \"piano keys\" governed strictly by self-interest and causal laws. Calling independent choice humanity's \"most advantageous advantage,\" he demonstrates that freedom is terrifying precisely because it includes the power to act irrationally or self-destructively. Likewise, in The Brothers Karamazov's \"Grand Inquisitor\" chapter, Dostoevsky stages a famous confrontation over whether humanity truly wants burdensome moral freedom—or prefers comfort, miracles, and authority instead.",
+   "example": "Anyone who deliberately delays a beneficial doctor's visit or rejects sensible advice simply because they resent being \"managed\" exhibits a mild echo of the underground man's urge to assert autonomy.",
+   "criticism": "Existentialists like Simone de Beauvoir reject the Grand Inquisitor's stark dichotomy (\"if God is dead, everything is permitted\"), arguing that secular human responsibility creates genuine ethics without needing divine enforcement.",
+   "evidence": "not an empirical claim",
+   "question": "If an infallible app could optimize every hour of your day for maximum comfort and efficiency, would you actually hand over the wheel? Why or why not?",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "SEP: Existentialism (Section 4.1 on Notes from Underground)",
+     "url": "https://plato.stanford.edu/entries/existentialism/"
+    }
+   ],
+   "topic": 10
+  },
+  {
+   "id": "10.3",
+   "title": "Seneca's Tragedies vs. His Stoic Letters",
+   "idea": "Seneca wrote serene Stoic letters praising death as liberation—yet his lurid dark tragedies depicted death as a haunted gateway to endless horror and cycles of revenge.",
+   "explanation": "One of antiquity's richest literary tensions lives inside a single author. In his philosophical writings, Seneca urges readers to cure fear of death through reason and study of nature: death is either a transition to a better afterlife or a genuine end. Yet in his tragedies, death can appear as a transition to even greater sufferings, where the dead demand ever new deaths for fresh companions in the underworld. Serious fiction lets philosophers explore the messy human darkness that neat treatises smooth over.",
+   "example": "Modern prestige dramas similarly dramatize how unchecked pride, anger, and fear consume characters long after reason warns them to stop.",
+   "criticism": "Scholars debate whether Seneca's tragedies are meant as cautionary Stoic warnings of passion run wild, or candid admissions that human grief and terror resist clean rational therapy.",
+   "evidence": "not an empirical claim",
+   "question": "Compare a philosophical essay you admire with a dark novel exploring the same theme. Which feels truer to how people actually behave under panic?",
+   "links": [
+    {
+     "kind": "Short read & deeper read",
+     "title": "SEP: Seneca",
+     "url": "https://plato.stanford.edu/entries/seneca/"
+    }
+   ],
+   "topic": 10
+  },
+  {
+   "id": "10.4",
+   "title": "Frank Herbert's Dune (1965)",
+   "idea": "Beneath its sci-fi empire and desert adventure, Dune blends planetary ecology, indigenous adaptation, and a sharp warning against surrendering personal judgment to charismatic leaders.",
+   "explanation": "Written in the early 1960s before the 1970s oil embargoes, Herbert dedicated Dune to \"dry-land ecologists\" and built Arrakis as a living lesson in interconnected systems—social, political, economic, and environmental. Inspired partly by the Oregon dunes and conversations with Quileute friend Howard Hansen about humanity turning Earth into a wasteland, Herbert showed how outsiders treat harsh worlds as resources to extract while the indigenous Fremen weave ecological science into daily survival. Crucially, Herbert's broader arc cautions against handing over individuality to technology, dogma, or heroic messiahs.",
+   "example": "Modern water-scarce cities balancing economic growth, desalination energy costs, and local ecosystems face smaller-scale versions of Arrakis's resource trade-offs.",
+   "criticism": "Literary scholars note unresolved tensions inside Dune: Herbert admired Indigenous environmental wisdom yet still relied on imperial framing and Orientalist tropes common to mid-century Western writing.",
+   "evidence": "not an empirical claim",
+   "question": "Think of one modern public problem (housing, climate, AI). Which \"simple hero\" promise sounds tempting—and what messy ecological trade-off does it hide?",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "JSTOR Daily: The Ecological Prescience of Dune",
+     "url": "https://daily.jstor.org/the-ecological-prescience-of-dune/"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "Cambridge Journal of American Studies: The Quileute Dune",
+     "url": "https://www.cambridge.org/core/journals/journal-of-american-studies/article/quileute-dune-frank-herbert-indigeneity-and-empire/83A9B64760B9B9F495D5039B2CD3F20F"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "USC Dornsife: How Dune Became an Environmental Beacon",
+     "url": "https://dornsife.usc.edu/news/stories/how-dune-became-beacon-for-environmental-movement/"
+    }
+   ],
+   "topic": 10
+  },
+  {
+   "id": "10.5",
+   "title": "Cormac McCarthy's Blood Meridian (1985)",
+   "idea": "Blood Meridian strips away the romantic myth of the American frontier to confront violence, imperial greed, and the chilling philosophy of a villain who claims total authorship over the world.",
+   "explanation": "Set along the U.S.–Mexico borderlands right after the 1848 Treaty of Guadalupe Hidalgo, McCarthy's anti-Western follows a young drifter (\"the kid\") drifting into historical border chaos. Rather than presenting clean \"good guys vs. bad guys,\" McCarthy turns lush biblical prose onto bleak landscapes and brutal historical violence—subverting romantic manifest-destiny myths and exposing how nineteenth-century expansion commodified even human lives. At its center looms Judge Holden, a towering, erudite figure who treats knowledge, war, and record-keeping as instruments of pure will and domination.",
+   "example": "Reading triumphalist historical plaques alongside primary archival records reveals how tidy national myths smooth over messy, violent frontier economies.",
+   "criticism": "Some readers and critics find the relentless graphic brutality overwhelming, debating whether its starkness offers genuine moral reckoning or risks desensitizing readers to suffering.",
+   "evidence": "not an empirical claim",
+   "question": "Think of a historical era that movies usually romanticize (pirates, samurai, cowboys). What ordinary human costs disappear when stories dress it up as legend?",
+   "links": [
+    {
+     "kind": "Short read",
+     "title": "Yale Open Courses: Lecture 17 – Blood Meridian",
+     "url": "https://oyc.yale.edu/english/engl-291/lecture-17"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "University of Colorado Center of the American West PDF",
+     "url": "https://www.colorado.edu/center/west/sites/default/files/attached-files/firstunderacademicnonkarlsson.pdf"
+    },
+    {
+     "kind": "Deeper read",
+     "title": "Notre Dame Church Life Journal: Founding Violence",
+     "url": "https://churchlifejournal.nd.edu/articles/the-founding-violence-that-never-ends-2/"
+    }
+   ],
+   "topic": 10
+  }
+ ],
+ "paths": [
+  {
+   "id": 1,
+   "name": "How People Get Pulled In",
+   "intro": "Designed specifically for early recognition and protection against manipulation across scams, cults, and online coercion:",
+   "steps": [
+    {
+     "id": "3.1",
+     "note": "Why ordinary, stressed people comply with perceived legitimacy."
+    },
+    {
+     "id": "5.2",
+     "note": "How early manufactured consensus drives conformity."
+    },
+    {
+     "id": "5.1",
+     "note": "How urgency and loss aversion shut down \"maybe later\"."
+    },
+    {
+     "id": "4.2",
+     "note": "Real-world adversarial manipulation in IT."
+    },
+    {
+     "id": "4.5a",
+     "note": ""
+    },
+    {
+     "id": "4.5b",
+     "note": ""
+    },
+    {
+     "id": "4.5c",
+     "note": ""
+    },
+    {
+     "id": "4.5d",
+     "note": ""
+    },
+    {
+     "id": "4.5e",
+     "note": ""
+    },
+    {
+     "id": "4.5f",
+     "note": ""
+    },
+    {
+     "id": "4.4",
+     "note": "How false trust and blackmail escalate in online networks."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Thinking Like a Threat Modeler",
+   "intro": "Connecting epistemology, probability, and cognitive biases to sharp analytical judgment:",
+   "steps": [
+    {
+     "id": "2.3",
+     "note": "Adversarial skepticism as the ancestor of zero-trust thinking."
+    },
+    {
+     "id": "6.1",
+     "note": "Avoiding false-positive traps in alerts and evidence."
+    },
+    {
+     "id": "6.2",
+     "note": "Spotting identical math disguised as gains vs. losses."
+    },
+    {
+     "id": "6.4",
+     "note": "Defending estimates against first-number pull."
+    },
+    {
+     "id": "6.5",
+     "note": "Debugging relevance and ambiguity errors cleanly."
+    },
+    {
+     "id": "7.1",
+     "note": "Verifying what you actually know instead of trusting fluency."
+    },
+    {
+     "id": "3.2",
+     "note": "Learning to separate headline hype from controlled follow-up data."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Who Is \"I\"? Identity, Mind, and AI",
+   "intro": "A bridge from Eastern philosophy and neuroscience straight into serious sci-fi:",
+   "steps": [
+    {
+     "id": "1.3",
+     "note": "Experience as a changing stream rather than a solid core."
+    },
+    {
+     "id": "9.4",
+     "note": "Divided visual/verbal awareness inside one skull."
+    },
+    {
+     "id": "9.5",
+     "note": "Your brain compressing expected reality and flagging errors."
+    },
+    {
+     "id": "2.1",
+     "note": "Syntax vs. semantics in modern AI."
+    },
+    {
+     "id": "2.4",
+     "note": "When one person becomes two."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Living Well Without Illusions",
+   "intro": "Practical philosophy and serious literature for staying grounded under uncertainty:",
+   "steps": [
+    {
+     "id": "1.1",
+     "note": "Separating character/virtue from indifferent outcomes."
+    },
+    {
+     "id": "10.3",
+     "note": "Holding space for real human terror alongside calm reason."
+    },
+    {
+     "id": "1.2",
+     "note": "Dropping artificial status ideals to regain flexibility."
+    },
+    {
+     "id": "10.1",
+     "note": "Fighting senseless problems with quiet honesty."
+    },
+    {
+     "id": "7.2",
+     "note": "Building steady routines without perfectionist shame."
+    },
+    {
+     "id": "7.3",
+     "note": "Anchoring energy in biology before chasing hacks."
+    }
+   ]
+  }
+ ]
+}

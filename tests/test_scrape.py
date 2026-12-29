@@ -128,7 +128,7 @@ class EscapingTests(unittest.TestCase):
         self.assertTrue(hrefs)
         # The page's own jump links are the only other kind allowed.
         ids = {"#" + a["id"] for t, a in Tags(self.page).tags if "id" in a}
-        own = re.compile(r"day/\d{4}-\d{2}-\d{2}\.html")
+        own = re.compile(r"day/\d{4}-\d{2}-\d{2}\.html|ideas\.html")
         self.assertTrue(all(h in ids or own.fullmatch(h) or h.startswith(("http://", "https://")) for h in hrefs), hrefs)
         self.assertNotIn("Script link", self.page)
         for url in ("javascript:x", "JAVASCRIPT:x", "data:text/html,x", "//host/x", "java\nscript:x", "/x"):
