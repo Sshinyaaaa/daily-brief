@@ -65,7 +65,6 @@ FEEDS = {
         ("Malay Mail Sports", "https://www.malaymail.com/feed/rss/sports"),
     ],
     "Weekend read": [("Aeon", "https://aeon.co/feed.rss")],
-    football.WORLD: [(name, url) for name, (url, _) in football.FEEDS.items()],
 }
 
 TIMEOUT = 20  # seconds per socket operation
@@ -275,7 +274,7 @@ def boxes(sections):
 
 
 def football_groups(picked):
-    """The four Football groups, in order. Only the international ones can be rumours."""
+    """The Football groups that have stories, in order; only international ones can be rumours."""
     malaysia = [(source, title, url, when, False) for source, title, url, when in picked["malaysia"]]
     blocks = []
     for name, stories in [("Malaysia", malaysia), *picked["world"].items()]:
@@ -283,8 +282,9 @@ def football_groups(picked):
                 + (' <span class="rumour">Rumour</span>' if rumour else "")
                 + f"<small>{html.escape(source)}</small>"
                 for source, title, url, _, rumour in stories]
-        blocks.append(f"<h3>{name}</h3>\n{as_list(rows)}\n")
-    return "".join(blocks)
+        if rows:
+            blocks.append(f"<h3>{name}</h3>\n{as_list(rows)}\n")
+    return "".join(blocks) or NONE
 
 
 def day_link(day, prefix="day/"):
@@ -341,7 +341,6 @@ def render(now, kev, scores, epss_ok, news, watchlist, removed=None, days=()):
         feeds = news.get(section, [])
         if section == football.SECTION:
             world = football.group(news, picked[section], now, removed)
-            feeds = feeds + news.get(football.WORLD, [])
             down = "".join(unavailable(source) for source, items in feeds if items is None)
             sections.append((section, down + football_groups({"malaysia": picked[section], "world": world})))
             continue
@@ -412,8 +411,7 @@ def build(watchlist, get=fetch, now=None, removed=None, history=None):
         wanted = recent(kev, now.astimezone(MYT).date(), max(WATCHLIST_DAYS, NEW_DAYS))
         scores, epss_ok = fetch_epss([e["cve"] for e in wanted], get)
     history = {} if history is None else history
-    # BBC and ESPN stories are shown, never saved.
-    archive.add(history, {s: feeds for s, feeds in news.items() if s != football.WORLD}, now)
+    archive.add(history, news, now)
     return render(now, kev, scores, epss_ok, news, watchlist, removed, archive.by_day(history))
 
 

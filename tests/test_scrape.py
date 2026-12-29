@@ -301,11 +301,10 @@ class LayoutTests(unittest.TestCase):
             self.assertNotIn("<script", text)
 
 
-def world(**feeds):
-    """Football groups for the given feeds, e.g. world(espn=[item(...)])."""
-    names = {"mu": "BBC Man United", "bbc": "BBC Football", "europe": "BBC European", "espn": "ESPN"}
+def world(*stories):
+    """Football groups for the given Malay Mail Sports stories."""
     removed = []
-    picked = football.group({football.WORLD: [(names[k], v) for k, v in feeds.items()]}, [], NOW, removed)
+    picked = football.group({"Football": [("Malay Mail Sports", list(stories))]}, [], NOW, removed)
     return {g: [s[1] for s in v] for g, v in picked.items()}, removed
 
 
@@ -334,58 +333,14 @@ class FootballGroupTests(unittest.TestCase):
             self.assertIsNone(football.group_of(title), title)
         self.assertEqual(football.group_of("Newcastle United sign keeper"), "Premier League")
 
-    def test_feed_home_groups_and_one_appearance(self):
-        story = item("Winners and losers", url="https://bbc.test/a?x=1")
-        groups, _ = world(bbc=[item("Winners and losers", url="https://bbc.test/a?x=2")], mu=[story],
-                          europe=[item("Raphinha shines"), item("Arsenal eye Raphinha", 2)])
-        self.assertEqual(groups, {"Man United": ["Winners and losers"],
-                                  "Premier League": ["Arsenal eye Raphinha"], "Europe": ["Raphinha shines"]})
-
-    def test_limits_and_age(self):
+    def test_limits_age_and_one_appearance(self):
         clubs = ["Arsenal", "Chelsea", "Everton", "Fulham", "Leeds", "Brentford"]
         stories = [item(f"{c} news {w}", i) for i, (c, w) in enumerate(zip(clubs, WORDS))]
-        groups, removed = world(bbc=stories[:4], espn=stories[4:] + [item("Sunderland stale", 24 * 4)])
-        self.assertEqual(groups["Premier League"], [s[0] for s in stories[:3] + stories[4:]])
-        self.assertEqual(sorted(r[3] for r in removed), ["Premier League: 3 per source", "older than 3 days"])
-        groups, _ = world(mu=[item(f"Man Utd {w}", i) for i, w in enumerate(WORDS[:6])])
-        self.assertEqual(len(groups["Man United"]), 5)
-
-    def test_dropped_content(self):
-        base = "https://www.bbc.co.uk/sport/football/"
-        cases = [("Arsenal goal", base + "videos/abc", "video"),
-                 ("Arsenal chat", "https://www.bbc.co.uk/sounds/play/x", "audio"),
-                 ("Arsenal v Spurs", base + "live/abc", "live blog"),
-                 ("Premier League live updates: Spurs", "https://espn.test/x", "live blog"),
-                 ("Quiz: name the Arsenal XI", base + "articles/q", "quiz"),
-                 ("Who am I? Arsenal edition", base + "articles/w", "quiz"),
-                 ("Sign up to our Arsenal newsletter", base + "articles/n", "newsletter sign-up")]
-        for title, url, kind in cases:
-            groups, removed = world(bbc=[item(title, url=url)])
-            self.assertEqual((groups["Premier League"], [r[3] for r in removed]), ([], [kind]), title)
-        self.assertIsNone(football.dropped_kind("Salah set to sign up for new deal", base + "articles/z"))
-
-    def test_real_bbc_video_links(self):
-        # Taken from the live feeds. Their fields match an article's; only the path differs.
-        for path in ("sport/football/videos/cmvgglvew8j9o", "news/videos/cmp3391y7yygo"):
-            url = f"https://www.bbc.co.uk/{path}?at_medium=RSS&at_campaign=rss"
-            self.assertEqual(football.dropped_kind("Which striker will Manchester United target?", url), "video")
-        article = "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS"
-        self.assertIsNone(football.dropped_kind("Man Utd consider move for England striker Toney", article))
-
-    def test_filler_is_dropped_but_previews_stay(self):
-        url = "https://www.bbc.co.uk/sport/football/articles/a"
-        for title in ("How to follow the Premier League on the BBC this weekend",
-                      "How to watch Arsenal v Spurs",
-                      "Sutton's predictions v Everything Everything drummer Michael Spearman",
-                      "'You might think I'm crazy' - Arsenal v Man Utd predictions"):
-            self.assertIsNotNone(football.dropped_kind(title, url), title)
-        for title in ("Who will be football's winners and losers in 2027? BBC Sport predictions",
-                      "Arsenal v Man Utd preview: team news and analysis",
-                      "How Arsenal learned to follow the leader"):
-            self.assertIsNone(football.dropped_kind(title, url), title)
-        # Only BBC and ESPN are filtered this way.
-        news_in = {"Football": [("Malay Mail Sports", [item("How to watch Liverpool")])]}
-        self.assertEqual(len(football.group(news_in, [], NOW)["Premier League"]), 1)
+        groups, removed = world(*stories, item("Sunderland stale", 24 * 8),
+                                item("Arsenal news harbour reopens", 30, url="https://example.com/again"))
+        self.assertEqual(groups["Premier League"], [s[0] for s in stories[:5]])
+        self.assertIn("older than 7 days", [r[3] for r in removed])
+        self.assertIn("already shown", [r[3] for r in removed])
 
     def test_madrid_and_depor_are_europe(self):
         for title in ("Mourinho says Madrid had trouble at Depor", "Depor sign winger"):
@@ -397,16 +352,24 @@ class FootballGroupTests(unittest.TestCase):
         self.assertEqual(football.group(news_in, [], NOW)["Europe"], [])
 
     def test_rumour_label_keeps_headline_and_link(self):
-        url = "https://www.bbc.co.uk/sport/football/articles/g?at_medium=RSS"
-        picked = football.group({football.WORLD: [("BBC Football", [
+        url = "https://www.malaymail.com/news/sports/g?utm=x"
+        picked = football.group({"Football": [("Malay Mail Sports", [
             item("Celtic keen on Doak - gossip", url=url), item("Arsenal win", 2)])]}, [], NOW)
         self.assertEqual(picked["Europe"][0][:3] + picked["Europe"][0][4:],
-                         ("BBC Sport", "Celtic keen on Doak - gossip", url, True))
+                         ("Malay Mail Sports", "Celtic keen on Doak - gossip", url, True))
         self.assertFalse(picked["Premier League"][0][4])
-        self.assertTrue(football.is_rumour("News", "https://espn.test/transfer-rumors-news-x"))
         page = scrape.football_groups({"malaysia": [], "world": picked})
         self.assertEqual(page.count('class="rumour"'), 1)
-        self.assertEqual(re.findall(r"<h3>([^<]+)", page), ["Malaysia", "Man United", "Premier League", "Europe"])
+
+    def test_empty_groups_are_hidden(self):
+        picked = football.group({"Football": [("Malay Mail Sports", [item("Arsenal win")])]}, [], NOW)
+        page = scrape.football_groups({"malaysia": [], "world": picked})
+        self.assertEqual(re.findall(r"<h3>([^<]+)", page), ["Premier League"])
+        nothing = {"malaysia": [], "world": {name: [] for name in football.GROUPS}}
+        self.assertEqual(scrape.football_groups(nothing), scrape.NONE)
+
+    def test_no_bbc_or_espn_feeds(self):
+        self.assertFalse([u for u in feed_urls() if "bbc" in u or "espn" in u])
 
     def test_malay_mail_stories_move_down_only_when_not_local(self):
         removed = []
@@ -417,15 +380,6 @@ class FootballGroupTests(unittest.TestCase):
         self.assertEqual([s[1] for s in chosen], ["Harimau Malaya squad"])
         self.assertEqual([s[1] for s in picked["Premier League"]], ["Liverpool win again"])
         self.assertEqual([r[3] for r in removed], ["another sport"])
-
-    def test_world_football_is_never_archived(self):
-        history = {}
-        overrides = {u: None for u in feed_urls()}
-        overrides.update({u: "rss.xml" for u in feed_urls(football.WORLD)})
-        with contextlib.redirect_stderr(io.StringIO()):
-            page = scrape.build(WATCHLIST, fake_get(overrides), NOW, history=history)
-        self.assertIn("Headline one", section(page, "Football"))
-        self.assertEqual(history, {})
 
     def test_config_lists_twenty_clubs(self):
         aliases = {"Hull": "Hull City", "Man City": "Manchester City", "Man United": "Manchester United",
