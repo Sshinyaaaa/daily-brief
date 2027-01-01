@@ -1,93 +1,457 @@
 [
  {
-  "title": "Russia-Ukraine New Year truce appears to hold",
-  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/01/russia-ukraine-new-year-truce-appears-to-hold",
+  "title": "Proton X30 breaks cover on New Year’s Day, teaser taken down minutes later",
+  "link": "https://soyacincau.com/2027/01/01/proton-x30-breaks-cover-new-years-day-teaser/",
+  "source": "SoyaCincau",
+  "section": "Tech",
+  "published": "2027-01-01T11:06:29+08:00"
+ },
+ {
+  "title": "Malaysia kicks off VM2027 with record 47 million tourist target",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-kicks-off-vm2027-with-record-47-million-tourist-target/249155",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-01T10:51:00+08:00"
+ },
+ {
+  "title": "Meta to pay Texas US$150bil over Cambridge Analytica scandal",
+  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/meta-to-pay-texas-us-150bil-over-cambridge-analytica-scandal",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "published": "2027-01-01T10:10:00+08:00"
+ },
+ {
+  "title": "9 houses, 5 vehicles destroyed in Penang fire",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/9-houses-5-vehicles-destroyed-in-penang-fire",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T10:09:15+08:00"
+ },
+ {
+  "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+  "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+  "source": "The Hacker News",
+  "section": "Security",
+  "published": "2027-01-01T10:03:26+08:00"
+ },
+ {
+  "title": "‘One year left’: Malaysia’s Cabinet pledge stronger development and well-being in 2027 messages",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/one-year-left-malaysias-cabinet-pledge-stronger-development-and-well-being-in-2027-messages/249152",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-01T10:02:00+08:00"
+ },
+ {
+  "title": "Ignoring Industrial Court awards can cost employers millions",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/ignoring-industrial-court-awards-can-cost-employers-millions",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T10:00:00+08:00"
+ },
+ {
+  "title": "Curtains up: local performing arts highlights in January",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/01/curtains-up-local-performing-arts-highlights-in-january",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T10:00:00+08:00"
+ },
+ {
+  "title": "Abai award Mahkamah Perusahaan, majikan boleh didenda jutaan ringgit",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/abai-award-mahkamah-perusahaan-majikan-boleh-didenda-jutaan-ringgit",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T10:00:00+08:00"
+ },
+ {
+  "title": "‘Reach for the sky, but stay grounded’: Anwar sets Malaysia’s technology and values agenda",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/reach-for-the-sky-but-stay-grounded-anwar-sets-malaysias-technology-and-values-agenda/249151",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-01T09:50:00+08:00"
+ },
+ {
+  "title": "Look beyond age checks to protect children online, says expert",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/look-beyond-age-checks-to-protect-children-online-says-expert",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T09:45:00+08:00"
+ },
+ {
+  "title": "Laksana lebih daripada semakan usia untuk lindungi kanak-kanak dalam talian, kata pakar",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/laksana-lebih-daripada-semakan-usia-untuk-lindungi-kanak-kanak-dalam-talian-kata-pakar-2",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T09:45:00+08:00"
+ },
+ {
+  "title": "New Year 2027 in Kuala Lumpur: Anwar joins huge crowd as Visit Malaysia campaign launches",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/new-year-2027-in-kuala-lumpur-anwar-joins-huge-crowd-as-visit-malaysia-campaign-launches/249147",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-01T09:33:00+08:00"
+ },
+ {
+  "title": "Umno’s dilemma: why abandoning PH is a road to nowhere",
+  "link": "https://www.freemalaysiatoday.com/category/opinion/2027/01/01/umno-s-dilemma-why-abandoning-ph-is-a-road-to-nowhere",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T09:30:00+08:00"
+ },
+ {
+  "title": "Dilema Umno: Mengapa meninggalkan PH adalah jalan buntu",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/pandangan/2027/01/01/dilema-umno-mengapa-meninggalkan-ph-adalah-jalan-buntu",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T09:30:00+08:00"
+ },
+ {
+  "title": "Stunning midnight visuals light up the country as Malaysia officially enters 2027",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/stunning-midnight-visuals-light-up-the-country-as-malaysia-officially-enters-2027/249145",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-01T09:19:00+08:00"
+ },
+ {
+  "title": "‘We must not allow leakages’: Anwar issues blunt warning on corruption in New Year address",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/we-must-not-allow-leakages-anwar-issues-blunt-warning-on-corruption-in-new-year-address/249143",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-01T09:08:00+08:00"
+ },
+ {
+  "title": "Sweet 17 for Arsenal wonderkid Max Dowman as he signs first professional contract",
+  "link": "https://www.malaymail.com/news/sports/2027/01/01/sweet-17-for-arsenal-wonderkid-max-dowman-as-he-signs-first-professional-contract/249142",
+  "source": "Malay Mail Sports",
+  "section": "Football",
+  "published": "2027-01-01T09:07:00+08:00"
+ },
+ {
+  "title": "The New Year’s Day fire that destroyed a church but not its spirit",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/01/the-new-years-day-fire-that-destroyed-a-church-but-not-its-spirit",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T09:00:00+08:00"
+ },
+ {
+  "title": "Muafakat ampuh mesti bawa politik ‘wajah Malaysia’, integriti",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/muafakat-ampuh-mesti-bawa-politik-wajah-malaysia-integriti",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T09:00:00+08:00"
+ },
+ {
+  "title": "King and Queen extend warm New Year wishes, call for unity and mutual respect",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/king-and-queen-extend-warm-new-year-wishes-call-for-unity-and-mutual-respect/249141",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-01T08:57:00+08:00"
+ },
+ {
+  "title": "US planning commission greenlights Trump’s DC golf course project",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/us-planning-commission-greenlights-trump-s-dc-golf-course-project",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T08:51:29+08:00"
+ },
+ {
+  "title": "Zahid left out in the cold as Anwar confirms Umno ministers will continue duties",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/zahid-left-out-in-the-cold-as-anwar-confirms-umno-ministers-will-continue-duties/249138",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-01T08:43:00+08:00"
+ },
+ {
+  "title": "Relief for policyholders as Bank Negara steps in to halt runaway medical insurance hikes",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/relief-for-policyholders-as-bank-negara-steps-in-to-halt-runaway-medical-insurance-hikes/249137",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-01T08:35:00+08:00"
+ },
+ {
+  "title": "The biggest newsmakers of a drama-filled 2026",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/the-biggest-newsmakers-of-a-drama-filled-2026",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T08:30:00+08:00"
+ },
+ {
+  "title": "Sorotan peristiwa sepanjang 2026",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/sorotan-peristiwa-sepanjang-2026",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T08:30:00+08:00"
+ },
+ {
+  "title": "Virginia joins four other US states in intensified cyberattack fight",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/virginia-joins-four-other-us-states-in-intensified-cyberattack-fight",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T08:24:49+08:00"
+ },
+ {
+  "title": "Smooth rollout of digital arrival card system for S’poreans entering Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/smooth-rollout-of-digital-arrival-card-system-for-s-poreans-entering-malaysia",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T08:13:28+08:00"
+ },
+ {
+  "title": "For 2027, Haziman is making plans he once couldn’t imagine",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/01/for-2027-haziman-is-making-plans-he-once-couldnt-imagine",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T08:00:00+08:00"
+ },
+ {
+  "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
+  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/us-says-tariffs-on-canadian-vehicles-and-auto-parts-to-rise-to-35",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:49:13+08:00"
+ },
+ {
+  "title": "Anwar sertai ratusan ribu pengunjung rai 2027 di Dataran Merdeka",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/anwar-sertai-ratusan-ribu-pengunjung-rai-2027-di-dataran-merdeka",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:45:00+08:00"
+ },
+ {
+  "title": "Anwar joins thousands to usher in 2027 at Dataran Merdeka",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/anwar-joins-thousands-to-usher-in-2027-at-dataran-merdeka",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:30:53+08:00"
+ },
+ {
+  "title": "Umno impasse gives Anwar chance to strengthen administration",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/umno-impasse-gives-anwar-chance-to-strengthen-administration",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:30:00+08:00"
+ },
+ {
+  "title": "Kemelut dengan Umno beri Anwar peluang perkukuh pentadbiran",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/kemelut-dengan-umno-beri-anwar-peluang-perkukuh-pentadbiran",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:30:00+08:00"
+ },
+ {
+  "title": "Survivors of Swiss bar fire gather to remember victims one year on",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/survivors-of-swiss-bar-fire-gather-to-remember-victims-one-year-on",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:28:36+08:00"
+ },
+ {
+  "title": "City drop threat hangs over transfer window",
+  "link": "https://www.freemalaysiatoday.com/category/opinion/2027/01/01/city-drop-threat-hangs-over-transfer-window",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:15:00+08:00"
+ },
+ {
+  "title": "India’s SpiceJet delays overdue June-quarter results amid funding crisis",
+  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/india-s-spicejet-delays-overdue-june-quarter-results-amid-funding-crisis",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:11:36+08:00"
+ },
+ {
+  "title": "What to expect in 2027: GE16 jitters, Super El Niño heat and a packed KL concert calendar",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/what-to-expect-in-2027-ge16-jitters-super-el-nino-heat-and-a-packed-kl-concert-calendar/248964",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:00:00+08:00"
+ },
+ {
+  "title": "New year, new rates: Here’s how QR payment fees are changing for Malaysian merchants starting today",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/new-year-new-rates-heres-how-qr-payment-fees-are-changing-for-malaysian-merchants-starting-today/249088",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:00:00+08:00"
+ },
+ {
+  "title": "Malaysia set to deepen South Asia footprint in 2027, with focus on India, Bangladesh and Pakistan",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-set-to-deepen-south-asia-footprint-in-2027-with-focus-on-india-bangladesh-and-pakistan/249065",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:00:00+08:00"
+ },
+ {
+  "title": "‘I think I can see my house from up here’: A bird’s-eye view of Kuala Lumpur from Merdeka 118",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/i-think-i-can-see-my-house-from-up-here-a-birds-eye-view-of-kuala-lumpur-from-merdeka-118/248521",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:00:00+08:00"
+ },
+ {
+  "title": "AI, data analytics key to preventing student dropouts in Malaysia, experts say",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/ai-data-analytics-key-to-preventing-student-dropouts-in-malaysia-experts-say/249053",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:00:00+08:00"
+ },
+ {
+  "title": "What a year! What a storm!",
+  "link": "https://www.freemalaysiatoday.com/category/opinion/2027/01/01/what-a-year-what-a-storm",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:00:00+08:00"
+ },
+ {
+  "title": "Is 2027 your year? Here’s what the stars have in store",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/01/is-2027-your-year-heres-what-the-stars-have-in-store",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:00:00+08:00"
+ },
+ {
+  "title": "Kontroversi Umno berkait Istana harus jadi amaran kepada rakan kerjasama",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/kontroversi-umno-berkait-istana-harus-jadi-amaran-kepada-rakan-kerjasama",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T07:00:00+08:00"
+ },
+ {
+  "title": "New Year’s storms cause chaos across California",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/new-year-s-storms-cause-chaos-across-california",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T06:58:47+08:00"
+ },
+ {
+  "title": "Trump taps EPA chief Zeldin to be acting US envoy to UN",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/trump-taps-epa-chief-lee-zeldin-to-be-acting-us-envoy-to-un",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T06:29:00+08:00"
+ },
+ {
+  "title": "Indonesian teens face 20-year jail terms in fatal bullying case",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/01/indonesian-teens-face-20-year-jail-terms-in-fatal-bullying-case",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T06:11:30+08:00"
+ },
+ {
+  "title": "US stocks stumble to end 2026 down for fourth straight day",
+  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T05:49:21+08:00"
+ },
+ {
+  "title": "Hungary’s PM urges calm after Roma girl’s ‘horrific’ killing",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/01/hungary-s-pm-urges-calm-after-roma-girl-s-horrific-killing",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T05:37:47+08:00"
+ },
+ {
+  "title": "Israel gives Board of Peace until April to disarm Hamas in Gaza",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/01/israel-gives-board-of-peace-until-april-to-disarm-hamas-in-gaza",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T05:27:59+08:00"
+ },
+ {
+  "title": "Russia-Ukraine New Year truce appears to hold",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/01/russia-ukraine-new-year-truce-appears-to-hold",
   "published": "2027-01-01T05:16:36+08:00"
  },
  {
   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
-  "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
   "source": "BleepingComputer",
   "section": "Security",
+  "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
   "published": "2027-01-01T04:56:54+08:00"
  },
  {
   "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
-  "link": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
   "published": "2027-01-01T03:52:04+08:00"
  },
  {
   "title": "What made California storms bad enough to postpone the Rose Parade",
-  "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
   "source": "The Verge",
   "section": "Tech",
+  "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
   "published": "2027-01-01T03:24:54+08:00"
  },
  {
   "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
-  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
   "published": "2027-01-01T03:07:12+08:00"
  },
  {
   "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
-  "link": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
   "published": "2027-01-01T02:10:58+08:00"
  },
  {
   "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
-  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
   "published": "2027-01-01T01:32:23+08:00"
  },
  {
   "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
-  "link": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
   "published": "2027-01-01T01:00:00+08:00"
  },
  {
   "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
-  "link": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
   "published": "2027-01-01T00:47:27+08:00"
  },
  {
   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-  "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
   "source": "BleepingComputer",
   "section": "Security",
+  "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
   "published": "2027-01-01T00:14:11+08:00"
  },
  {
   "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme",
-  "link": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
   "published": "2027-01-01T00:12:36+08:00"
  },
  {
   "title": "Pengaruh Zahid terhadap pemimpin Umno semakin lemah, kata penganalisis",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/pengaruh-zahid-terhadap-pemimpin-umno-semakin-lemah-kata-penganalisis",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/pengaruh-zahid-terhadap-pemimpin-umno-semakin-lemah-kata-penganalisis",
   "published": "2027-01-01T00:03:00+08:00"
  },
  {
   "title": "Lexar NQ780 2TB SSD review: Fast enough, but steep pricing",
-  "link": "https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review",
+  "published": "2027-01-01T00:00:00+08:00"
+ },
+ {
+  "title": "Happy New Year from Malaysiakini",
+  "link": "https://www.malaysiakini.com/news/917559-happy-new-year-from-malaysiakini",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
   "published": "2027-01-01T00:00:00+08:00"
  }
 ]
