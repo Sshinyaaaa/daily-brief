@@ -1,667 +1,842 @@
 [
  {
+  "title": "Bus involved in crash near Genting had brake problem",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/bus-involved-in-genting-crash-had-brake-problems-say-cops",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T23:41:00+08:00"
+ },
+ {
+  "title": "Masalah brek dipercayai punca bas terbalik di Jalan Batang Kali-Genting Highlands",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/masalah-brek-dipercayai-punca-bas-terbalik-di-jalan-batang-kali-genting-highlands",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T23:34:44+08:00"
+ },
+ {
+  "title": "Modder builds real-life KFC Console by jamming gaming PC and fried chicken inside a 7.5L air fryer",
+  "link": "https://www.tomshardware.com/desktops/pc-building/modder-builds-real-life-kfc-console-gaming-pc-inside-a-7-5l-air-fryer-rtx-5050-blower-mod-keeps-fried-chicken-at-44-6c-during-30-minutes-of-cyberpunk-2077",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2027-01-01T23:24:15+08:00"
+ },
+ {
+  "title": "Al-Hilal coach Inzaghi returns for Riyadh derby after surgery",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/01/al-hilal-coach-inzaghi-returns-for-riyadh-derby-after-surgery",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T23:23:00+08:00"
+ },
+ {
+  "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2027-01-01T23:00:00+08:00"
+ },
+ {
+  "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/israeli-strikes-kill-at-least-18-in-gaza-highest-daily-toll-under-eisenkot",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T22:51:00+08:00"
+ },
+ {
+  "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4",
+  "link": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2027-01-01T22:40:00+08:00"
+ },
+ {
+  "title": "Barcelona’s Yamal returns for Espanyol derby after a month out",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/01/barcelona-s-yamal-returns-for-espanyol-derby-after-month-out",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T22:37:00+08:00"
+ },
+ {
+  "title": "EU ban on Russian LNG imports comes into effect",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/eu-ban-on-russian-lng-imports-comes-into-effect",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T22:26:00+08:00"
+ },
+ {
+  "title": "LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats",
+  "link": "https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2027-01-01T22:20:00+08:00"
+ },
+ {
+  "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+  "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+  "source": "Ars Technica",
+  "section": "Tech",
+  "published": "2027-01-01T22:11:07+08:00"
+ },
+ {
+  "title": "Continuous heavy rain expected in Pahang, Johor and Sarawak",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/continuous-heavy-rain-expected-in-pahang-johor-and-sarawak",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T22:08:00+08:00"
+ },
+ {
+  "title": "Amaran hujan lebat berterusan di Johor, Sarawak dan Pahang hingga esok",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/amaran-hujan-lebat-berterusan-di-johor-sarawak-dan-pahang-hingga-esok",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T22:05:00+08:00"
+ },
+ {
+  "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs",
+  "link": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2027-01-01T22:00:00+08:00"
+ },
+ {
+  "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+  "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+  "source": "The Verge",
+  "section": "Tech",
+  "published": "2027-01-01T22:00:00+08:00"
+ },
+ {
+  "title": "Raja Muda lancar kalendar pelancongan Perlis 2027",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/raja-muda-lancar-kalendar-pelancongan-perlis-2027",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T21:54:24+08:00"
+ },
+ {
+  "title": "Invisible 1-pixel image triggers credit card skimmer hidden inside a fake CSS font",
+  "link": "https://www.tomshardware.com/tech-industry/cyber-security/malicious-1-pixel-image-on-checkout-page-triggers-credit-card-skimmer-disguised-javascript-steals-details-while-allowing-the-purchase-to-go-through",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2027-01-01T21:50:00+08:00"
+ },
+ {
+  "title": "Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply",
+  "link": "https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2027-01-01T21:40:00+08:00"
+ },
+ {
+  "title": "Trump says nothing imminent on Iran amid worries of new strikes",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/trump-says-nothing-imminent-on-iran-amid-worries-of-new-strikes",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T21:33:00+08:00"
+ },
+ {
+  "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+  "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+  "source": "BleepingComputer",
+  "section": "Security",
+  "published": "2027-01-01T21:31:39+08:00"
+ },
+ {
+  "title": "JJ Gabriel ‘fulfilling a dream’ with Real Madrid move",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/01/jj-gabriel-fulfilling-a-dream-with-real-madrid-move",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T21:23:00+08:00"
+ },
+ {
+  "title": "Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs'",
+  "link": "https://www.tomshardware.com/tech-industry/cyber-security/ethereum-foundation-researcher-warns-crypto-privacy-pools-with-half-a-billion-dollars-are-ticking-time-bombs-claims-pools-could-be-drained-in-days-bn254-hashing-cooked-even-burnt-to-a-crisp",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2027-01-01T21:20:00+08:00"
+ },
+ {
+  "title": "Maresca backs Foden to play key role despite reduced game time",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/01/maresca-backs-foden-to-play-key-role-despite-reduced-game-time",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T21:13:00+08:00"
+ },
+ {
   "title": "Match Preview LS12 | Selangor FC vs Kelantan Red Warrior FC | Respect KRW, Focus on 3 Points",
-  "link": "https://selangorfc.com/match-preview-ls12-selangor-fc-vs-kelantan-red-warrior-fc-respect-krw-focus-on-3-points/",
   "source": "Selangor FC",
   "section": "Football",
+  "link": "https://selangorfc.com/match-preview-ls12-selangor-fc-vs-kelantan-red-warrior-fc-respect-krw-focus-on-3-points/",
   "published": "2027-01-01T21:04:00+08:00"
  },
  {
+  "title": "Wanita maut akibat serangan jantung ketika naiki permainan ‘Challenger’",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/wanita-maut-akibat-serangan-jantung-ketika-naiki-permainan-challenger",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T21:03:59+08:00"
+ },
+ {
   "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti — 22GB GPU still games like an RTX 5060, outguns RTX 5080 memory for larger AI models",
-  "link": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says",
   "published": "2027-01-01T21:00:00+08:00"
  },
  {
   "title": "What to expect at CES 2027",
-  "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
   "source": "The Verge",
   "section": "Tech",
+  "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
   "published": "2027-01-01T21:00:00+08:00"
  },
  {
   "title": "Meet the new tech laws of 2027",
-  "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
   "source": "The Verge",
   "section": "Tech",
+  "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
   "published": "2027-01-01T21:00:00+08:00"
  },
  {
   "title": "Man United’s mini-revival faces stiff Brighton test as Liverpool eye second spot",
-  "link": "https://www.malaymail.com/news/sports/2027/01/01/man-uniteds-mini-revival-faces-stiff-brighton-test-as-liverpool-eye-second-spot/249172",
   "source": "Malay Mail Sports",
   "section": "Football",
+  "link": "https://www.malaymail.com/news/sports/2027/01/01/man-uniteds-mini-revival-faces-stiff-brighton-test-as-liverpool-eye-second-spot/249172",
   "published": "2027-01-01T21:00:00+08:00"
  },
  {
   "title": "Asian Games medallists, take note: Nobody gets a free pass into Malaysia’s SEA Games karate squad",
-  "link": "https://www.malaymail.com/news/sports/2027/01/01/asian-games-medallists-take-note-nobody-gets-a-free-pass-into-malaysias-sea-games-karate-squad/249176",
   "source": "Malay Mail Sports",
   "section": "Football",
+  "link": "https://www.malaymail.com/news/sports/2027/01/01/asian-games-medallists-take-note-nobody-gets-a-free-pass-into-malaysias-sea-games-karate-squad/249176",
   "published": "2027-01-01T21:00:00+08:00"
  },
  {
   "title": "Strange prehistoric squid was the chunkiest of its kind",
-  "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
   "source": "Ars Technica",
   "section": "Tech",
+  "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
   "published": "2027-01-01T21:00:00+08:00"
  },
  {
+  "title": "Man found dead in lake near Putrajaya mosque",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/man-found-dead-in-lake-near-putrajaya-mosque",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-01T20:56:00+08:00"
+ },
+ {
   "title": "User details conning AI spambots out of about $960 in crypto after posing as their admin — bot said no three times before leaking its login key and later thanked the thief",
-  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief",
   "published": "2027-01-01T20:40:00+08:00"
  },
  {
   "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue — dealers fight back with bot-detection software",
-  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price",
   "published": "2027-01-01T20:20:00+08:00"
  },
  {
   "title": "UTeM students test negative for drugs following hostel raid",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/utem-students-test-negative-for-drugs-following-hostel-raid",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/utem-students-test-negative-for-drugs-following-hostel-raid",
   "published": "2027-01-01T20:06:00+08:00"
  },
  {
   "title": "3 pelajar UTeM negatif dadah selepas jalani saringan, kata polis",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/3-pelajar-utem-negatif-dadah-selepas-jalani-saringan-kata-polis",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/3-pelajar-utem-negatif-dadah-selepas-jalani-saringan-kata-polis",
   "published": "2027-01-01T20:03:07+08:00"
  },
  {
   "title": "Melaka police check UTeM hostel over drug claims, three students test negative",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/melaka-police-check-utem-hostel-over-drug-claims-three-students-test-negative/249213",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/melaka-police-check-utem-hostel-over-drug-claims-three-students-test-negative/249213",
   "published": "2027-01-01T20:02:00+08:00"
  },
  {
   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-  "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
   "source": "Ars Technica",
   "section": "Tech",
+  "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
   "published": "2027-01-01T20:00:59+08:00"
  },
  {
   "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans — $420 aluminum version is superior once a fan is added",
-  "link": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added",
   "published": "2027-01-01T20:00:00+08:00"
  },
  {
   "title": "BYD’s overseas car sales surge past 1.8 million for first time",
-  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/byd-overseas-car-sales-surge-past-1-8-million-for-first-time",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/byd-overseas-car-sales-surge-past-1-8-million-for-first-time",
   "published": "2027-01-01T19:48:00+08:00"
  },
  {
   "title": "Man believed to have fallen into lake near Putrajaya’s Masjid Besi found dead",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/man-believed-to-have-fallen-into-lake-near-putrajayas-masjid-besi-found-dead/249212",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/man-believed-to-have-fallen-into-lake-near-putrajayas-masjid-besi-found-dead/249212",
   "published": "2027-01-01T19:43:00+08:00"
  },
  {
   "title": "Tens of thousands join Gaza rally in Istanbul",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/tens-of-thousands-join-gaza-rally-in-istanbul",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/tens-of-thousands-join-gaza-rally-in-istanbul",
   "published": "2027-01-01T19:41:00+08:00"
  },
  {
   "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline — 48 MHz CPU, 150KB RAM, and 3.74 million weights packed under 1MB",
-  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
   "source": "Tom's Hardware",
   "section": "Hardware",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
   "published": "2027-01-01T19:40:00+08:00"
  },
  {
   "title": "Lelaki ditemui lemas berhampiran Masjid Besi",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/lelaki-ditemui-lemas-berhampiran-masjid-besi",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/lelaki-ditemui-lemas-berhampiran-masjid-besi",
   "published": "2027-01-01T19:35:37+08:00"
  },
  {
   "title": "Sabah to seek return of suspended direct flights as Visit Sabah Year 2027 begins, says STB chief",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/sabah-to-seek-return-of-suspended-direct-flights-as-visit-sabah-year-2027-begins-says-stb-chief/249211",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/sabah-to-seek-return-of-suspended-direct-flights-as-visit-sabah-year-2027-begins-says-stb-chief/249211",
   "published": "2027-01-01T19:32:00+08:00"
  },
  {
   "title": "BMW and Mercedes to recall 772,283 vehicles in China over safety defects",
-  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/bmw-and-mercedes-to-recall-772-283-vehicles-in-china",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/bmw-and-mercedes-to-recall-772-283-vehicles-in-china",
   "published": "2027-01-01T19:30:00+08:00"
  },
  {
   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
-  "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
   "published": "2027-01-01T19:30:00+08:00"
  },
  {
   "title": "Musa Aman leads tributes as Sam Mannan, forester who put Sabah on world map for sustainable forest management, dies at 69",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/musa-aman-leads-tributes-as-sam-mannan-forester-who-put-sabah-on-world-map-for-sustainable-forest-management-dies-at-69/249210",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/musa-aman-leads-tributes-as-sam-mannan-forester-who-put-sabah-on-world-map-for-sustainable-forest-management-dies-at-69/249210",
   "published": "2027-01-01T19:22:00+08:00"
  },
  {
   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-  "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
   "published": "2027-01-01T19:20:28+08:00"
  },
  {
   "title": "Anthropic vows review of data practices after privacy incidents",
-  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/anthropic-vows-review-of-data-practices-after-privacy-incidents",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/anthropic-vows-review-of-data-practices-after-privacy-incidents",
   "published": "2027-01-01T19:14:00+08:00"
  },
  {
   "title": "Lebih 4,000 doktor belum perbaharui sijil amalan tahunan, kata MMC",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/lebih-4-000-doktor-belum-perbaharui-sijil-amalan-tahunan-kata-mmc",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/lebih-4-000-doktor-belum-perbaharui-sijil-amalan-tahunan-kata-mmc",
   "published": "2027-01-01T18:46:41+08:00"
  },
  {
   "title": "Germany debates fireworks ban after two killed over New Year",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/germany-debates-ban-after-fireworks-kill-two-over-new-year",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/germany-debates-ban-after-fireworks-kill-two-over-new-year",
   "published": "2027-01-01T18:42:00+08:00"
  },
  {
   "title": "Over 4,000 doctors fail to renew practising certs, says medical council",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/over-4-000-doctors-fail-to-renew-practising-certs-says-medical-council",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/over-4-000-doctors-fail-to-renew-practising-certs-says-medical-council",
   "published": "2027-01-01T18:40:00+08:00"
  },
  {
   "title": "Pope warns against ‘worship of power’ in New Year homily",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/pope-warns-against-worship-of-power-in-new-year-homily",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/pope-warns-against-worship-of-power-in-new-year-homily",
   "published": "2027-01-01T18:36:00+08:00"
  },
  {
   "title": "5 more nabbed in Tawau over RMAF-linked drug probe",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/5-more-nabbed-in-tawau-over-rmaf-linked-drug-probe",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/5-more-nabbed-in-tawau-over-rmaf-linked-drug-probe",
   "published": "2027-01-01T18:35:00+08:00"
  },
  {
   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-  "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
   "published": "2027-01-01T18:32:44+08:00"
  },
  {
   "title": "‘We thought he had stopped for dinner’: Johor military officer killed with two sons had shared live location on WhatsApp, family says",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/we-thought-he-had-stopped-for-dinner-johor-military-officer-killed-with-two-sons-had-shared-live-location-on-whatsapp-family-says/249206",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/we-thought-he-had-stopped-for-dinner-johor-military-officer-killed-with-two-sons-had-shared-live-location-on-whatsapp-family-says/249206",
   "published": "2027-01-01T18:29:00+08:00"
  },
  {
   "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/britain-first-in-europe-to-enforce-generational-tobacco-sales-ban",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/britain-first-in-europe-to-enforce-generational-tobacco-sales-ban",
   "published": "2027-01-01T18:29:00+08:00"
  },
  {
   "title": "Doctors from Kota Belud sent to Tuaran Hospital to cover shortage",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/doctors-from-kota-belud-sent-to-tuaran-hospital-to-cover-shortage",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/doctors-from-kota-belud-sent-to-tuaran-hospital-to-cover-shortage",
   "published": "2027-01-01T18:25:00+08:00"
  },
  {
   "title": "Five suspects, including Indonesian, remanded in Tawau until Jan 7 over drug syndicate using RMAF assets",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/five-suspects-including-indonesian-remanded-in-tawau-until-jan-7-over-drug-syndicate-using-rmaf-assets/249205",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/five-suspects-including-indonesian-remanded-in-tawau-until-jan-7-over-drug-syndicate-using-rmaf-assets/249205",
   "published": "2027-01-01T18:15:00+08:00"
  },
  {
   "title": "Saudi Arabia records first drop in executions since 2020",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/saudi-arabia-records-first-drop-in-executions-since-2020",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/saudi-arabia-records-first-drop-in-executions-since-2020",
   "published": "2027-01-01T18:15:00+08:00"
  },
  {
   "title": "Kerajaan Melaka harap isu UTeM diselesaikan secara baik",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/kerajaan-melaka-harap-isu-utem-diselesaikan-secara-baik",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/kerajaan-melaka-harap-isu-utem-diselesaikan-secara-baik",
   "published": "2027-01-01T18:07:22+08:00"
  },
  {
   "title": "Iran denies US claim it provided military aid to Cuba",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/iran-denies-us-claim-it-provided-military-aid-to-cuba",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/iran-denies-us-claim-it-provided-military-aid-to-cuba",
   "published": "2027-01-01T18:06:00+08:00"
  },
  {
   "title": "Malaysia begins under-16 age checks on Facebook, Instagram, TikTok and YouTube; existing accounts by March 31",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-begins-under-16-age-checks-on-facebook-instagram-tiktok-and-youtube-existing-accounts-by-march-31/249204",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-begins-under-16-age-checks-on-facebook-instagram-tiktok-and-youtube-existing-accounts-by-march-31/249204",
   "published": "2027-01-01T17:59:00+08:00"
  },
  {
   "title": "China court declares Evergrande’s main property unit bankrupt",
-  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/china-court-declares-main-evergrande-property-unit-bankrupt",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/china-court-declares-main-evergrande-property-unit-bankrupt",
   "published": "2027-01-01T17:55:00+08:00"
  },
  {
   "title": "Perak flood situation fully recovered, Pahang sees 18 still at relief centre",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/perak-flood-situation-fully-recovered-pahang-sees-18-still-at-relief-centre/249203",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/perak-flood-situation-fully-recovered-pahang-sees-18-still-at-relief-centre/249203",
   "published": "2027-01-01T17:45:00+08:00"
  },
  {
   "title": "5 lagi direman berkait sindiket edar dadah guna aset TUDM",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/5-lagi-direman-berkait-sindiket-edar-dadah-guna-aset-tudm",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/5-lagi-direman-berkait-sindiket-edar-dadah-guna-aset-tudm",
   "published": "2027-01-01T17:40:00+08:00"
  },
  {
   "title": "Melaka govt hopes for resolution to UTeM controversy",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/melaka-govt-hopes-for-resolution-to-utem-controversy",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/melaka-govt-hopes-for-resolution-to-utem-controversy",
   "published": "2027-01-01T17:37:00+08:00"
  },
  {
   "title": "AI chip boom drives South Korea’s exports to 53-year high",
-  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/ai-chip-boom-drives-south-korea-exports-to-53-year-high",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/ai-chip-boom-drives-south-korea-exports-to-53-year-high",
   "published": "2027-01-01T17:17:00+08:00"
  },
  {
   "title": "Stranded Malaysians in Kashmir begin returning home",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/stranded-malaysians-in-kashmir-begin-returning-home",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/stranded-malaysians-in-kashmir-begin-returning-home",
   "published": "2027-01-01T17:04:00+08:00"
  },
  {
   "title": "Malaysia to intensify anti-scam drive as losses reach RM1.73b",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-to-intensify-anti-scam-drive-as-losses-reach-rm173b/249198",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-to-intensify-anti-scam-drive-as-losses-reach-rm173b/249198",
   "published": "2027-01-01T16:56:00+08:00"
  },
  {
   "title": "Raul Castro says Cuba can ‘overcome all obstacles’ after US attack",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-after-us-attack",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-after-us-attack",
   "published": "2027-01-01T16:48:00+08:00"
  },
  {
   "title": "4 maut, 13 hilang dalam banjir di Sulawesi",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2027/01/01/4-maut-13-hilang-dalam-banjir-di-sulawesi",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2027/01/01/4-maut-13-hilang-dalam-banjir-di-sulawesi",
   "published": "2027-01-01T16:43:12+08:00"
  },
  {
   "title": "China stresses safety, vows to counter foreign curbs in AI bill",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/china-stresses-safety-vows-to-counter-foreign-curbs-in-ai-bill",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/china-stresses-safety-vows-to-counter-foreign-curbs-in-ai-bill",
   "published": "2027-01-01T16:38:00+08:00"
  },
  {
   "title": "PAS mahu lihat kebijaksanaan Umno tangani kemelut, kata Hadi",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/pas-mahu-lihat-kebijaksanaan-umno-tangani-kemelut-kata-hadi",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/pas-mahu-lihat-kebijaksanaan-umno-tangani-kemelut-kata-hadi",
   "published": "2027-01-01T16:37:00+08:00"
  },
  {
   "title": "Kerajaan P Pinang salur bantuan segera mangsa kebakaran Kampung Makam",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/kerajaan-p-pinang-salur-bantuan-segera-mangsa-kebakaran-kampung-makam",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/kerajaan-p-pinang-salur-bantuan-segera-mangsa-kebakaran-kampung-makam",
   "published": "2027-01-01T16:34:02+08:00"
  },
  {
   "title": "Using military planes to smuggle drugs? Two RMAF officers remanded by MACC",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/using-military-planes-to-smuggle-drugs-two-rmaf-officers-remanded-by-macc/249195",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/using-military-planes-to-smuggle-drugs-two-rmaf-officers-remanded-by-macc/249195",
   "published": "2027-01-01T16:24:00+08:00"
  },
  {
   "title": "Polis kenal pasti projek perumahan di Kelantan berkait skim pelaburan emas",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/polis-kenal-pasti-projek-perumahan-di-kelantan-berkait-skim-pelaburan-emas",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/polis-kenal-pasti-projek-perumahan-di-kelantan-berkait-skim-pelaburan-emas",
   "published": "2027-01-01T16:23:46+08:00"
  },
  {
   "title": "Lagarde enters 2027 with inflation still far from ECB’s 2% goal",
-  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/lagarde-enters-2027-with-inflation-still-far-from-ecb-s-2-goal",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/lagarde-enters-2027-with-inflation-still-far-from-ecb-s-2-goal",
   "published": "2027-01-01T16:18:00+08:00"
  },
  {
   "title": "Penang govt provides RM500 each to families affected by Kg Makam blaze",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/penang-govt-provides-rm500-each-to-families-affected-by-kg-makam-blaze",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/penang-govt-provides-rm500-each-to-families-affected-by-kg-makam-blaze",
   "published": "2027-01-01T16:10:00+08:00"
  },
  {
   "title": "Wet New Year’s Day: Lightning, heavy downpours expected across parts of 10 states, federal territories until 6pm",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/wet-new-years-day-lightning-heavy-downpours-expected-across-parts-of-10-states-federal-territories-until-6pm/249193",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/wet-new-years-day-lightning-heavy-downpours-expected-across-parts-of-10-states-federal-territories-until-6pm/249193",
   "published": "2027-01-01T16:07:00+08:00"
  },
  {
   "title": "Ukraine army says six civilians killed amid Russian truce violations",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/ukraine-army-says-six-civilians-killed-during-truce-in-russian-violations",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/ukraine-army-says-six-civilians-killed-during-truce-in-russian-violations",
   "published": "2027-01-01T16:05:00+08:00"
  },
  {
   "title": "Cops identify Kelantan housing project with links to gold investment scam",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/cops-identify-kelantan-housing-project-with-links-to-gold-investment-scam",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/cops-identify-kelantan-housing-project-with-links-to-gold-investment-scam",
   "published": "2027-01-01T15:51:00+08:00"
  },
  {
   "title": "Tour bus skids and overturns on Jalan Batang Kali-Genting Highlands, killing woman and trapping three",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/tour-bus-skids-and-overturns-on-jalan-batang-kali-genting-highlands-killing-woman-and-trapping-three/249192",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/tour-bus-skids-and-overturns-on-jalan-batang-kali-genting-highlands-killing-woman-and-trapping-three/249192",
   "published": "2027-01-01T15:47:00+08:00"
  },
  {
   "title": "Indian Kashmir avalanche toll at 31, at least 26 missing",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/indian-kashmir-avalanche-toll-at-31-at-least-26-missing",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/01/indian-kashmir-avalanche-toll-at-31-at-least-26-missing",
   "published": "2027-01-01T15:37:00+08:00"
  },
  {
   "title": "Abang Johari: Jobs, better livelihoods top Sarawak’s 2027 priorities under 2030 development plan",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/abang-johari-jobs-better-livelihoods-top-sarawaks-2027-priorities-under-2030-development-plan/249190",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/abang-johari-jobs-better-livelihoods-top-sarawaks-2027-priorities-under-2030-development-plan/249190",
   "published": "2027-01-01T15:34:00+08:00"
  },
  {
   "title": "Gambling hub Macau records slowest post-Covid growth",
-  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/macau-gambling-hub-records-slowest-post-covid-growth",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/macau-gambling-hub-records-slowest-post-covid-growth",
   "published": "2027-01-01T15:28:00+08:00"
  },
  {
   "title": "2 more RMAF officers remanded over alleged bribery in drug trafficking case",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/2-more-rmaf-officers-remanded-over-alleged-bribery-in-drug-trafficking-case",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/2-more-rmaf-officers-remanded-over-alleged-bribery-in-drug-trafficking-case",
   "published": "2027-01-01T15:24:00+08:00"
  },
  {
   "title": "Anwar minta ibu bapa fokus persiapan persekolahan anak",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/anwar-minta-ibu-bapa-fokus-persiapan-persekolahan-anak",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/anwar-minta-ibu-bapa-fokus-persiapan-persekolahan-anak",
   "published": "2027-01-01T15:24:00+08:00"
  },
  {
   "title": "PAS focused on polls with Umno despite Cabinet developments",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/pas-focused-on-polls-with-umno-despite-cabinet-developments",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/pas-focused-on-polls-with-umno-despite-cabinet-developments",
   "published": "2027-01-01T15:20:00+08:00"
  },
  {
   "title": "Shelton seeks to take 2026 momentum forward",
-  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/01/shelton-seeks-to-take-2026-momentum-forward",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/01/shelton-seeks-to-take-2026-momentum-forward",
   "published": "2027-01-01T15:19:00+08:00"
  },
  {
   "title": "Anwar tells parents to get children ready for school and ‘leave the rest to me’",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/anwar-tells-parents-to-get-children-ready-for-school-and-leave-the-rest-to-me/249187",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/anwar-tells-parents-to-get-children-ready-for-school-and-leave-the-rest-to-me/249187",
   "published": "2027-01-01T15:17:00+08:00"
  },
  {
   "title": "Gauff confident off-season tweaks to game ‘will pay off’ at Slams",
-  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/01/gauff-confident-off-season-tweaks-to-game-will-pay-off-at-slams",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/01/gauff-confident-off-season-tweaks-to-game-will-pay-off-at-slams",
   "published": "2027-01-01T15:14:00+08:00"
  },
  {
   "title": "Wanita maut bas persiaran terbalik di Jalan Batang Kali-Genting Highlands",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/wanita-maut-bas-persiaran-terbalik-berhampiran-genting-highlands",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/wanita-maut-bas-persiaran-terbalik-berhampiran-genting-highlands",
   "published": "2027-01-01T15:14:00+08:00"
  },
  {
   "title": "2 lagi pegawai tentera udara direman berkait kes rasuah sindiket penyeludupan",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/2-pegawai-tentera-udara-ditahan-disyaki-terima-wang-sindiket-penyeludupan",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/2-pegawai-tentera-udara-ditahan-disyaki-terima-wang-sindiket-penyeludupan",
   "published": "2027-01-01T15:07:00+08:00"
  },
  {
   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-  "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
   "published": "2027-01-01T15:02:29+08:00"
  },
  {
   "title": "Negeri Sembilan sees 70.8pc jump in visitors to over 34 million in 2026, beating 25 million target, says exco",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/negeri-sembilan-sees-708pc-jump-in-visitors-to-over-34-million-in-2026-beating-25-million-target-says-exco/249183",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/negeri-sembilan-sees-708pc-jump-in-visitors-to-over-34-million-in-2026-beating-25-million-target-says-exco/249183",
   "published": "2027-01-01T14:59:00+08:00"
  },
  {
   "title": "Woman killed in tour bus crash along Batang Kali-Genting Highlands road",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/woman-killed-in-tour-bus-crash-near-genting-highlands",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/woman-killed-in-tour-bus-crash-near-genting-highlands",
   "published": "2027-01-01T14:59:00+08:00"
  },
  {
   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-  "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
   "published": "2027-01-01T14:54:38+08:00"
  },
  {
   "title": "'Step down if unable to handle problems' - PAS mulls no-confidence motion",
-  "link": "https://www.malaysiakini.com/news/917573-step-down-if-unable-to-handle-problems-pas-mulls-no-confidence-motion",
   "source": "Malaysiakini",
   "section": "Malaysia",
+  "link": "https://www.malaysiakini.com/news/917573-step-down-if-unable-to-handle-problems-pas-mulls-no-confidence-motion",
   "published": "2027-01-01T14:30:00+08:00"
  },
  {
   "title": "Beijing ikrar tindakan balas selepas larangan jual kereta China di AS",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2027/01/01/beijing-ikrar-tindakan-balas-selepas-larangan-jual-kereta-china-di-as",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2027/01/01/beijing-ikrar-tindakan-balas-selepas-larangan-jual-kereta-china-di-as",
   "published": "2027-01-01T14:16:30+08:00"
  },
  {
   "title": "2 rakyat Malaysia hilang di Nepal dikenal pasti menerusi padanan DNA",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/2-rakyat-malaysia-hilang-di-nepal-dikenal-pasti-menerusi-padanan-dna",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/2-rakyat-malaysia-hilang-di-nepal-dikenal-pasti-menerusi-padanan-dna",
   "published": "2027-01-01T14:12:29+08:00"
  },
  {
   "title": "S'gor MB race: Anwar has sent candidate's name to palace, says Amirudin",
-  "link": "https://www.malaysiakini.com/news/917571-sgor-mb-race-anwar-has-sent-candidates-name-to-palace-says-amirudin",
   "source": "Malaysiakini",
   "section": "Malaysia",
+  "link": "https://www.malaysiakini.com/news/917571-sgor-mb-race-anwar-has-sent-candidates-name-to-palace-says-amirudin",
   "published": "2027-01-01T14:02:45+08:00"
  },
  {
   "title": "Anwar has submitted name of Selangor MB candidate to sultan, says Amirudin",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/anwar-has-submitted-name-of-selangor-mb-candidate-to-sultan-says-amirudin",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/anwar-has-submitted-name-of-selangor-mb-candidate-to-sultan-says-amirudin",
   "published": "2027-01-01T14:02:00+08:00"
  },
  {
   "title": "Rapid KL rekod 1.63 juta perjalanan penumpang pada ambang tahun baharu",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/rapid-kl-rekod-1-63-juta-perjalanan-penumpang-pada-ambang-tahun-baharu",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/rapid-kl-rekod-1-63-juta-perjalanan-penumpang-pada-ambang-tahun-baharu",
   "published": "2027-01-01T13:49:04+08:00"
  },
  {
   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-  "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
   "published": "2027-01-01T13:47:13+08:00"
  },
  {
   "title": "Mboko says ‘knee fine’ as she readies for comeback in Perth",
-  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/01/mboko-says-knee-fine-as-she-readies-for-comeback-in-perth",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/01/mboko-says-knee-fine-as-she-readies-for-comeback-in-perth",
   "published": "2027-01-01T13:47:00+08:00"
  },
  {
   "title": "DNA of 2 missing Malaysians matched in Nepal, says group",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/dna-of-2-missing-malaysians-matched-in-nepal-says-group",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/01/dna-of-2-missing-malaysians-matched-in-nepal-says-group",
   "published": "2027-01-01T13:46:06+08:00"
  },
  {
   "title": "Kerajaan digesa tamat sistem doktor kontrak tahun ini",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/kerajaan-digesa-tamat-sistem-doktor-kontrak-tahun-ini",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/kerajaan-digesa-tamat-sistem-doktor-kontrak-tahun-ini",
   "published": "2027-01-01T13:42:13+08:00"
  },
  {
   "title": "Who will be the next Selangor MB? Amirudin speaks on successor and pending projects",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/who-will-be-the-next-selangor-mb-amirudin-speaks-on-successor-and-pending-projects/249173",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/who-will-be-the-next-selangor-mb-amirudin-speaks-on-successor-and-pending-projects/249173",
   "published": "2027-01-01T13:41:00+08:00"
  },
  {
   "title": "Beijing vows ‘countermeasures’ after US bans Chinese car sales",
-  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/beijing-vows-countermeasures-after-us-bans-chinese-car-sales",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/01/beijing-vows-countermeasures-after-us-bans-chinese-car-sales",
   "published": "2027-01-01T13:35:55+08:00"
  },
  {
   "title": "Put away egos and heed King’s decree on stability, analyst tells politicians",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/put-away-egos-and-heed-kings-decree-on-stability-analyst-tells-politicians/249171",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/put-away-egos-and-heed-kings-decree-on-stability-analyst-tells-politicians/249171",
   "published": "2027-01-01T13:32:00+08:00"
  },
  {
   "title": "King and Queen express grief over death of military officer and two sons in Johor",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/king-and-queen-express-grief-over-death-of-military-officer-and-two-sons-in-johor/249169",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/king-and-queen-express-grief-over-death-of-military-officer-and-two-sons-in-johor/249169",
   "published": "2027-01-01T13:25:00+08:00"
  },
  {
   "title": "Nearly four times the limit: Four arrested for drink-driving in Klang New Year blitz",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/nearly-four-times-the-limit-four-arrested-for-drink-driving-in-klang-new-year-blitz/249167",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/nearly-four-times-the-limit-four-arrested-for-drink-driving-in-klang-new-year-blitz/249167",
   "published": "2027-01-01T13:09:00+08:00"
  },
  {
   "title": "Beng Hock: UN experts seek clarity on murder probe, group accuses govt of sidestepping",
-  "link": "https://www.malaysiakini.com/news/917569-beng-hock-un-experts-seek-clarity-on-murder-probe-group-accuses-govt-of-sidestepping",
   "source": "Malaysiakini",
   "section": "Malaysia",
+  "link": "https://www.malaysiakini.com/news/917569-beng-hock-un-experts-seek-clarity-on-murder-probe-group-accuses-govt-of-sidestepping",
   "published": "2027-01-01T12:44:42+08:00"
  },
  {
   "title": "One Slam away from her childhood dream, Swiatek eyes elusive Australian Open crown",
-  "link": "https://www.malaymail.com/news/sports/2027/01/01/one-slam-away-from-her-childhood-dream-swiatek-eyes-elusive-australian-open-crown/249163",
   "source": "Malay Mail Sports",
   "section": "Football",
+  "link": "https://www.malaymail.com/news/sports/2027/01/01/one-slam-away-from-her-childhood-dream-swiatek-eyes-elusive-australian-open-crown/249163",
   "published": "2027-01-01T12:27:00+08:00"
  },
  {
   "title": "TNB electricity bills: AFA surcharge for households drops to 3.24 sen/kWh, lowest since June 2026",
-  "link": "https://soyacincau.com/2027/01/01/tnb-electricity-bills-2027-afa-new-structure-household-domestic-rate/",
   "source": "SoyaCincau",
   "section": "Tech",
+  "link": "https://soyacincau.com/2027/01/01/tnb-electricity-bills-2027-afa-new-structure-household-domestic-rate/",
   "published": "2027-01-01T11:56:30+08:00"
  },
  {
   "title": "Farewell Jabatan Perangkaan: DOSM adopts new Malay name Jabatan Statistik Malaysia",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/farewell-jabatan-perangkaan-dosm-adopts-new-malay-name-jabatan-statistik-malaysia/249159",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/farewell-jabatan-perangkaan-dosm-adopts-new-malay-name-jabatan-statistik-malaysia/249159",
   "published": "2027-01-01T11:40:00+08:00"
  },
  {
   "title": "Utem raid: Deputy minister decries intimidation, varsity cites drug report",
-  "link": "https://www.malaysiakini.com/news/917566-utem-raid-deputy-minister-decries-intimidation-varsity-cites-drug-report",
   "source": "Malaysiakini",
   "section": "Malaysia",
+  "link": "https://www.malaysiakini.com/news/917566-utem-raid-deputy-minister-decries-intimidation-varsity-cites-drug-report",
   "published": "2027-01-01T11:33:50+08:00"
  },
  {
   "title": "New Cybercrimes Act kicks in: IGP says police better equipped against AI fraud and digital threats",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/new-cybercrimes-act-kicks-in-igp-says-police-better-equipped-against-ai-fraud-and-digital-threats/249158",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/01/new-cybercrimes-act-kicks-in-igp-says-police-better-equipped-against-ai-fraud-and-digital-threats/249158",
   "published": "2027-01-01T11:33:00+08:00"
  },
  {
