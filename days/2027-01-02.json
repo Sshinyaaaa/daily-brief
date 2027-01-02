@@ -1,415 +1,1157 @@
 [
  {
-  "title": "Police probe possible political funding in Devid Udin’s RMAF-linked drug trafficking case",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/police-probe-possible-political-funding-in-devid-udins-rmaf-linked-drug-trafficking-case/249255",
+  "title": "Akmal takes on 3 Harapan lawmakers, claims they also posted botched Jalur Gemilang graphics",
+  "link": "https://www.malaysiakini.com/news/917619-akmal-takes-on-3-harapan-lawmakers-claims-they-also-posted-botched-jalur-gemilang-graphics",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2027-01-02T19:36:21+08:00"
+ },
+ {
+  "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen more times",
+  "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2027-01-02T19:30:00+08:00"
+ },
+ {
+  "title": "Malaysia Airlines cancels Jeddah and Madinah flights through Jan 5, Doha through Jan 8",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/malaysia-airlines-cancels-jeddah-and-madinah-flights-through-jan-5-doha-through-jan-8/249336",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "published": "2027-01-02T19:23:00+08:00"
+ },
+ {
+  "title": "Polis P Pinang nafi video tular anggota dikepung orang awam",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/polis-p-pinang-nafi-video-tular-anggota-dikepung-orang-awam",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T19:21:25+08:00"
+ },
+ {
+  "title": "CAAM issues alert to Malaysian flight operators over Mideast risks",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/caam-issues-alert-to-malaysian-flight-operators-over-mideast-risks",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T19:11:00+08:00"
+ },
+ {
+  "title": "UAE condemns ‘unprovoked’ Iranian attacks after 1 killed",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/uae-condemns-unprovoked-iranian-attacks-after-1-killed",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T19:07:00+08:00"
+ },
+ {
+  "title": "Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-rot in Motorola 68000 CPU code — Claude helps fix Linux code for Sun-3, Macintosh, and Palm Pilot with SMP support",
+  "link": "https://www.tomshardware.com/software/linux/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cleaning-up-bit-rot-in-motorola-68000-cpu-code-claude-helps-fix-linux-code-for-sun-3-macintosh-and-palm-pilot-with-smp-support",
+  "source": "Tom's Hardware",
+  "section": "Hardware",
+  "published": "2027-01-02T19:00:00+08:00"
+ },
+ {
+  "title": "CAAM warns of West Asia airspace dangers as Malaysia Airlines cancels Gulf flights",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/caam-warns-of-west-asia-airspace-dangers-as-malaysia-airlines-cancels-gulf-flights/249333",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T19:00:00+08:00"
+ },
+ {
+  "title": "Kumpulan buruh gesa Anwar campur tangan pemecatan 5 kakitangan UTeM",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/kumpulan-buruh-gesa-anwar-campur-tangan-pemecatan-5-kakitangan-utem",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T18:57:00+08:00"
+ },
+ {
+  "title": "Iran confirms senior official Ali Bagheri killed in US-Israeli strikes",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/iran-confirms-senior-official-ali-bagheri-killed-in-us-israeli-strikes",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T18:51:00+08:00"
+ },
+ {
+  "title": "Indian troops search for survivors after deadly Kashmir avalanches",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/indian-troops-search-for-survivors-after-deadly-kashmir-avalanches",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T18:34:00+08:00"
+ },
+ {
+  "title": "Labour group urges Anwar to intervene over dismissal of 5 UTeM staff",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/labour-group-urges-anwar-to-intervene-over-dismissal-of-5-utem-staff",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T18:30:00+08:00"
+ },
+ {
+  "title": "Wawasan mahu tanding 2 kerusi parlimen, 2 DUN milik Bersatu di Pahang",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/wawasan-mahu-tanding-2-kerusi-parlimen-2-dun-milik-bersatu-di-pahang",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T18:17:00+08:00"
+ },
+ {
+  "title": "US-Israel strikes on Iran: MAHB issues travel advisory as flights disrupted",
+  "link": "https://www.malaysiakini.com/news/917615-us-israel-strikes-on-iran-mahb-issues-travel-advisory-as-flights-disrupted",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2027-01-02T18:12:56+08:00"
+ },
+ {
+  "title": "‘Tennis never stops’: World No. 1 Rybakina says she still needs to ‘keep on going’ as she targets Australian Open defence",
+  "link": "https://www.malaymail.com/news/sports/2027/01/02/tennis-never-stops-world-no-1-rybakina-says-she-still-needs-to-keep-on-going-as-she-targets-australian-open-defence/249329",
+  "source": "Malay Mail Sports",
+  "section": "Football",
+  "published": "2027-01-02T18:09:00+08:00"
+ },
+ {
+  "title": "Wawasan eyes 2 parliamentary, 2 state seats in Pahang at GE16",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/wawasan-eyes-2-parliamentary-2-state-seats-in-pahang-at-ge16",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T18:06:00+08:00"
+ },
+ {
+  "title": "Indian PM calls for restraint as Middle East tensions escalate",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/indian-pm-calls-for-restraint-as-middle-east-tensions-escalate",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T18:04:29+08:00"
+ },
+ {
+  "title": "Stay alert, shelter if warned, Malaysian missions tell citizens in UAE",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/stay-alert-shelter-if-warned-malaysian-missions-tell-citizens-in-uae/249328",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T18:00:00+08:00"
+ },
+ {
+  "title": "Peru declares 60-day state of emergency over El Nino heavy rains",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/peru-declares-60-day-state-of-emergency-over-el-nino-heavy-rains",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T17:49:21+08:00"
+ },
+ {
+  "title": "UN warns Afghan children face deepening food crisis in 2027",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/un-warns-food-crisis-to-affect-millions-of-afghan-children-in-2027",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T17:33:35+08:00"
+ },
+ {
+  "title": "Eatery owner remanded after spat over fried rice",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/eatery-owner-remanded-after-spat-over-fried-rice",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T17:21:00+08:00"
+ },
+ {
+  "title": "Wisma Putra assisting families of two Malaysians confirmed dead after Nepal disaster",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/wisma-putra-assisting-families-of-two-malaysians-confirmed-dead-after-nepal-disaster/249326",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T17:17:00+08:00"
+ },
+ {
+  "title": "Umno still firmly behind Zahid, says ulama council leader",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/umno-leaders-still-firmly-behind-zahid-says-ulama-council-leader",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T17:15:00+08:00"
+ },
+ {
+  "title": "Iran’s president says response to US-Israeli attacks will be ‘crushing’",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/iran-s-president-says-response-to-us-israeli-attacks-will-be-crushing",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T17:11:31+08:00"
+ },
+ {
+  "title": "Pemilik restoran direman kasari pelangan kritik makanan di ‘live’ TikTok",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/pemilik-restoran-direman-kasari-pelangan-kritik-makanan-di-live-tiktok",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T17:07:53+08:00"
+ },
+ {
+  "title": "Iran sasar 7 negara selepas serangan AS-Israel",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2027/01/02/iran-sasar-7-negara-selepas-serangan-as-israel",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T17:00:51+08:00"
+ },
+ {
+  "title": "Taiwan’s vice-president makes rare visit to Austria",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/taiwan-s-vice-president-makes-rare-visit-to-austria",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T16:58:53+08:00"
+ },
+ {
+  "title": "Viral video shows officer managing accident scene, not being surrounded by crowd, say Penang police",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/viral-video-shows-officer-managing-accident-scene-not-being-surrounded-by-crowd-say-penang-police/249322",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T16:50:00+08:00"
+ },
+ {
+  "title": "Malacca govt keeping close eye on Utem crisis, but giving federal authorities space to act",
+  "link": "https://www.malaysiakini.com/news/917609-malacca-govt-keeping-close-eye-on-utem-crisis-but-giving-federal-authorities-space-to-act",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2027-01-02T16:47:22+08:00"
+ },
+ {
+  "title": "Staff shortages, traffic arrangements behind long queues at Malaysia-Brunei border, says Sarawak minister",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/staff-shortages-traffic-arrangements-behind-long-queues-at-malaysia-brunei-border-says-sarawak-minister/249320",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T16:42:00+08:00"
+ },
+ {
+  "title": "PAS’s no-confidence motion against Anwar could backfire, says analyst",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/pas-no-confidence-motion-against-anwar-could-backfire-says-analyst",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T16:37:00+08:00"
+ },
+ {
+  "title": "Jalur Gemilang gaffe: Cops to summon Akmal soon",
+  "link": "https://www.malaysiakini.com/news/917606-jalur-gemilang-gaffe-cops-to-summon-akmal-soon",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2027-01-02T16:29:34+08:00"
+ },
+ {
+  "title": "Iran will defend itself against US attacks with full force, says Araghchi",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/iran-will-defend-itself-against-us-attacks-with-full-force-says-araghchi",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T16:26:00+08:00"
+ },
+ {
+  "title": "Iran targets at least 7 countries in retaliation for renewed US-Israeli strikes",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T16:20:00+08:00"
+ },
+ {
+  "title": "Malaysians in Jordan urged to remain calm, cut back on non-essential travel amid regional tensions",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/malaysians-in-jordan-urged-to-remain-calm-cut-back-on-non-essential-travel-amid-regional-tensions/249319",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T16:18:00+08:00"
+ },
+ {
+  "title": "Pemimpin Umno tepis dakwaan pengaruh Zahid semakin lemah",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/pemimpin-umno-tepis-dakwaan-pengaruh-zahid-semakin-lemah-2",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T16:15:00+08:00"
+ },
+ {
+  "title": "New Year’s Day fire puts redevelopment of George Town’s historic Kampung Makam back on the table",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/new-years-day-fire-puts-redevelopment-of-george-towns-historic-kampung-makam-back-on-the-table/249318",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T16:13:00+08:00"
+ },
+ {
+  "title": "Tawau businessman latest to be remanded in RMAF drug smuggling probe",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/tawau-businessman-latest-to-be-remanded-in-rmaf-drug-smuggling-probe",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T16:12:00+08:00"
+ },
+ {
+  "title": "US Democrats vow to end war on Iran",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/us-democrats-vow-to-end-war-on-iran",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T16:08:40+08:00"
+ },
+ {
+  "title": "Penang govt to look into possibility of redeveloping Kampung Markam",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/penang-govt-to-look-into-possibility-of-redeveloping-kampung-markam",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T16:00:00+08:00"
+ },
+ {
+  "title": "EU and Indonesia reduce trade barriers",
+  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/02/eu-and-indonesia-reduce-trade-barriers",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T16:00:00+08:00"
+ },
+ {
+  "title": "RMAF drug trafficking probe widens, another businessman remanded for six days in Tawau",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/rmaf-drug-trafficking-probe-widens-another-businessman-remanded-for-six-days-in-tawau/249314",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:51:00+08:00"
+ },
+ {
+  "title": "Real exhibition, altered poster — Negeri Sembilan museum disowns viral ‘Firaun Raja Yang Zalim’ artwork",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/real-exhibition-altered-poster-negeri-sembilan-museum-disowns-viral-firaun-raja-yang-zalim-artwork/249315",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:51:00+08:00"
+ },
+ {
+  "title": "Pelabuhan Klang catat rekod kendali 16.08 juta TEU pada 2026",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/pelabuhan-klang-catat-rekod-kendali-16-08-juta-teu-pada-2026",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:49:24+08:00"
+ },
+ {
+  "title": "Miri cops seize 10 motorcycles, issue 32 summonses in New Year’s Eve crackdown on illegal racing",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/miri-cops-seize-10-motorcycles-issue-32-summonses-in-new-years-eve-crackdown-on-illegal-racing/249312",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:46:00+08:00"
+ },
+ {
+  "title": "Port Klang annual container throughput breaches 16m mark, first time in history",
+  "link": "https://www.malaysiakini.com/news/917603-port-klang-annual-container-throughput-breaches-16m-mark-first-time-in-history",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:42:57+08:00"
+ },
+ {
+  "title": "Kemalangan, kenderaan rosak punca beberapa lebuh raya utama sesak",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/kemalangan-kenderaan-rosak-punca-beberapa-lebuh-raya-utama-sesak",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:38:00+08:00"
+ },
+ {
+  "title": "Fish nearly ready for market lost to floods, leaving Dungun farmers RM88,000 out of pocket",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/fish-nearly-ready-for-market-lost-to-floods-leaving-dungun-farmers-rm88000-out-of-pocket/249310",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:37:00+08:00"
+ },
+ {
+  "title": "Port Klang surpasses 16mil TEU mark for first time",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/port-klang-surpasses-16mil-teu-mark-for-first-time",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:35:00+08:00"
+ },
+ {
+  "title": "China mulls AI rules to stop ‘extreme risks’",
+  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/02/china-mulls-ai-rules-to-stop-extreme-risks",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:33:25+08:00"
+ },
+ {
+  "title": "A lesson in success: Social media stars Khairul Aming and Sofyank feature in 2027 Form One Bahasa Melayu textbook",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/a-lesson-in-success-social-media-stars-khairul-aming-and-sofyank-feature-in-2027-form-one-bahasa-melayu-textbook/249309",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:32:00+08:00"
+ },
+ {
+  "title": "Hasrat PAS cabar Anwar di Parlimen boleh makan diri, kata penganalisis",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/hasrat-pas-cabar-anwar-di-parlimen-boleh-makan-diri-kata-penganalisis",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:30:00+08:00"
+ },
+ {
+  "title": "Bekas Ahli Parlimen mahu pakar PBB sertai siasatan baharu kematian Teoh Beng Hock",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/bekas-ahli-parlimen-mahu-pakar-pbb-sertai-siasatan-baharu-kematian-teoh-beng-hock",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:28:34+08:00"
+ },
+ {
+  "title": "Accidents, breakdowns cause congestion on major highways",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/accidents-breakdowns-cause-congestion-on-major-highways",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:22:00+08:00"
+ },
+ {
+  "title": "Vocal critic of Jalur Gemilang blunders, Dr Akmal now faces police questioning over his own flag gaffe",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/vocal-critic-of-jalur-gemilang-blunders-dr-akmal-now-faces-police-questioning-over-his-own-flag-gaffe/249306",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:15:00+08:00"
+ },
+ {
+  "title": "Ex-MP wants UN experts to join fresh probe into Teoh Beng Hock’s death",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/ex-mp-wants-un-experts-to-join-fresh-probe-into-teoh-beng-hock-s-death",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:14:00+08:00"
+ },
+ {
+  "title": "Sabalenka targets Grand Slam return in 2027, aims for ‘more control’ after hiring Federer’s former coach",
+  "link": "https://www.malaymail.com/news/sports/2027/01/02/sabalenka-targets-grand-slam-return-in-2027-aims-for-more-control-after-hiring-federers-former-coach/249305",
+  "source": "Malay Mail Sports",
+  "section": "Football",
+  "published": "2027-01-02T15:09:00+08:00"
+ },
+ {
+  "title": "China’s fit-again Zheng has ‘big expectations’ for 2027",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/02/china-s-fit-again-zheng-has-big-expectations-for-2027",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:06:00+08:00"
+ },
+ {
+  "title": "Smooth morning gives way to afternoon congestion on Malaysian highways following several crashes",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/smooth-morning-gives-way-to-afternoon-congestion-on-malaysian-highways-following-several-crashes/249304",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:04:00+08:00"
+ },
+ {
+  "title": "Cops to summon Akmal over Jalur Gemilang gaffe",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/cops-to-summon-akmal-over-jalur-gemilang-gaffe",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:01:00+08:00"
+ },
+ {
+  "title": "Polis akan panggil Akmal bantu siasatan kesilapan Jalur Gemilang",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/polis-akan-panggil-akmal-bantu-siasatan-kesilapan-jalur-gemilang",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T15:01:00+08:00"
+ },
+ {
+  "title": "Anwar secure even without BN; Pakatan open to new alliances, says PKR Youth chief",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/anwar-secure-even-without-bn-pakatan-open-to-new-alliances-says-pkr-youth-chief/249301",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T14:56:00+08:00"
+ },
+ {
+  "title": "Queen visits injured widow of Johor military officer killed alongside their two young sons",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/queen-visits-injured-widow-of-johor-military-officer-killed-alongside-their-two-young-sons/249299",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T14:55:00+08:00"
+ },
+ {
+  "title": "Kota Bharu eatery owner arrested after diner’s remark about bland ‘nasi goreng USA’ sparks livestream row",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/kota-bharu-eatery-owner-arrested-after-diners-remark-about-bland-nasi-goreng-usa-sparks-livestream-row/249298",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T14:46:00+08:00"
+ },
+ {
+  "title": "Saifuddin Nasution: Rural ministry to assess PuTERA35 and other initiatives, deciding which to keep, improve or drop",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/saifuddin-nasution-rural-ministry-to-assess-putera35-and-other-initiatives-deciding-which-to-keep-improve-or-drop/249296",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T14:38:00+08:00"
+ },
+ {
+  "title": "Intake of 6-year-olds could reverse progress on single-session schools, says academic",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/6-year-old-intake-could-reverse-progress-on-single-session-schools-says-academic",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T14:37:00+08:00"
+ },
+ {
+  "title": "Bekas perunding nuklear Iran Jalili maut dalam serangan AS-Israel",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2027/01/02/bekas-perunding-nuklear-iran-jalili-maut-dalam-serangan-as-israel",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T14:30:50+08:00"
+ },
+ {
+  "title": "US tightens curbs on China’s access to AI chips following Nvidia scandal",
+  "link": "https://www.freemalaysiatoday.com/category/business/2027/01/02/trump-allows-law-tightening-curbs-on-china-s-access-to-ai-chips-after-nvidia-scandal",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T14:29:42+08:00"
+ },
+ {
+  "title": "Malaysia welcomes 724 New Year babies; Selangor leads with 140 births, says Health Ministry",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/malaysia-welcomes-724-new-year-babies-selangor-leads-with-140-births-says-health-ministry/249295",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T14:15:00+08:00"
+ },
+ {
+  "title": "Britain’s Raducanu wins first match in seven months",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/02/britain-s-raducanu-wins-first-match-in-seven-months",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T14:09:33+08:00"
+ },
+ {
+  "title": "All flood relief centres in Pahang closed, 17 victims in Maran return home",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/all-flood-relief-centres-in-pahang-closed-17-victims-in-maran-return-home/249294",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T14:03:00+08:00"
+ },
+ {
+  "title": "35 tahun usaha hapus sekolah 2 sesi berisiko tergendala, kata ahli akademik",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/35-tahun-usaha-hapus-sekolah-2-sesi-berisiko-tergendala-kata-ahli-akademik",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T14:00:00+08:00"
+ },
+ {
+  "title": "Being a role model ‘stressful’ for Osaka, who wants to make more friends",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/02/being-a-role-model-stressful-for-osaka-who-wants-to-make-more-friends",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T13:59:19+08:00"
+ },
+ {
+  "title": "Anwar condemns renewed US-Israeli strikes on Iran; Foreign Ministry issues safety advisory",
+  "link": "https://www.malaysiakini.com/news/917597-anwar-condemns-renewed-us-israeli-strikes-on-iran-foreign-ministry-issues-safety-advisory",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2027-01-02T13:56:44+08:00"
+ },
+ {
+  "title": "Check schedules before going to airport, KLIA tells those bound for Mideast",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/check-schedules-first-before-going-to-airport-klia-tells-those-bound-for-mideast",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T13:48:00+08:00"
+ },
+ {
+  "title": "Woman injured after car skids off road and overturns in Sibu",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/woman-injured-after-car-skids-off-road-and-overturns-in-sibu/249290",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T13:44:00+08:00"
+ },
+ {
+  "title": "Wisma Putra nasihat rakyat Malaysia di Asia Barat berwaspada",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/wisma-putra-nasihat-rakyat-malaysia-di-asia-barat-berwaspada",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T13:38:00+08:00"
+ },
+ {
+  "title": "No reports of M’sians affected by latest events in West Asia, says govt",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/no-reports-of-m-sians-affected-by-latest-events-in-west-asia-says-govt",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T13:31:00+08:00"
+ },
+ {
+  "title": "Anwar condemns renewed US-Israeli strikes on Iran, appeals to incoming US Congress to help end attacks",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/anwar-condemns-renewed-us-israeli-strikes-on-iran-appeals-to-incoming-us-congress-to-help-end-attacks/249288",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T13:29:00+08:00"
+ },
+ {
+  "title": "Umno Terengganu tak tetapkan pembahas, serah keputusan kepada perwakilan",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/umno-terengganu-tak-tetapkan-pembahas-serah-keputusan-kepada-perwakilan",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T13:25:00+08:00"
+ },
+ {
+  "title": "Making room for six-year-olds — Penang, Melaka and Sarawak add 389 classrooms ahead of school reopening",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/making-room-for-six-year-olds-penang-melaka-and-sarawak-add-389-classrooms-ahead-of-school-reopening/249287",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T13:24:00+08:00"
+ },
+ {
+  "title": "Explosions reported in Dubai as UAE detects missile threats",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/explosions-reported-in-dubai-as-uae-detects-missile-threats",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T13:23:45+08:00"
+ },
+ {
+  "title": "Man who confronted Mat Rempits with machete arrested",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/man-who-confronted-mat-rempits-with-parang-arrested",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T13:20:00+08:00"
+ },
+ {
+  "title": "Raducanu marks long-awaited tennis comeback with straight-sets victory",
+  "link": "https://www.malaymail.com/news/sports/2027/01/02/raducanu-marks-long-awaited-tennis-comeback-with-straight-sets-victory/249285",
+  "source": "Malay Mail Sports",
+  "section": "Football",
+  "published": "2027-01-02T13:19:00+08:00"
+ },
+ {
+  "title": "Less headphones, more friends: Naomi Osaka reveals unusual goal for 2027",
+  "link": "https://www.malaymail.com/news/sports/2027/01/02/less-headphones-more-friends-naomi-osaka-reveals-unusual-goal-for-2027/249283",
+  "source": "Malay Mail Sports",
+  "section": "Football",
+  "published": "2027-01-02T13:19:00+08:00"
+ },
+ {
+  "title": "Andreeva eyes second Grand Slam title",
+  "link": "https://www.malaymail.com/news/sports/2027/01/02/andreeva-eyes-second-grand-slam-title/249284",
+  "source": "Malay Mail Sports",
+  "section": "Football",
+  "published": "2027-01-02T13:19:00+08:00"
+ },
+ {
+  "title": "Even with RM200 school aid, Malaysian parents reuse uniforms and bags to keep spending in check",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/even-with-rm200-school-aid-malaysian-parents-reuse-uniforms-and-bags-to-keep-spending-in-check/249282",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T13:14:00+08:00"
+ },
+ {
+  "title": "Back-to-school relief for parents as Malaysian school bus operators’ federation rules out fare hike for 2027",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/back-to-school-relief-for-parents-as-malaysian-school-bus-operators-federation-rules-out-fare-hike-for-2027/249279",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T13:10:00+08:00"
+ },
+ {
+  "title": "Andreeva eyes second Grand Slam title",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/02/andreeva-eyes-second-grand-slam-title",
+  "source": "Free Malaysia Today",
+  "section": "Malaysia",
+  "published": "2027-01-02T13:05:54+08:00"
+ },
+ {
+  "title": "West Asia airspace closures: Check your flight before leaving home, Malaysia Airports tells travellers",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/west-asia-airspace-closures-check-your-flight-before-leaving-home-malaysia-airports-tells-travellers/249277",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T12:55:00+08:00"
+ },
+ {
+  "title": "Safwan Mazlan Strengthens the Red Giants’ Defensive Line",
+  "link": "https://selangorfc.com/safwan-mazlan-strengthens-the-red-giants-defensive-line/",
+  "source": "Selangor FC",
+  "section": "Football",
+  "published": "2027-01-02T12:53:00+08:00"
+ },
+ {
+  "title": "Warisan questions Hajiji as Tuaran Hospital forced to borrow doctors",
+  "link": "https://www.malaysiakini.com/news/917595-warisan-questions-hajiji-as-tuaran-hospital-forced-to-borrow-doctors",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2027-01-02T12:48:19+08:00"
+ },
+ {
+  "title": "Wisma Putra monitoring West Asia security situation, no Malaysians reported affected so far",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/wisma-putra-monitoring-west-asia-security-situation-no-malaysians-reported-affected-so-far/249275",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T12:46:00+08:00"
+ },
+ {
+  "title": "Locked out of his JB apartment, man falls five storeys to his death trying to climb in through a window",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/locked-out-of-his-jb-apartment-man-falls-five-storeys-to-his-death-trying-to-climb-in-through-a-window/249272",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T12:38:00+08:00"
+ },
+ {
+  "title": "New Year’s Eve party at PJ bungalow turned restaurant ends with 95 arrests",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/new-years-eve-party-at-pj-bungalow-turned-restaurant-ends-with-95-arrests/249271",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T12:23:00+08:00"
+ },
+ {
+  "title": "Teacher shortages under control, school infrastructure works over 90pc complete in most states, says Fadhlina",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/teacher-shortages-under-control-school-infrastructure-works-over-90pc-complete-in-most-states-says-fadhlina/249267",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T11:56:00+08:00"
+ },
+ {
+  "title": "Malaysian embassy in Doha urges vigilance, warns of possible flight disruptions",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/malaysian-embassy-in-doha-urges-vigilance-warns-of-possible-flight-disruptions/249265",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T11:50:00+08:00"
+ },
+ {
+  "title": "After firefighter Loe, DNA tests confirm death of his friend Cikgu Shah in Nepal floods",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/after-firefighter-loe-dna-tests-confirm-death-of-his-friend-cikgu-shah-in-nepal-floods/249266",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T11:50:00+08:00"
+ },
+ {
+  "title": "After the countdown, the clean-up begins: KL’s New Year rubbish haul jumps 61pc as hundreds work through the night",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/after-the-countdown-the-clean-up-begins-kls-new-year-rubbish-haul-jumps-61pc-as-hundreds-work-through-the-night/249263",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T11:40:00+08:00"
+ },
+ {
+  "title": "Schools must end classes by 6.25pm, Fadhlina says amid concerns over late dismissal for Year One pupils",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/schools-must-end-classes-by-625pm-fadhlina-says-amid-concerns-over-late-dismissal-for-year-one-pupils/249258",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T11:12:00+08:00"
+ },
+ {
+  "title": "Fed up with noisy ‘mat rempit’, Klang man allegedly wields ‘parang’ in middle of road on New Year’s Eve, arrested by police",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/fed-up-with-noisy-mat-rempit-klang-man-allegedly-wields-parang-in-middle-of-road-on-new-years-eve-arrested-by-police/249259",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T11:12:00+08:00"
+ },
+ {
+  "title": "Nepal floods: Missing M'sian firefighter confirmed dead after DNA match",
+  "link": "https://www.malaysiakini.com/news/917590-nepal-floods-missing-msian-firefighter-confirmed-dead-after-dna-match",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2027-01-02T11:11:30+08:00"
+ },
+ {
+  "title": "Thirteen escape unhurt after late-night blaze damages five terrace houses in Tampin",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/thirteen-escape-unhurt-after-late-night-blaze-damages-five-terrace-houses-in-tampin/249257",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T10:58:00+08:00"
+ },
+ {
+  "title": "State govt plans RM5b maritime hub with offshore jetty to end recurring ferry disruptions in Kuala Perlis",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/state-govt-plans-rm5b-maritime-hub-with-offshore-jetty-to-end-recurring-ferry-disruptions-in-kuala-perlis/249256",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "published": "2027-01-02T10:54:00+08:00"
+ },
+ {
+  "title": "Cops probe alleged political funding angle in Devid case, nine more nabbed",
+  "link": "https://www.malaysiakini.com/news/917589-cops-probe-alleged-political-funding-angle-in-devid-case-nine-more-nabbed",
+  "source": "Malaysiakini",
+  "section": "Malaysia",
+  "published": "2027-01-02T10:52:16+08:00"
+ },
+ {
+  "title": "Police probe possible political funding in Devid Udin’s RMAF-linked drug trafficking case",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/police-probe-possible-political-funding-in-devid-udins-rmaf-linked-drug-trafficking-case/249255",
   "published": "2027-01-02T10:36:00+08:00"
  },
  {
   "title": "Pre-dawn blaze destroys 15 stilt homes in Kota Kinabalu, collapsed bridge and low tide hamper firefighters",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/pre-dawn-blaze-destroys-15-stilt-homes-in-kota-kinabalu-collapsed-bridge-and-low-tide-hamper-firefighters/249254",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/pre-dawn-blaze-destroys-15-stilt-homes-in-kota-kinabalu-collapsed-bridge-and-low-tide-hamper-firefighters/249254",
   "published": "2027-01-02T10:28:00+08:00"
  },
  {
   "title": "World’s oldest serving priest dies aged 100 in Portugal",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/world-s-oldest-serving-priest-dies-aged-100-in-portugal",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/world-s-oldest-serving-priest-dies-aged-100-in-portugal",
   "published": "2027-01-02T10:26:12+08:00"
  },
  {
   "title": "Utem students hauled up in police raid negative for drugs, no arrests made",
-  "link": "https://www.malaysiakini.com/news/917587-utem-students-hauled-up-in-police-raid-negative-for-drugs-no-arrests-made",
   "source": "Malaysiakini",
   "section": "Malaysia",
+  "link": "https://www.malaysiakini.com/news/917587-utem-students-hauled-up-in-police-raid-negative-for-drugs-no-arrests-made",
   "published": "2027-01-02T10:25:37+08:00"
  },
  {
   "title": "Perlis eyes first-ever airport with UAE investors in push to boost tourism and border economy",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/perlis-eyes-first-ever-airport-with-uae-investors-in-push-to-boost-tourism-and-border-economy/249253",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/perlis-eyes-first-ever-airport-with-uae-investors-in-push-to-boost-tourism-and-border-economy/249253",
   "published": "2027-01-02T10:23:00+08:00"
  },
  {
   "title": "Plastic recycling factory in Penang damaged in fire",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/plastic-recycling-factory-in-penang-damaged-in-fire",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/plastic-recycling-factory-in-penang-damaged-in-fire",
   "published": "2027-01-02T10:08:48+08:00"
  },
  {
   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-  "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
   "source": "The Hacker News",
   "section": "Security",
+  "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
   "published": "2027-01-02T09:52:58+08:00"
  },
  {
   "title": "Middlesbrough hit seven to extend Championship lead as West Ham revival continues",
-  "link": "https://www.malaymail.com/news/sports/2027/01/02/middlesbrough-hit-seven-to-extend-championship-lead-as-west-ham-revival-continues/249245",
   "source": "Malay Mail Sports",
   "section": "Football",
+  "link": "https://www.malaymail.com/news/sports/2027/01/02/middlesbrough-hit-seven-to-extend-championship-lead-as-west-ham-revival-continues/249245",
   "published": "2027-01-02T09:52:00+08:00"
  },
  {
   "title": "Israel warns of severe response to any Hezbollah attack from Lebanon",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/israel-warns-of-severe-response-to-any-hezbollah-attack-from-lebanon",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/israel-warns-of-severe-response-to-any-hezbollah-attack-from-lebanon",
   "published": "2027-01-02T09:51:20+08:00"
  },
  {
   "title": "Firefighters battle for over three hours to extinguish blaze at Penang plastic recycling factory",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/firefighters-battle-for-over-three-hours-to-extinguish-blaze-at-penang-plastic-recycling-factory/249243",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/firefighters-battle-for-over-three-hours-to-extinguish-blaze-at-penang-plastic-recycling-factory/249243",
   "published": "2027-01-02T09:43:00+08:00"
  },
  {
   "title": "Traffic on major highways smooth, expected to rise tomorrow",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/traffic-on-major-highways-smooth-expected-to-rise-tomorrow",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/traffic-on-major-highways-smooth-expected-to-rise-tomorrow",
   "published": "2027-01-02T09:41:51+08:00"
  },
  {
   "title": "Eisenkot says strikes on Iran target nuclear programme, seek long-term gains",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/eisenkot-says-strikes-on-iran-target-nuclear-programme-seek-long-term-gains",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/eisenkot-says-strikes-on-iran-target-nuclear-programme-seek-long-term-gains",
   "published": "2027-01-02T09:36:00+08:00"
  },
  {
   "title": "Heading back to KL? Expect heavier highway traffic tomorrow ahead of school reopening, says LLM",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/heading-back-to-kl-expect-heavier-highway-traffic-tomorrow-ahead-of-school-reopening-says-llm/249238",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/heading-back-to-kl-expect-heavier-highway-traffic-tomorrow-ahead-of-school-reopening-says-llm/249238",
   "published": "2027-01-02T09:30:00+08:00"
  },
  {
   "title": "EV safety and what manufacturers can learn from Malaysia",
-  "link": "https://www.freemalaysiatoday.com/category/opinion/2027/01/02/ev-safety-and-what-manufacturers-can-learn-from-malaysia",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/opinion/2027/01/02/ev-safety-and-what-manufacturers-can-learn-from-malaysia",
   "published": "2027-01-02T09:30:00+08:00"
  },
  {
   "title": "The secret to keeping New Year’s resolutions? Enjoy the process",
-  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/02/the-secret-to-keeping-new-years-resolutions-enjoy-the-process",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/02/the-secret-to-keeping-new-years-resolutions-enjoy-the-process",
   "published": "2027-01-02T09:30:00+08:00"
  },
  {
   "title": "Perhimpunan khas Umno hanya ‘rubber stamp’ selamatkan Zahid, dakwa Puad",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/perhimpunan-khas-umno-hanya-rubber-stamp-selamatkan-zahid-dakwa-puad",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/perhimpunan-khas-umno-hanya-rubber-stamp-selamatkan-zahid-dakwa-puad",
   "published": "2027-01-02T09:30:00+08:00"
  },
  {
   "title": "Keselamatan EV, apa boleh dipelajari daripada Malaysia?",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/pandangan/2027/01/02/keselamatan-ev-apa-boleh-dipelajari-daripada-malaysia",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/pandangan/2027/01/02/keselamatan-ev-apa-boleh-dipelajari-daripada-malaysia",
   "published": "2027-01-02T09:30:00+08:00"
  },
  {
-  "title": "SPM leak: Replacement papers ready as over 420,000 candidates prepare for Jan 11–18 resits, Examinations Board director says",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/spm-leak-replacement-papers-ready-as-over-420000-candidates-prepare-for-jan-1118-resits-examinations-board-director-says/249236",
+  "title": "SPM leak: Replacement papers ready as over 420,000 candidates prepare for Jan 11–18 resits, Exams Board director says",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/spm-leak-replacement-papers-ready-as-over-420000-candidates-prepare-for-jan-1118-resits-exams-board-director-says/249236",
   "source": "Malay Mail",
   "section": "Malaysia",
   "published": "2027-01-02T09:25:00+08:00"
  },
  {
+  "title": "SPM leak: Replacement papers ready as over 420,000 candidates prepare for Jan 11–18 resits, Examinations Board director says",
+  "source": "Malay Mail",
+  "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/spm-leak-replacement-papers-ready-as-over-420000-candidates-prepare-for-jan-1118-resits-examinations-board-director-says/249236",
+  "published": "2027-01-02T09:25:00+08:00"
+ },
+ {
   "title": "Britain advises against non-essential travel to Middle East nations",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/britain-advises-against-non-essential-travel-to-middle-east-nations",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/britain-advises-against-non-essential-travel-to-middle-east-nations",
   "published": "2027-01-02T09:17:19+08:00"
  },
  {
   "title": "Leeds sink Everton to leapfrog Liverpool into Premier League top four",
-  "link": "https://www.malaymail.com/news/sports/2027/01/02/leeds-sink-everton-to-leapfrog-liverpool-into-premier-league-top-four/249233",
   "source": "Malay Mail Sports",
   "section": "Football",
+  "link": "https://www.malaymail.com/news/sports/2027/01/02/leeds-sink-everton-to-leapfrog-liverpool-into-premier-league-top-four/249233",
   "published": "2027-01-02T09:11:00+08:00"
  },
  {
   "title": "Umno risks deeper split if it punishes returning ministers",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/umno-risks-deeper-split-if-it-punishes-returning-ministers",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/umno-risks-deeper-split-if-it-punishes-returning-ministers",
   "published": "2027-01-02T09:00:00+08:00"
  },
  {
   "title": "Amidst war, culture, coffee and hope endure in Lviv",
-  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/02/amidst-war-culture-coffee-and-hope-endure-in-lviv",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/02/amidst-war-culture-coffee-and-hope-endure-in-lviv",
   "published": "2027-01-02T09:00:00+08:00"
  },
  {
   "title": "Perpecahan dalaman Umno makin parah jika hukum menteri kembali ke Kabinet",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/perpecahan-dalaman-umno-makin-parah-jika-hukum-menteri-kembali-ke-kabinet",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/perpecahan-dalaman-umno-makin-parah-jika-hukum-menteri-kembali-ke-kabinet",
   "published": "2027-01-02T09:00:00+08:00"
  },
  {
   "title": "YOURSAY | Too many people want to be in charge",
-  "link": "https://www.malaysiakini.com/news/917584-yoursay-too-many-people-want-to-be-in-charge",
   "source": "Malaysiakini",
   "section": "Malaysia",
+  "link": "https://www.malaysiakini.com/news/917584-yoursay-too-many-people-want-to-be-in-charge",
   "published": "2027-01-02T08:50:46+08:00"
  },
  {
   "title": "Miniature tanjak, big love for tradition",
-  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/02/miniature-tanjak-big-love-for-tradition",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/02/miniature-tanjak-big-love-for-tradition",
   "published": "2027-01-02T08:45:00+08:00"
  },
  {
   "title": "UK leader calls on Trump not to resume war",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/uk-leader-calls-on-trump-not-to-resume-war",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/uk-leader-calls-on-trump-not-to-resume-war",
   "published": "2027-01-02T08:40:45+08:00"
  },
  {
   "title": "When Malaysia’s boom bypasses its own SMEs",
-  "link": "https://www.freemalaysiatoday.com/category/opinion/2027/01/02/when-malaysia-s-boom-bypasses-its-own-smes",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/opinion/2027/01/02/when-malaysia-s-boom-bypasses-its-own-smes",
   "published": "2027-01-02T08:30:00+08:00"
  },
  {
   "title": "When every ringgit counts in the back-to-school rush",
-  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/02/when-every-ringgit-counts-in-the-back-to-school-rush",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/02/when-every-ringgit-counts-in-the-back-to-school-rush",
   "published": "2027-01-02T08:30:00+08:00"
  },
  {
   "title": "MB baharu patut singkir Umno daripada kerajaan Selangor, kata pemimpin PH",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/mb-baharu-patut-singkir-umno-daripada-kerajaan-selangor-kata-pemimpin-ph",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/mb-baharu-patut-singkir-umno-daripada-kerajaan-selangor-kata-pemimpin-ph",
   "published": "2027-01-02T08:30:00+08:00"
  },
  {
   "title": "Two men found dead in separate incidents in Ipoh and Putrajaya, another still missing",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/two-men-found-dead-in-separate-incidents-in-ipoh-and-putrajaya-another-still-missing/249227",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/two-men-found-dead-in-separate-incidents-in-ipoh-and-putrajaya-another-still-missing/249227",
   "published": "2027-01-02T08:25:00+08:00"
  },
  {
   "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting",
   "published": "2027-01-02T08:16:00+08:00"
  },
  {
   "title": "Woman, 21, dies after suspected heart attack on ‘Challenger’ ride at Penang fair on New Year’s Eve",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/woman-21-dies-after-suspected-heart-attack-on-challenger-ride-at-penang-fair-on-new-years-eve/249225",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/woman-21-dies-after-suspected-heart-attack-on-challenger-ride-at-penang-fair-on-new-years-eve/249225",
   "published": "2027-01-02T08:15:00+08:00"
  },
  {
   "title": "Small state, big plans — Perlis lines up 62 tourism events to woo visitors in 2027",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/small-state-big-plans-perlis-lines-up-62-tourism-events-to-woo-visitors-in-2027/249224",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/small-state-big-plans-perlis-lines-up-62-tourism-events-to-woo-visitors-in-2027/249224",
   "published": "2027-01-02T08:15:00+08:00"
  },
  {
   "title": "Police suspect brake problems in Genting Highlands tour bus crash that killed Indonesian woman, injured 24",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/police-suspect-brake-problems-in-genting-highlands-tour-bus-crash-that-killed-indonesian-woman-injured-24/249221",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/police-suspect-brake-problems-in-genting-highlands-tour-bus-crash-that-killed-indonesian-woman-injured-24/249221",
   "published": "2027-01-02T08:14:00+08:00"
  },
  {
   "title": "Next stop, Kelantan! State lines up 49 tourism programmes to woo ECRL travellers in 2027",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/next-stop-kelantan-state-lines-up-49-tourism-programmes-to-woo-ecrl-travellers-in-2027/249222",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/next-stop-kelantan-state-lines-up-49-tourism-programmes-to-woo-ecrl-travellers-in-2027/249222",
   "published": "2027-01-02T08:14:00+08:00"
  },
  {
   "title": "More rain ahead — MetMalaysia issues severe warning for parts of Sarawak, alerts for Johor and Pahang",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/more-rain-ahead-metmalaysia-issues-severe-warning-for-parts-of-sarawak-alerts-for-johor-and-pahang/249223",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/more-rain-ahead-metmalaysia-issues-severe-warning-for-parts-of-sarawak-alerts-for-johor-and-pahang/249223",
   "published": "2027-01-02T08:14:00+08:00"
  },
  {
   "title": "Melaka rakes in RM42b from tourism in three years, eyes spot among Malaysia’s top three destinations",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/melaka-rakes-in-rm42b-from-tourism-in-three-years-eyes-spot-among-malaysias-top-three-destinations/249220",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/melaka-rakes-in-rm42b-from-tourism-in-three-years-eyes-spot-among-malaysias-top-three-destinations/249220",
   "published": "2027-01-02T08:13:00+08:00"
  },
  {
   "title": "DNA match confirms death of Malaysian firefighter missing for four months after Nepal floods",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/dna-match-confirms-death-of-malaysian-firefighter-missing-for-four-months-after-nepal-floods/249218",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/dna-match-confirms-death-of-malaysian-firefighter-missing-for-four-months-after-nepal-floods/249218",
   "published": "2027-01-02T08:13:00+08:00"
  },
  {
   "title": "Anwar recalls enduring bond with BJ Habibie’s family after death of former Indonesian president’s son",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/anwar-recalls-enduring-bond-with-bj-habibies-family-after-death-of-former-indonesian-presidents-son/249219",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/anwar-recalls-enduring-bond-with-bj-habibies-family-after-death-of-former-indonesian-presidents-son/249219",
   "published": "2027-01-02T08:13:00+08:00"
  },
  {
   "title": "Palestine is everyone’s responsibility, Malaysian ulama group says in call for peaceful boycotts",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/palestine-is-everyones-responsibility-malaysian-ulama-group-says-in-call-for-peaceful-boycotts/249216",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/palestine-is-everyones-responsibility-malaysian-ulama-group-says-in-call-for-peaceful-boycotts/249216",
   "published": "2027-01-02T08:12:00+08:00"
  },
  {
   "title": "Malaysia’s under-16 social media restrictions kick in, but parents say age checks alone aren’t enough",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/malaysias-under-16-social-media-restrictions-kick-in-but-parents-say-age-checks-alone-arent-enough/249215",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/malaysias-under-16-social-media-restrictions-kick-in-but-parents-say-age-checks-alone-arent-enough/249215",
   "published": "2027-01-02T08:12:00+08:00"
  },
  {
   "title": "How much does it cost to start Year One? For one KL couple, it’s RM500 before textbooks",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/how-much-does-it-cost-to-start-year-one-for-one-kl-couple-its-rm500-before-textbooks/249214",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/how-much-does-it-cost-to-start-year-one-for-one-kl-couple-its-rm500-before-textbooks/249214",
   "published": "2027-01-02T08:12:00+08:00"
  },
  {
   "title": "Abim: How did Israel secure a seat on Unicef’s board despite its record on children’s rights?",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/abim-how-did-israel-secure-a-seat-on-unicefs-board-despite-its-record-on-childrens-rights/249217",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/abim-how-did-israel-secure-a-seat-on-unicefs-board-despite-its-record-on-childrens-rights/249217",
   "published": "2027-01-02T08:12:00+08:00"
  },
  {
   "title": "Create jobs for retirees to keep them off the streets, govt urged",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/create-jobs-for-retirees-to-keep-them-off-the-streets-govt-urged",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/create-jobs-for-retirees-to-keep-them-off-the-streets-govt-urged",
   "published": "2027-01-02T08:00:00+08:00"
  },
  {
   "title": "Tangani gelandangan warga emas dengan pekerjaan untuk pesara",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/tangani-gelandangan-warga-emas-dengan-pekerjaan-untuk-pesara",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/tangani-gelandangan-warga-emas-dengan-pekerjaan-untuk-pesara",
   "published": "2027-01-02T08:00:00+08:00"
  },
  {
   "title": "Heavy rainfall forces evacuations, postponement of Rose Bowl",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/heavy-rainfall-forces-evacuations-postponement-of-rose-bowl",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/heavy-rainfall-forces-evacuations-postponement-of-rose-bowl",
   "published": "2027-01-02T07:57:56+08:00"
  },
  {
   "title": "Umno risks split between divisions, top leaders at upcoming general assembly",
-  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/umno-risks-split-between-divisions-top-leaders-at-upcoming-general-assembly",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/nation/2027/01/02/umno-risks-split-between-divisions-top-leaders-at-upcoming-general-assembly",
   "published": "2027-01-02T07:30:00+08:00"
  },
  {
   "title": "Happy Mew Year! 5 wild and wonderful ways to welcome 2027",
-  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/02/happy-mew-year-5-wild-and-wonderful-ways-to-welcome-2027",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/02/happy-mew-year-5-wild-and-wonderful-ways-to-welcome-2027",
   "published": "2027-01-02T07:30:00+08:00"
  },
  {
   "title": "Clashes in Bangladesh kill 1 in ex-PM Hasina’s home district",
-  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/clashes-in-bangladesh-kill-1-in-ex-pm-hasina-s-home-district",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/world/2027/01/02/clashes-in-bangladesh-kill-1-in-ex-pm-hasina-s-home-district",
   "published": "2027-01-02T07:18:06+08:00"
  },
  {
   "title": "Malaysia has the racing talent, but can it afford to keep the engines running?",
-  "link": "https://www.malaymail.com/news/sports/2027/01/02/malaysia-has-the-racing-talent-but-can-it-afford-to-keep-the-engines-running/249182",
   "source": "Malay Mail Sports",
   "section": "Football",
+  "link": "https://www.malaymail.com/news/sports/2027/01/02/malaysia-has-the-racing-talent-but-can-it-afford-to-keep-the-engines-running/249182",
   "published": "2027-01-02T07:00:00+08:00"
  },
  {
   "title": "At 15, Malaysian racer Maya Zuhri is chasing an F1 Academy seat, but first comes the US$500,000 challenge",
-  "link": "https://www.malaymail.com/news/sports/2027/01/02/at-15-malaysian-racer-maya-zuhri-is-chasing-an-f1-academy-seat-but-first-comes-the-us500000-challenge/249178",
   "source": "Malay Mail Sports",
   "section": "Football",
+  "link": "https://www.malaymail.com/news/sports/2027/01/02/at-15-malaysian-racer-maya-zuhri-is-chasing-an-f1-academy-seat-but-first-comes-the-us500000-challenge/249178",
   "published": "2027-01-02T07:00:00+08:00"
  },
  {
   "title": "Old friends and a whole lot of durian diplomacy: Malaysia marks 70 years on the world stage",
-  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/old-friends-and-a-whole-lot-of-durian-diplomacy-malaysia-marks-70-years-on-the-world-stage/249170",
   "source": "Malay Mail",
   "section": "Malaysia",
+  "link": "https://www.malaymail.com/news/malaysia/2027/01/02/old-friends-and-a-whole-lot-of-durian-diplomacy-malaysia-marks-70-years-on-the-world-stage/249170",
   "published": "2027-01-02T07:00:00+08:00"
  },
  {
   "title": "Keeping KL the city of choice for top-line acts",
-  "link": "https://www.freemalaysiatoday.com/category/opinion/2027/01/02/keeping-kl-the-city-of-choice-for-top-line-acts",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/opinion/2027/01/02/keeping-kl-the-city-of-choice-for-top-line-acts",
   "published": "2027-01-02T07:00:00+08:00"
  },
  {
   "title": "‘Perpecahan senyap’ jika himpunan khas Umno sekadar pentas pertahan ego",
-  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/perpecahan-senyap-jika-himpunan-khas-umno-sekadar-pentas-pertahan-ego",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/02/perpecahan-senyap-jika-himpunan-khas-umno-sekadar-pentas-pertahan-ego",
   "published": "2027-01-02T07:00:00+08:00"
  },
  {
   "title": "Explosions heard in Tehran, other Iranian cities",
-  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/explosions-heard-in-tehran",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/explosions-heard-in-tehran",
   "published": "2027-01-02T06:56:00+08:00"
  },
  {
   "title": "Farke celebrates new deal as Leeds hammer Everton",
-  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/02/farke-celebrates-new-deal-as-leeds-hammer-everton",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/sports/2027/01/02/farke-celebrates-new-deal-as-leeds-hammer-everton",
   "published": "2027-01-02T06:39:00+08:00"
  },
  {
   "title": "Colombian military kill 29 in strike on drug trafficking group, says president",
-  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/colombian-military-kills-29-in-strike-on-drug-trafficking-group-says-president",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/colombian-military-kills-29-in-strike-on-drug-trafficking-group-says-president",
   "published": "2027-01-02T06:18:00+08:00"
  },
  {
   "title": "UK pulls diplomatic staff from Iran on security grounds",
-  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/uk-pulls-diplomatic-staff-from-iran-on-security-grounds",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/uk-pulls-diplomatic-staff-from-iran-on-security-grounds",
   "published": "2027-01-02T06:05:32+08:00"
  },
  {
   "title": "India’s Kashmir avalanche death toll rises to 72, with 10 missing",
-  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/india-s-kashmir-avalanche-death-toll-rises-to-72-with-10-missing",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/india-s-kashmir-avalanche-death-toll-rises-to-72-with-10-missing",
   "published": "2027-01-02T05:53:05+08:00"
  },
  {
@@ -421,9 +1163,9 @@
  },
  {
   "title": "Los Lobos co-founder and ‘La Bamba’ songwriter Louie Perez dies aged 73",
-  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/02/los-lobos-co-founder-and-la-bamba-songwriter-louie-perez-dies-aged-73",
   "source": "Free Malaysia Today",
   "section": "Malaysia",
+  "link": "https://www.freemalaysiatoday.com/category/leisure/2027/01/02/los-lobos-co-founder-and-la-bamba-songwriter-louie-perez-dies-aged-73",
   "published": "2027-01-02T05:35:14+08:00"
  },
  {
@@ -442,9 +1184,9 @@
  },
  {
   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
-  "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
   "source": "The Verge",
   "section": "Tech",
+  "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
   "published": "2027-01-02T05:08:31+08:00"
  },
  {
